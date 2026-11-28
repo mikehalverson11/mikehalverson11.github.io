@@ -39,6 +39,8 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           PODCAST_PRIVATE_FEEDS: ${{ secrets.PODCAST_PRIVATE_FEEDS }}
           SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}  # optional
+          GOOGLE_ACCOUNT: ${{ secrets.GOOGLE_ACCOUNT }}  
+          GOOGLE_ACCOUNT_KEY: ${{ secrets.GOOGLE_ACCOUNT_KEY }}  
 
         run: python daily_digest_generator.py
  
