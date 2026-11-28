@@ -11,20 +11,22 @@ Outputs (each is optional; set the env vars for the ones you want):
 Other env vars:
   FINNHUB_API_KEY     - free key from finnhub.io
   SERPAPI_API_KEY     - optional; web search (JSTOR + wider web) for the reading section
-  SUBSTACK_PRIVATE_FEEDS - optional; paid Substack feeds, one per line as 'Name | URL' (keep secret)
+  GOOGLE_ACCOUNT      - Gmail address of the dedicated newsletter inbox
+  GOOGLE_ACCOUNT_KEY  - Gmail App Password for that account (keep secret)
   PODCAST_PRIVATE_FEEDS - optional; Patreon/private feeds, one per line as 'Name | URL' (keep secret)
 """
-import atexit
 import html
+import imaplib
 import json
 import os
 import random
 import re
 import time
 import xml.etree.ElementTree as ET
-from types import SimpleNamespace
-from email.utils import parsedate_to_datetime
-from urllib.parse import urlparse
+from email import message_from_bytes
+from email.header import decode_header, make_header
+from email.utils import parseaddr, parsedate_to_datetime
+from urllib.parse import quote, urlparse
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
@@ -78,26 +80,12 @@ PODCAST_LOOKBACK_DAYS = 3        # show each podcast's newest episode if it was 
 PODCAST_MAX_SHOWN = 15           # max number of podcasts listed
 PODCASTS_PRIVATE_ON_WEBSITE = True   # True: Patreon/private episodes also appear on the website JSON
 
-# Substack / newsletter feeds. Any publication URL works (substack.com or a custom domain);
-# the script finds its /feed. Paid-subscriber feeds go in the SUBSTACK_PRIVATE_FEEDS secret.
-NEWSLETTERS = [
-    {"url": "https://samkriss.substack.com/"},
-    {"url": "https://www.late-review.com/"},
-    {"url": "https://www.ettingermentum.news/"},
-    {"url": "https://internetprincess.substack.com/"},
-    {"url": "https://connorwroesouthard.substack.com/"},
-    {"url": "https://capybaroness.substack.com/"},
-    {"url": "https://elienis.com"}
-    # {"url": "https://someone.substack.com"},                  # name is optional
-    # {"name": "Custom name", "url": "https://example.com"},
-]
-USE_SUBSTACK_API = True              # try Substack's unofficial JSON endpoint (/api/v1/posts) before the RSS feed
-BROWSER_FIRST_DOMAINS = ("substack.com",)  # feeds on these hosts go straight to the browser (the plain request is usually blocked)
-USE_BROWSER_FALLBACK = True          # if a feed is blocked (403 / bot-check page), retry once in headless Chrome via Selenium
-NEWSLETTER_LOOKBACK_DAYS = 3         # show posts published in the last N days
-NEWSLETTER_POSTS_PER_PUB = 1         # newest N posts from each publication
-NEWSLETTER_MAX_SHOWN = 15
-NEWSLETTERS_PRIVATE_ON_WEBSITE = True  # True: paid-feed posts also appear on the website JSON
+# Newsletters: every email that arrived in the dedicated Gmail inbox in the last N days is listed.
+# Needs the GOOGLE_ACCOUNT (address) and GOOGLE_ACCOUNT_KEY (Gmail App Password) secrets.
+NEWSLETTER_LOOKBACK_DAYS = 3         # show emails received in the last N days
+NEWSLETTER_MAX_SHOWN = 30            # cap on how many are listed
+NEWSLETTER_SKIP_SENDERS = ()         # optional: skip senders containing any of these, e.g. ("accounts.google.com",)
+NEWSLETTERS_PRIVATE_ON_WEBSITE = False  # True: inbox emails also appear on the website JSON (False keeps them Notion-only)
 
 # New music from artists you scrobble on Last.fm (needs LASTFM_API_KEY + LASTFM_USER secrets)
 LASTFM_LOOKBACK_DAYS = 730     # build your artist list from the last N days of listening (730 = 2 years)
@@ -162,6 +150,8 @@ MUSICBRAINZ_CONTACT = os.environ.get("MUSICBRAINZ_CONTACT", "personal project") 
 SERPAPI_KEY = os.environ.get("SERPAPI_API_KEY", "")    # optional: web search for the reading section
 NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "")        # optional: phone push via ntfy.sh
 NOTION_USER_ID = os.environ.get("NOTION_USER_ID", "")  # optional: @-mention yourself on the page
+GOOGLE_ACCOUNT = os.environ.get("GOOGLE_ACCOUNT", "").strip()                      # Gmail address for newsletters
+GOOGLE_ACCOUNT_KEY = os.environ.get("GOOGLE_ACCOUNT_KEY", "").replace(" ", "")      # Gmail App Password
 
 
 # ------------------------- NOTION BLOCK HELPERS -----------------------
@@ -999,36 +989,14 @@ def site_visible(blocks):
     return [b for b in blocks if id(b) not in hide] if hide else blocks
 
 
-# ------------------------------ NEWSLETTERS (Substack) ----------------
-# Public: add publications to NEWSLETTERS above (the public feed has free posts + previews of paid ones).
-# Paid: add a repository secret SUBSTACK_PRIVATE_FEEDS, one per line:  Name | https://...substack.com/feed/private/<token>
-# The private link is a password for your subscription: never put it in this file or commit it.
+# ------------------------------ NEWSLETTERS (Gmail) -------------------
+# Reads every email that arrived in the last NEWSLETTER_LOOKBACK_DAYS days from the dedicated Gmail
+# inbox (secrets GOOGLE_ACCOUNT = the address, GOOGLE_ACCOUNT_KEY = a Gmail App Password).
+# The mailbox is opened read-only, so nothing is marked as read, moved or deleted.
 NEWSLETTER_PRIVATE_IDS = set()
-_ATOM = "{http://www.w3.org/2005/Atom}"
 
-
-def _substack_feed_url(url):
-    path = urlparse(url).path
-    if path.rstrip("/").endswith("/feed") or "/feed/" in path:
-        return url
-    p = urlparse(url)
-    return f"{p.scheme}://{p.netloc}/feed"
-
-
-def _private_newsletters():
-    feeds = []
-    for line in os.environ.get("SUBSTACK_PRIVATE_FEEDS", "").splitlines():
-        line = line.strip()
-        if not line or line.startswith("#"):
-            continue
-        name, sep, url = line.partition("|")
-        if sep and url.strip().startswith("http"):
-            feeds.append({"name": name.strip(), "url": url.strip(), "private": True})
-    return feeds
-
-
-# Some hosts (Substack, behind Cloudflare) reject unfamiliar scripts with 403. Retry once with a
-# conventional feed-reader style identification before giving up.
+# Plain feed fetch (used by the podcast section). Some hosts reject unfamiliar scripts with 403,
+# so retry once with a conventional feed-reader style identification before giving up.
 _FEED_HEADERS = [
     {**HEADERS, "Accept": "application/rss+xml, application/atom+xml, application/xml;q=0.9, */*;q=0.8"},
     {
@@ -1039,205 +1007,98 @@ _FEED_HEADERS = [
 ]
 
 
-_browser = {"driver": None, "failed": False}
-
-
-def _close_browser():
-    if _browser["driver"] is not None:
-        try:
-            _browser["driver"].quit()
-        except Exception:
-            pass
-        _browser["driver"] = None
-
-
-def _get_browser():
-    """Start headless Chrome once per run (only if a blocked feed needs it). None if unavailable."""
-    if _browser["failed"]:
-        return None
-    if _browser["driver"] is None:
-        try:
-            from selenium import webdriver  # imported lazily: only needed for the fallback
-            opts = webdriver.ChromeOptions()
-            args = ["--no-sandbox", "--disable-dev-shm-usage", "--disable-gpu", "--window-size=1280,900"]
-            if not os.environ.get("BROWSER_HEADED"):  # BROWSER_HEADED=1 runs a normal Chrome window (use with xvfb-run on CI)
-                args.insert(0, "--headless=new")
-            for arg in args:
-                opts.add_argument(arg)
-            driver = webdriver.Chrome(options=opts)  # Selenium Manager finds/downloads the driver
-            driver.set_page_load_timeout(45)
-            driver.set_script_timeout(30)
-            _browser["driver"] = driver
-            atexit.register(_close_browser)
-        except Exception as exc:
-            print(f"[browser] fallback unavailable ({type(exc).__name__}); is selenium installed and Chrome present?")
-            _browser["failed"] = True
-            return None
-    return _browser["driver"]
-
-
-def _fetch_with_browser(url, driver):
-    """Load the site's home page first (so any browser check can run), then fetch the feed
-    from inside the page, which returns the raw XML instead of Chrome's XML viewer."""
-    parts = urlparse(url)
-    driver.get(f"{parts.scheme}://{parts.netloc}/")
-    time.sleep(3)
-    for _ in range(10):  # if a browser check ("Just a moment...") is running, give it up to ~20s to finish
-        title = (driver.title or "").lower()
-        if not any(marker in title for marker in ("just a moment", "verifying", "attention required", "checking your browser")):
-            break
-        time.sleep(2)
-    path = parts.path + (f"?{parts.query}" if parts.query else "")
-    result = driver.execute_async_script(
-        "const done = arguments[arguments.length - 1];"
-        "fetch(arguments[0], {credentials: 'include'})"
-        ".then(r => r.text().then(t => done({status: r.status, text: t})))"
-        ".catch(e => done({status: 0, text: String(e)}));",
-        path,
-    )
-    print(f"[browser] {parts.netloc}: page title {(driver.title or '')[:50]!r}, feed fetch HTTP {result.get('status')}")
-    if result.get("status") != 200:
-        raise RuntimeError(f"blocked even in a real browser (HTTP {result.get('status')})")
-    text = result.get("text", "")
-    if text[:500].lstrip().lower().startswith(("<!doctype html", "<html")):
-        raise RuntimeError("blocked even in a real browser (got a bot-check page)")
-    return text.encode("utf-8")
-
-
 def _get_feed(url):
-    """Fetch a feed with requests; if it's blocked, optionally retry once in headless Chrome."""
-    host = urlparse(url).netloc.lower()
-    tried_browser = False
-    if USE_BROWSER_FALLBACK and any(host.endswith(dom) for dom in BROWSER_FIRST_DOMAINS):
-        driver = _get_browser()
-        if driver is not None:
-            tried_browser = True
-            try:
-                return SimpleNamespace(content=_fetch_with_browser(url, driver))
-            except Exception as exc:  # fall through to the normal request path below
-                print(f"[browser] first attempt for {host} failed ({exc}); trying a plain request")
     r = None
     for hdrs in _FEED_HEADERS:
         r = requests.get(url, headers=hdrs, timeout=30)
         if r.status_code not in (403, 429):
             break
         time.sleep(2)
-    try:
-        r.raise_for_status()
-        if r.content[:500].lstrip().lower().startswith((b"<!doctype html", b"<html")):
-            raise RuntimeError("got a web page instead of a feed (probably a bot check)")
-        return r
-    except requests.HTTPError as exc:
-        if r.status_code not in (403, 429):
-            raise
-        err = exc
-    except RuntimeError as exc:  # bot-check page
-        err = exc
-    if USE_BROWSER_FALLBACK and not tried_browser:
-        driver = _get_browser()
-        if driver is not None:
-            return SimpleNamespace(content=_fetch_with_browser(url, driver))
-    raise err
-
-
-def _pretty_host(netloc):
-    host = netloc.lower().removeprefix("www.")
-    for suffix in (".substack.com", ".com", ".net", ".news", ".org", ".co", ".io"):
-        if host.endswith(suffix):
-            host = host[: -len(suffix)]
-            break
-    return host.replace("-", " ").title()
-
-
-def _fetch_posts_api(feed, cutoff):
-    """Substack's unofficial JSON endpoint: the same data its own site loads. Public publications only."""
-    parts = urlparse(feed["url"])
-    r = requests.get(
-        f"{parts.scheme}://{parts.netloc}/api/v1/posts",
-        params={"limit": 10}, headers={**HEADERS, "Accept": "application/json"}, timeout=30,
-    )
     r.raise_for_status()
-    data = r.json()
-    if not isinstance(data, list):
-        raise RuntimeError("unexpected response from the Substack API")
-    name = feed.get("name") or _pretty_host(parts.netloc)
-    posts = []
-    stats = {"pub": name, "total": 0, "newest": None, "private": False, "via": "api"}
-    for item in data:
-        stats["total"] += 1
-        try:
-            when = datetime.fromisoformat((item.get("post_date") or "").replace("Z", "+00:00"))
-        except ValueError:
+    if r.content[:500].lstrip().lower().startswith((b"<!doctype html", b"<html")):
+        raise RuntimeError("got a web page instead of a feed (probably a bot check)")
+    return r
+
+
+_IMAP_MONTHS = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
+_INVISIBLE = re.compile("[\u200b-\u200f\u034f\u00ad\u2060\ufeff]")
+
+
+def _decode_header_value(value):
+    try:
+        return str(make_header(decode_header(value or ""))).strip()
+    except Exception:
+        return (value or "").strip()
+
+
+def _message_bodies(msg):
+    """Return (plain_text, html) from an email message; either may be empty."""
+    text, html_body = "", ""
+    for part in msg.walk():
+        ctype = part.get_content_type()
+        if ctype not in ("text/plain", "text/html") or part.get_filename():
             continue
-        if when.tzinfo is None:
-            when = when.replace(tzinfo=ZoneInfo("UTC"))
-        if stats["newest"] is None or when > stats["newest"]:
-            stats["newest"] = when
-        if when < cutoff:
+        payload = part.get_payload(decode=True)
+        if not payload:
             continue
-        summary = (item.get("subtitle") or item.get("description") or "").strip()
-        if item.get("audience") == "only_paid":
-            summary = ("[paid] " + summary).strip()
-        posts.append({
-            "pub": name,
-            "title": (item.get("title") or "Untitled").strip(),
-            "link": item.get("canonical_url") or "",
-            "when": when,
-            "summary": summary[:160] + ("..." if len(summary) > 160 else ""),
-            "private": False,
-        })
-    return posts, stats
+        decoded = payload.decode(part.get_content_charset() or "utf-8", errors="replace")
+        if ctype == "text/plain" and not text:
+            text = decoded
+        elif ctype == "text/html" and not html_body:
+            html_body = decoded
+    return text, html_body
 
 
-def _fetch_posts(feed, cutoff):
-    if USE_SUBSTACK_API and not feed.get("private"):
-        try:
-            return _fetch_posts_api(feed, cutoff)
-        except Exception as exc:  # not a Substack, blocked, or format changed: use the RSS feed instead
-            status = getattr(getattr(exc, "response", None), "status_code", None)
-            print(f"[newsletters] API unavailable for {urlparse(feed['url']).netloc} "
-                  f"({'HTTP ' + str(status) if status else type(exc).__name__}); using the RSS feed")
-    r = _get_feed(feed["url"])
-    root = ET.fromstring(r.content)
-    title_el = root.find("channel/title")
-    if title_el is None:
-        title_el = root.find(_ATOM + "title")
-    name = feed.get("name") or ((title_el.text or "").strip() if title_el is not None else "") or "Newsletter"
-
+def _fetch_posts_gmail(cutoff):
+    """Every email in the inbox newer than cutoff, as post dicts for _post_bullet."""
+    since = cutoff - timedelta(days=1)  # IMAP SINCE is date-only and timezone-fuzzy; filter exactly below
+    since_str = f"{since.day:02d}-{_IMAP_MONTHS[since.month - 1]}-{since.year}"
     posts = []
-    stats = {"pub": name, "total": 0, "newest": None, "private": bool(feed.get("private"))}
-    for item in list(root.iter("item")) + list(root.iter(_ATOM + "entry")):
-        stats["total"] += 1
-        raw = item.findtext("pubDate") or item.findtext(_ATOM + "published") or item.findtext(_ATOM + "updated") or ""
-        try:
-            when = parsedate_to_datetime(raw)
-        except (TypeError, ValueError):
-            try:
-                when = datetime.fromisoformat(raw.strip().replace("Z", "+00:00"))
-            except ValueError:
+    with imaplib.IMAP4_SSL("imap.gmail.com") as mail:
+        mail.login(GOOGLE_ACCOUNT, GOOGLE_ACCOUNT_KEY)
+        mail.select("INBOX", readonly=True)
+        _, data = mail.search(None, "SINCE", since_str)
+        for num in data[0].split():
+            _, msg_data = mail.fetch(num, "(BODY.PEEK[])")
+            if not msg_data or not isinstance(msg_data[0], tuple):
                 continue
-        if when.tzinfo is None:
-            when = when.replace(tzinfo=ZoneInfo("UTC"))
-        if stats["newest"] is None or when > stats["newest"]:
-            stats["newest"] = when
-        if when < cutoff:
-            continue
-        link = (item.findtext("link") or "").strip()
-        if not link:
-            for l in item.findall(_ATOM + "link"):
-                if l.get("rel", "alternate") == "alternate":
-                    link = l.get("href", "")
-        summary = item.findtext("description") or item.findtext(_ATOM + "summary") or ""
-        summary = html.unescape(re.sub(r"<[^>]+>", "", summary)).strip()
-        posts.append({
-            "pub": name,
-            "title": (item.findtext("title") or item.findtext(_ATOM + "title") or "Untitled").strip(),
-            "link": link if link.startswith("http") else "",
-            "when": when,
-            "summary": summary[:160] + ("..." if len(summary) > 160 else ""),
-            "private": bool(feed.get("private")),
-        })
-    return posts, stats
+            msg = message_from_bytes(msg_data[0][1])
+            try:
+                when = parsedate_to_datetime(msg["Date"])
+            except (TypeError, ValueError):
+                continue
+            if when.tzinfo is None:
+                when = when.replace(tzinfo=ZoneInfo("UTC"))
+            if when < cutoff:
+                continue
+
+            name, addr = parseaddr(_decode_header_value(msg["From"]))
+            if any(skip in addr.lower() for skip in NEWSLETTER_SKIP_SENDERS):
+                continue
+            pub = name or addr or "Email"
+            subject = _decode_header_value(msg["Subject"]) or "Untitled"
+
+            text, html_body = _message_bodies(msg)
+            if not text:
+                text = re.sub(r"(?is)<(script|style|head)[^>]*>.*?</\1>", " ", html_body)
+                text = html.unescape(re.sub(r"<[^>]+>", " ", text))
+            text = _INVISIBLE.sub("", re.sub(r"https?://\S+", "", text))
+            summary = re.sub(r"\s+", " ", text).strip()
+
+            # Prefer the email's own "view in browser" link; otherwise open the message in Gmail.
+            m = re.search(
+                r'<a[^>]+href="(https?://[^"]+)"[^>]*>\s*(?:view|read|open)[^<]*(?:browser|online|web)[^<]*</a>',
+                html_body, re.I)
+            link = html.unescape(m.group(1)) if m else ""
+            if not link and msg["Message-ID"]:
+                msgid = quote(msg["Message-ID"].strip(), safe="")
+                link = f"https://mail.google.com/mail/?authuser={quote(GOOGLE_ACCOUNT)}#search/rfc822msgid%3A{msgid}"
+
+            posts.append({
+                "pub": pub, "title": subject, "link": link, "when": when,
+                "summary": summary[:160] + ("..." if len(summary) > 160 else ""),
+            })
+    return posts
 
 
 def _post_bullet(post):
@@ -1245,76 +1106,39 @@ def _post_bullet(post):
     if post["link"]:
         title_part["text"]["link"] = {"url": post["link"]}
     tail = f"  ({post['when'].astimezone(TZ):%a %b %d})" + (f" - {post['summary']}" if post["summary"] else "")
-    block = {
+    return {
         "object": "block", "type": "bulleted_list_item",
         "bulleted_list_item": {"rich_text": [
             {"type": "text", "text": {"content": f"{post['pub']}: "}}, title_part, {"type": "text", "text": {"content": tail}},
         ]},
     }
-    if post["private"]:
-        NEWSLETTER_PRIVATE_IDS.add(id(block))
-    return block
 
 
 def newsletter_blocks(now):
-    feeds = [
-        {**f, "url": _substack_feed_url(f["url"]), "private": False} for f in NEWSLETTERS
-    ] + _private_newsletters()
     blocks = [heading("New newsletter posts")]
-    if not feeds:
-        return blocks + [paragraph("Add publications to NEWSLETTERS or the SUBSTACK_PRIVATE_FEEDS secret.")]
-    cutoff = now.astimezone(ZoneInfo("UTC")) - timedelta(days=NEWSLETTER_LOOKBACK_DAYS)
-    posts, notes, all_stats = [], [], []
-    for feed in feeds:
-        label = feed.get("name") or urlparse(feed["url"]).netloc if not feed["private"] else (feed.get("name") or "A newsletter")
+    if not (GOOGLE_ACCOUNT and GOOGLE_ACCOUNT_KEY):
+        blocks.append(paragraph("Set the GOOGLE_ACCOUNT and GOOGLE_ACCOUNT_KEY secrets to read newsletters from Gmail."))
+    else:
+        cutoff = now.astimezone(ZoneInfo("UTC")) - timedelta(days=NEWSLETTER_LOOKBACK_DAYS)
         try:
-            fetched, stat = _fetch_posts(feed, cutoff)
-            found = sorted(fetched, key=lambda x: x["when"], reverse=True)
-            posts += found[:NEWSLETTER_POSTS_PER_PUB]
-            all_stats.append(stat)
-            newest = f"{stat['newest'].astimezone(TZ):%Y-%m-%d %H:%M}" if stat["newest"] else "n/a"
-            print(f"[newsletters] {stat['pub']}: {stat['total']} items via {stat.get('via', 'rss')}, newest {newest}, {len(found)} in window")
-        except Exception as exc:
-            # Don't echo str(exc) for HTTP errors: for private feeds it would contain the secret link.
-            status = getattr(getattr(exc, "response", None), "status_code", None)
-            reason = f"HTTP {status}" if status else (str(exc) if isinstance(exc, RuntimeError) else type(exc).__name__)
-            print(f"[newsletters] {label}: failed ({reason})")
-            notes.append((label, reason, feed["private"]))
-
-    posts.sort(key=lambda x: x["when"], reverse=True)
-    posts = posts[:NEWSLETTER_MAX_SHOWN]
-    public = [x for x in posts if not x["private"]]
-    private = [x for x in posts if x["private"]]
-    blocks += [_post_bullet(x) for x in public]
-    if private:
-        tag = paragraph("Paid subscriptions (private feeds)")
-        NEWSLETTER_PRIVATE_IDS.add(id(tag))
-        blocks.append(tag)
-        blocks += [_post_bullet(x) for x in private]
-    if not posts:
-        blocks.append(paragraph(f"No new posts in the last {NEWSLETTER_LOOKBACK_DAYS} days."))
-    if all_stats and len(posts) < len(all_stats):
-        # which feeds loaded but had nothing in the window (vs. failed to load, listed below)
-        quiet = [st for st in all_stats if not any(x["pub"] == st["pub"] for x in posts)]
-        for want_private in (False, True):
-            parts = [
-                f"{st['pub']}: " + (f"latest {st['newest'].astimezone(TZ):%b %d}" if st["newest"] else "feed loaded but empty")
-                for st in quiet if st["private"] == want_private
-            ]
-            if parts:
-                line = paragraph("(Loaded, nothing new: " + "; ".join(parts) + ")")
-                if want_private:
-                    NEWSLETTER_PRIVATE_IDS.add(id(line))
-                blocks.append(line)
-    grouped = {}
-    for label, reason, is_private in notes:
-        grouped.setdefault((reason, is_private), []).append(label)
-    for (reason, is_private), labels in grouped.items():
-        b = paragraph(f"(Couldn't load {len(labels)} feed{'s' if len(labels) != 1 else ''} - {reason}: {', '.join(labels)})")
-        if is_private:
-            NEWSLETTER_PRIVATE_IDS.add(id(b))
-        blocks.append(b)
+            posts = _fetch_posts_gmail(cutoff)
+        except Exception as exc:  # the password never appears in IMAP error text
+            print(f"[newsletters] Gmail failed ({type(exc).__name__}: {str(exc)[:200]})")
+            blocks.append(paragraph(
+                f"(Couldn't read the Gmail inbox - {type(exc).__name__}. Check the GOOGLE_ACCOUNT / "
+                "GOOGLE_ACCOUNT_KEY secrets and that IMAP is enabled in Gmail settings.)"))
+        else:
+            posts.sort(key=lambda x: x["when"], reverse=True)
+            print(f"[newsletters] Gmail: {len(posts)} emails in the last {NEWSLETTER_LOOKBACK_DAYS} days")
+            blocks += [_post_bullet(x) for x in posts[:NEWSLETTER_MAX_SHOWN]]
+            if len(posts) > NEWSLETTER_MAX_SHOWN:
+                blocks.append(paragraph(f"(+{len(posts) - NEWSLETTER_MAX_SHOWN} older emails not shown)"))
+            if not posts:
+                blocks.append(paragraph(f"No new emails in the last {NEWSLETTER_LOOKBACK_DAYS} days."))
+    # Whole section is inbox content: hidden from the website JSON unless NEWSLETTERS_PRIVATE_ON_WEBSITE is True.
+    NEWSLETTER_PRIVATE_IDS.update(id(b) for b in blocks)
     return blocks
+
 
 
 # ------------------------------ WEBSITE JSON --------------------------
