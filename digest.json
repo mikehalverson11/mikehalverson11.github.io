@@ -1,11 +1,30 @@
 {
- "generated": "2026-11-28T10:19:01-05:00",
+ "generated": "2026-11-29T10:21:19-05:00",
  "blocks": [
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Daily digest for Saturday, November 28, 2026"
+     "text": "Daily digest for Sunday, November 29, 2026"
+    }
+   ]
+  },
+  {
+   "type": "divider"
+  },
+  {
+   "type": "heading",
+   "parts": [
+    {
+     "text": "Today's reminders"
+    }
+   ]
+  },
+  {
+   "type": "todo",
+   "parts": [
+    {
+     "text": "Set Fantasy Football Lineup"
     }
    ]
   },
@@ -24,7 +43,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Now: 39F (feels 30F), Overcast"
+     "text": "Now: 42F (feels 34F), Overcast"
     }
    ]
   },
@@ -32,7 +51,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Today: Light drizzle, high 44F / low 35F, 46% chance of precipitation, wind up to 15 mph"
+     "text": "Today: Rain, high 49F / low 37F, 98% chance of precipitation, wind up to 16 mph"
     }
    ]
   },
@@ -51,7 +70,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "[NHL] Vegas Golden Knights 1 @ San Jose Sharks 4  (Final)"
+     "text": "[NHL] San Jose Sharks 3 @ Colorado Avalanche 6  (Final)"
     }
    ]
   },
@@ -60,14 +79,6 @@
    "parts": [
     {
      "text": "Coming up"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NHL] San Jose Sharks at Colorado Avalanche  - Sat Nov 28, 09:00 PM"
     }
    ]
   },
@@ -124,6 +135,30 @@
    "parts": [
     {
      "text": "[NHL] San Jose Sharks at New York Islanders  - Fri Dec 04, 07:00 PM"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NFL] San Francisco 49ers at New York Giants  - Sun Dec 06, 01:00 PM"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NHL] San Jose Sharks at Pittsburgh Penguins  - Sun Dec 06, 03:00 PM"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NBA] Sacramento Kings at Denver Nuggets  - Sun Dec 06, 09:00 PM"
     }
    ]
   },
@@ -209,7 +244,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1443: Skanderbeg and his forces liberate Kruja in central Albania and raise the Albanian flag."
+     "text": "1920: The Armenian Revolutionary Committee declares Armenia to be a Soviet Socialist Republic, starting 71 years of Soviet rule in Armenia"
     }
    ]
   },
@@ -217,7 +252,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1895: The first American automobile race takes place over the 54 miles from Chicago's Jackson Park to Evanston, Illinois. Frank Duryea wins in approximately 10 hours."
+     "text": "1952: U.S. President-elect Dwight D. Eisenhower fulfills a campaign promise by traveling to Korea to find out what can be done to end the conflict."
     }
    ]
   },
@@ -225,7 +260,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1958: First successful flight of SM-65 Atlas; the first operational intercontinental ballistic missile (ICBM), developed by the United States and the first member of the Atlas rocket family."
+     "text": "2025: The Government of Jordan officially announces the launch of the Amra City development project during a site visit by the Prime Minister."
     }
    ]
   },
@@ -372,36 +407,6 @@
    ]
   },
   {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "The Zach Lowe Show: "
-    },
-    {
-     "text": "Early Rookie Superlatives, State of the Timberwolves, and More!",
-     "url": "https://pdst.fm/e/traffic.megaphone.fm/GLT6830654907.mp3"
-    },
-    {
-     "text": "  (Wed Nov 25, 104 min)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Ones and Tooze: "
-    },
-    {
-     "text": "Nvidia and Cornucopia",
-     "url": "https://mgln.ai/e/211/traffic.megaphone.fm/FGP4812018425.mp3"
-    },
-    {
-     "text": "  (Wed Nov 25, 50 min)"
-    }
-   ]
-  },
-  {
    "type": "paragraph",
    "parts": [
     {
@@ -428,45 +433,6 @@
    "type": "divider"
   },
   {
-   "type": "heading",
-   "parts": [
-    {
-     "text": "New newsletter posts"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Chasing Sundays: "
-    },
-    {
-     "text": "Chasing Fridays: Narrow Head, Catherine Elicson, Evan Wednesday Q&A, more",
-     "url": "https://www.elienis.com/chasing-fridays-narrow-head-catherine-elicson-evan-wednesday-interview-more/"
-    },
-    {
-     "text": "  (Fri Nov 27) - Plus: Three new shoegaze(ish) projects ranging from mid to mighty."
-    }
-   ]
-  },
-  {
-   "type": "paragraph",
-   "parts": [
-    {
-     "text": "(Loaded, nothing new: the late review: latest Oct 29; Ettingermentum Newsletter: latest Nov 24)"
-    }
-   ]
-  },
-  {
-   "type": "paragraph",
-   "parts": [
-    {
-     "text": "(Couldn't load 4 feeds - HTTP 403: samkriss.substack.com, internetprincess.substack.com, connorwroesouthard.substack.com, capybaroness.substack.com)"
-    }
-   ]
-  },
-  {
    "type": "divider"
   },
   {
@@ -481,7 +447,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Because you're reading A Heart So White by Javier Marias:"
+     "text": "Because you're reading The Shame Of The Cities by Lincoln Steffense:"
     }
    ]
   },
@@ -497,8 +463,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Matices de la extrañeza en la narrativa de Javier Marías",
-     "url": "https://www.jstor.org/stable/40516121"
+     "text": "Upton Sinclair's Oil! and the Mexican Revolution",
+     "url": "https://www.jstor.org/stable/10.5406/amerlitereal.48.3.0251"
     }
    ]
   },
@@ -506,7 +472,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "jstor.org - Un caso tenaz de este trastorno es el que practica Javier Marías. En efecto: una seve- ra extrañeza habita en sus novelas, un contagio movilizado por el ..."
+     "text": "jstor.org - In contrast to Reed, muckraking journalist Lincoln Steffens, most famous for his articles detailing corruption in various American cities, collected in. The ..."
     }
    ]
   },
@@ -522,8 +488,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "A Heart So White",
-     "url": "https://www.ndbooks.com/book/a-heart-so-white/"
+     "text": "Editorial Observer; 'The Shame' That Lincoln Steffens ...",
+     "url": "https://www.nytimes.com/2004/04/11/opinion/editorial-observer-shame-that-lincoln-steffens-found-has-not-left-our-country.html"
     }
    ]
   },
@@ -531,7 +497,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "ndbooks.com - A Heart So White becomes a sort of anti-detective story of human nature. Intrigue; the sins of the father; the fraudulent and the genuine; marriage and strange ..."
+     "text": "nytimes.com - ''In all cities, the better classes -- the business men -- are the sources of corruption,'' Steffens wrote in ''The Shame of the Cities ..."
     }
    ]
   },
@@ -550,7 +516,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Pasta ca nunnata"
+     "text": "Three grand soups"
     }
    ]
   },
@@ -558,7 +524,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Pasta ca nunnata is a pasta dish originating in the Sicily region of Italy prepared with newborn fish, which may be anchovies, sardines, red mullet or bream, as well as spaghetti, olive oil, garlic, parsley, white wine and black pepper. Sardines are most common and preferred, especially in the Palermo area. Where bream is used, the most common species is common pandora, known as luvari, uvari or luari in Sicilian. Tomatoes are sometimes added, but this is less common."
+     "text": "The three grand soups of the world (Japanese: 世界三大スープ, Hepburn: sekai sandai sūpu) is a common term in Japan referring to four types of soup thought to be the best in the world. The origin of this term is unknown, though it was already in use by the 1980s."
     }
    ]
   },
@@ -566,7 +532,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "https://en.wikipedia.org/wiki/Pasta_ca_nunnata  (Wikipedia, CC BY-SA)"
+     "text": "https://en.wikipedia.org/wiki/Three_grand_soups  (Wikipedia, CC BY-SA)"
     }
    ]
   }
