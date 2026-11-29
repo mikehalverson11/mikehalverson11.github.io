@@ -14,6 +14,7 @@ Other env vars:
   GOOGLE_ACCOUNT      - Gmail address of the dedicated newsletter inbox
   GOOGLE_ACCOUNT_KEY  - Gmail App Password for that account (keep secret)
   PODCAST_PRIVATE_FEEDS - optional; Patreon/private feeds, one per line as 'Name | URL' (keep secret)
+  ARENA_ACCESS_TOKEN  - optional; Are.na personal access token (only needed for private channels)
 """
 import html
 import imaplib
@@ -100,9 +101,14 @@ NEW_MUSIC_MAX_NAME_LOOKUPS = 60  # cap on slow by-name artist lookups (1 per ~se
 # Update these when you start a new book. extra_keywords are optional topics.
 CURRENT_BOOK = {
     "title": "The Shame Of The Cities",
-    "author": "Lincoln Steffense",
+    "author": "Lincoln Steffens",
     "extra_keywords": "muckraking journalism corruption",
 }
+
+# Random links from an Are.na channel (public channels need no token).
+ARENA_CHANNEL = "daily-digest-links"   # channel slug (from are.na/mich-halv/daily-digest-links) or numeric id
+ARENA_LINK_COUNT = 5                   # how many random links to show each day
+ARENA_MAX_PAGE_FETCHES = 6             # safety cap on API calls per run (Are.na asks clients not to crawl)
 
 INDEXES = {"S&P 500 (SPY)": "SPY", "Nasdaq 100 (QQQ)": "QQQ", "Dow (DIA)": "DIA"}
 WATCHLIST = ["AAPL", "VOO", "NVDA"]
@@ -148,6 +154,7 @@ LASTFM_KEY = os.environ.get("LASTFM_API_KEY", "")      # optional: new-music sec
 LASTFM_USER = os.environ.get("LASTFM_USER", "")
 MUSICBRAINZ_CONTACT = os.environ.get("MUSICBRAINZ_CONTACT", "personal project")  # an email is polite
 SERPAPI_KEY = os.environ.get("SERPAPI_API_KEY", "")    # optional: web search for the reading section
+ARENA_TOKEN = os.environ.get("ARENA_ACCESS_TOKEN", "").strip()  # optional: only for private channels
 NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "")        # optional: phone push via ntfy.sh
 NOTION_USER_ID = os.environ.get("NOTION_USER_ID", "")  # optional: @-mention yourself on the page
 GOOGLE_ACCOUNT = os.environ.get("GOOGLE_ACCOUNT", "").strip()                      # Gmail address for newsletters
@@ -193,6 +200,13 @@ def linked_paragraph(label, url):
         "type": "paragraph",
         "paragraph": {"rich_text": [{"type": "text", "text": {"content": label[:2000], "link": {"url": url}}}]},
     }
+
+
+def link_bullet(label, url, tail=""):
+    parts = [{"type": "text", "text": {"content": label[:300], "link": {"url": url}}}]
+    if tail:
+        parts.append({"type": "text", "text": {"content": tail[:1500]}})
+    return {"object": "block", "type": "bulleted_list_item", "bulleted_list_item": {"rich_text": parts}}
 
 
 def todo(text):
@@ -1141,6 +1155,82 @@ def newsletter_blocks(now):
 
 
 
+# ------------------------------ ARE.NA LINKS --------------------------
+def _arena_get(page, per=100):
+    """One page of a channel's contents from the Are.na v3 API."""
+    headers = {
+        "User-Agent": f"daily-digest/0.1 (+{WIKI_CONTACT})",  # Are.na asks clients to identify themselves
+        "Accept": "application/json",
+    }
+    if ARENA_TOKEN:
+        headers["Authorization"] = f"Bearer {ARENA_TOKEN}"
+    r = requests.get(
+        f"https://api.are.na/v3/channels/{quote(str(ARENA_CHANNEL), safe='')}/contents",
+        params={"page": page, "per": per}, headers=headers, timeout=20,
+    )
+    r.raise_for_status()
+    return r.json()
+
+
+def _arena_link(item):
+    """(title, url) for a block that points at a web page, else None (images, text, channels...)."""
+    if not isinstance(item, dict):
+        return None
+    src = item.get("source")
+    url = (src.get("url") if isinstance(src, dict) else src) or item.get("url") or ""
+    if not isinstance(url, str) or not url.startswith("http"):
+        return None
+    src_title = src.get("title") if isinstance(src, dict) else ""
+    title = (item.get("title") or src_title or "").strip()
+    return (title or urlparse(url).netloc.removeprefix("www.")), url
+
+
+def arena_blocks():
+    """ARENA_LINK_COUNT random links from the Are.na channel.
+
+    Cheap on purpose: one request learns the channel size, then we draw random positions and only
+    fetch the pages those positions fall on (usually 1-3 requests in total), never the whole channel.
+    """
+    blocks = [heading("From your Are.na")]
+    try:
+        first = _arena_get(1)
+        first_items = first.get("data") or []
+        meta = first.get("meta") or {}
+        total = int(meta.get("total_count") or len(first_items))
+        per = int(meta.get("per_page") or len(first_items) or 100)
+        if not total or not per:
+            return blocks + [paragraph("The Are.na channel looks empty.")]
+
+        pages, fetches = {1: first_items}, 1
+        picked, seen_urls = [], set()
+        # Draw positions at random; skip blocks that aren't links (images, text) and duplicates.
+        for idx in random.sample(range(total), min(total, ARENA_LINK_COUNT * 12)):
+            page = idx // per + 1
+            if page not in pages:
+                if fetches >= ARENA_MAX_PAGE_FETCHES:
+                    continue  # budget spent: only use positions on pages we already have
+                time.sleep(0.3)
+                pages[page] = _arena_get(page).get("data") or []
+                fetches += 1
+            offset = idx % per
+            link = _arena_link(pages[page][offset]) if offset < len(pages[page]) else None
+            if link and link[1] not in seen_urls:
+                seen_urls.add(link[1])
+                picked.append(link)
+                if len(picked) == ARENA_LINK_COUNT:
+                    break
+
+        if not picked:
+            return blocks + [paragraph("No links found in the Are.na channel today.")]
+        for title, url in picked:
+            blocks.append(link_bullet(title, url, f"  ({urlparse(url).netloc.removeprefix('www.')})"))
+        print(f"[arena] {len(picked)} links from {total} blocks ({fetches} API calls)")
+    except Exception as exc:
+        status = getattr(getattr(exc, "response", None), "status_code", None)
+        blocks.append(paragraph(f"Are.na links unavailable ({'HTTP ' + str(status) if status else type(exc).__name__})"))
+    return blocks
+
+
 # ------------------------------ WEBSITE JSON --------------------------
 _KIND = {"heading_2": "heading", "paragraph": "paragraph", "bulleted_list_item": "bullet", "to_do": "todo"}
 
@@ -1366,6 +1456,7 @@ def main():
     body += podcast_blocks(now) + [divider()]
     body += newsletter_blocks(now) + [divider()]
     body += article_blocks() + [divider()]
+    body += arena_blocks() + [divider()]
     body += dish_blocks()
 
     blocks = header + reminders + body  # identical content for Notion and the website
