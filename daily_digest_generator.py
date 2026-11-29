@@ -99,9 +99,9 @@ NEW_MUSIC_MAX_NAME_LOOKUPS = 60  # cap on slow by-name artist lookups (1 per ~se
 # Book you're currently reading -> used to find a related scholarly article.
 # Update these when you start a new book. extra_keywords are optional topics.
 CURRENT_BOOK = {
-    "title": "A Heart So White",
-    "author": "Javier Marias",
-    "extra_keywords": "MacBeth Spain",
+    "title": "The Shame Of The Cities",
+    "author": "Lincoln Steffense",
+    "extra_keywords": "muckraking journalism corruption",
 }
 
 INDEXES = {"S&P 500 (SPY)": "SPY", "Nasdaq 100 (QQQ)": "QQQ", "Dow (DIA)": "DIA"}
