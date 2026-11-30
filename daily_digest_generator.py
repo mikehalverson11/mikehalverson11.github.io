@@ -86,7 +86,7 @@ PODCASTS_PRIVATE_ON_WEBSITE = True   # True: Patreon/private episodes also appea
 NEWSLETTER_LOOKBACK_DAYS = 3         # show emails received in the last N days
 NEWSLETTER_MAX_SHOWN = 30            # cap on how many are listed
 NEWSLETTER_SKIP_SENDERS = ()         # optional: skip senders containing any of these, e.g. ("accounts.google.com",)
-NEWSLETTERS_PRIVATE_ON_WEBSITE = False  # True: inbox emails also appear on the website JSON (False keeps them Notion-only)
+NEWSLETTERS_PRIVATE_ON_WEBSITE = True  # True: inbox emails also appear on the website JSON (False keeps them Notion-only)
 
 # New music from artists you scrobble on Last.fm (needs LASTFM_API_KEY + LASTFM_USER secrets)
 LASTFM_LOOKBACK_DAYS = 730     # build your artist list from the last N days of listening (730 = 2 years)
