@@ -1,11 +1,11 @@
 {
- "generated": "2026-11-29T10:21:19-05:00",
+ "generated": "2026-11-30T09:42:49-05:00",
  "blocks": [
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Daily digest for Sunday, November 29, 2026"
+     "text": "Daily digest for Monday, November 30, 2026"
     }
    ]
   },
@@ -24,7 +24,7 @@
    "type": "todo",
    "parts": [
     {
-     "text": "Set Fantasy Football Lineup"
+     "text": "Set Fantasy Basketball Lineup"
     }
    ]
   },
@@ -43,15 +43,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Now: 42F (feels 34F), Overcast"
-    }
-   ]
-  },
-  {
-   "type": "paragraph",
-   "parts": [
-    {
-     "text": "Today: Rain, high 49F / low 37F, 98% chance of precipitation, wind up to 16 mph"
+     "text": "Weather unavailable (HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=20))"
     }
    ]
   },
@@ -70,7 +62,15 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "[NHL] San Jose Sharks 3 @ Colorado Avalanche 6  (Final)"
+     "text": "[NBA] Minnesota Timberwolves 116 @ Sacramento Kings 98  (Final)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NFL] Seattle Seahawks 17 @ San Francisco 49ers 20  (Final)"
     }
    ]
   },
@@ -79,22 +79,6 @@
    "parts": [
     {
      "text": "Coming up"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NFL] Seattle Seahawks at San Francisco 49ers  - Sun Nov 29, 04:25 PM"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NBA] Minnesota Timberwolves at Sacramento Kings  - Sun Nov 29, 09:00 PM"
     }
    ]
   },
@@ -177,7 +161,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "S&P 500 (SPY): 728.32  ▲ +11.62 (+1.62%)"
+     "text": "S&P 500 (SPY): 731.08  ▲ +2.76 (+0.38%)"
     }
    ]
   },
@@ -185,7 +169,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Nasdaq 100 (QQQ): 650.99  ▲ +17.06 (+2.69%)"
+     "text": "Nasdaq 100 (QQQ): 655.49  ▲ +4.50 (+0.69%)"
     }
    ]
   },
@@ -193,7 +177,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Dow (DIA): 507.60  ▲ +6.33 (+1.26%)"
+     "text": "Dow (DIA): 508.56  ▲ +0.96 (+0.19%)"
     }
    ]
   },
@@ -209,7 +193,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "AAPL: 358.54  ▲ +2.96 (+0.83%)"
+     "text": "AAPL: 357.41  ▼ -1.13 (-0.32%)"
     }
    ]
   },
@@ -217,7 +201,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "VOO: 669.79  ▲ +10.92 (+1.66%)"
+     "text": "VOO: 672.02  ▲ +2.23 (+0.33%)"
     }
    ]
   },
@@ -225,7 +209,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "NVDA: 150.49  ▲ +1.19 (+0.80%)"
+     "text": "NVDA: 147.71  ▼ -2.78 (-1.85%)"
     }
    ]
   },
@@ -244,7 +228,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1920: The Armenian Revolutionary Committee declares Armenia to be a Soviet Socialist Republic, starting 71 years of Soviet rule in Armenia"
+     "text": "1872: The first-ever international football match takes place at Hamilton Crescent, Glasgow, between Scotland and England."
     }
    ]
   },
@@ -252,7 +236,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1952: U.S. President-elect Dwight D. Eisenhower fulfills a campaign promise by traveling to Korea to find out what can be done to end the conflict."
+     "text": "1941: The Holocaust: The SS-Einsatzgruppen round up roughly 25,000 Jews from the Riga Ghetto and kill them in the Rumbula massacre."
     }
    ]
   },
@@ -260,7 +244,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "2025: The Government of Jordan officially announces the launch of the Amra City development project during a site visit by the Prime Minister."
+     "text": "1967: The People's Republic of Southern Yemen gains its independence from the United Kingdom"
     }
    ]
   },
@@ -302,21 +286,6 @@
     },
     {
      "text": " (EP, out 2026-12-04)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "2026-11-23  "
-    },
-    {
-     "text": "Power Trip - Mutual Death Warrant",
-     "url": "https://musicbrainz.org/release-group/5eefe407-6a04-48c7-b7f6-6c57d690734f"
-    },
-    {
-     "text": " (Single)"
     }
    ]
   },
@@ -381,6 +350,22 @@
    ]
   },
   {
+   "type": "paragraph",
+   "parts": [
+    {
+     "text": "(MusicBrainz was unavailable for 1 of 15 checks, so some artists were not covered today.)"
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "parts": [
+    {
+     "text": "(20 lower-ranked artists skipped; couldn't be matched without a slow lookup.)"
+    }
+   ]
+  },
+  {
    "type": "divider"
   },
   {
@@ -395,22 +380,14 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Pablo Torre Finds Out: "
+     "text": "Doomscroll: "
     },
     {
-     "text": "Share & GTA & Tell with Desus Nice and Jason Schreier",
-     "url": "https://shows.acast.com/pablo-torre-finds-out/episodes/6b075162fa47a6b2e4897da2"
+     "text": "DS 60: Yung Chomsky",
+     "url": "https://www.patreon.com/joshuacitarella/posts/ds-60-yung-176263742"
     },
     {
-     "text": "  (Fri Nov 27, 46 min)"
-    }
-   ]
-  },
-  {
-   "type": "paragraph",
-   "parts": [
-    {
-     "text": "Members-only (Patreon / private feeds)"
+     "text": "  (Mon Nov 30, 68 min)"
     }
    ]
   },
@@ -418,14 +395,14 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Chapo Trap House: "
+     "text": "The Zach Lowe Show: "
     },
     {
-     "text": "1092 - Oh, That’s Goren of my Comfort Character feat. Katherine Krueger (11/26/26)",
-     "url": "https://www.patreon.com/chapotraphouse/posts/1092-oh-thats-of-176300449"
+     "text": "Spurs Back on Top, Hawks on the Rise, Celtics Stumble, and More!",
+     "url": "https://pdst.fm/e/traffic.megaphone.fm/GLT1909760295.mp3"
     },
     {
-     "text": "  (Thu Nov 26, 110 min)"
+     "text": "  (Mon Nov 30, 92 min)"
     }
    ]
   },
@@ -447,7 +424,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Because you're reading The Shame Of The Cities by Lincoln Steffense:"
+     "text": "Because you're reading The Shame Of The Cities by Lincoln Steffens:"
     }
    ]
   },
@@ -488,8 +465,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Editorial Observer; 'The Shame' That Lincoln Steffens ...",
-     "url": "https://www.nytimes.com/2004/04/11/opinion/editorial-observer-shame-that-lincoln-steffens-found-has-not-left-our-country.html"
+     "text": "The Shame of the Cities",
+     "url": "https://en.wikipedia.org/wiki/The_Shame_of_the_Cities"
     }
    ]
   },
@@ -497,7 +474,78 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "nytimes.com - ''In all cities, the better classes -- the business men -- are the sources of corruption,'' Steffens wrote in ''The Shame of the Cities ..."
+     "text": "en.wikipedia.org - Though Steffens' reporting did expose the broader public to examples of corruption in some major American cities, Steffens points out in The Shame of the Cities ..."
+    }
+   ]
+  },
+  {
+   "type": "divider"
+  },
+  {
+   "type": "heading",
+   "parts": [
+    {
+     "text": "From your Are.na"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=i-went-to-a-zyn-exclusive-concert-in-nashville&_bhlid=a2...",
+     "url": "http://wired.com/story/hasan-pikers-starter-pack/?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=i-went-to-a-zyn-exclusive-concert-in-nashville&_bhlid=a21d09d8619ef7dd2457d6aeb83c885475f87109"
+    },
+    {
+     "text": "  (wired.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Client Challenge",
+     "url": "https://www.jstor.org/stable/2930378"
+    },
+    {
+     "text": "  (jstor.org)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "tom-bissell-video-game-cocaine-addiction",
+     "url": "https://www.theguardian.com/theobserver/2010/mar/21/tom-bissell-video-game-cocaine-addiction"
+    },
+    {
+     "text": "  (theguardian.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "The Internet Broke Our Taste. Will A.I. Destroy It for Good?",
+     "url": "https://www.nytimes.com/2026/11/20/magazine/ai-slop-taste-aesthetic-silicon-valley.html?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=the-far-right-kids-aren-t-alright&_bhlid=043550090d41027cd3d527a7faa816e8cbdbe9da"
+    },
+    {
+     "text": "  (nytimes.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Opinion | I Spent a Year Talking to Anthropic Employees. Here’s What They Believe.",
+     "url": "https://www.nytimes.com/2026/11/18/opinion/anthropic-ai-openai.html?unlocked_article_code=1.RVE.AUKz.AkiqfoAGG5ph&smid=url-share"
+    },
+    {
+     "text": "  (nytimes.com)"
     }
    ]
   },
@@ -513,10 +561,14 @@
    ]
   },
   {
+   "type": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Pitepalt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Three grand soups"
+     "text": "Pitepalt"
     }
    ]
   },
@@ -524,7 +576,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "The three grand soups of the world (Japanese: 世界三大スープ, Hepburn: sekai sandai sūpu) is a common term in Japan referring to four types of soup thought to be the best in the world. The origin of this term is unknown, though it was already in use by the 1980s."
+     "text": "Pitepalt (Swedish pronunciation: [ˈpiːtɛˈpaltː]; see palt) is a Swedish dish related to kroppkakor or meat-filled dumplings. It is especially associated with the city of Piteå  in Norrbotten County,  thought to be its place of origin."
     }
    ]
   },
@@ -532,7 +584,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "https://en.wikipedia.org/wiki/Three_grand_soups  (Wikipedia, CC BY-SA)"
+     "text": "https://en.wikipedia.org/wiki/Pitepalt  (Wikipedia, CC BY-SA)"
     }
    ]
   }
