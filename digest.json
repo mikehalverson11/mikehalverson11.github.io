@@ -1,11 +1,11 @@
 {
- "generated": "2026-11-30T09:42:49-05:00",
+ "generated": "2026-12-01T09:38:55-05:00",
  "blocks": [
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Daily digest for Monday, November 30, 2026"
+     "text": "Daily digest for Tuesday, December 01, 2026"
     }
    ]
   },
@@ -24,7 +24,15 @@
    "type": "todo",
    "parts": [
     {
-     "text": "Set Fantasy Basketball Lineup"
+     "text": "Fantasy Football Waivers Day"
+    }
+   ]
+  },
+  {
+   "type": "todo",
+   "parts": [
+    {
+     "text": "Pay Rent"
     }
    ]
   },
@@ -43,7 +51,15 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Weather unavailable (HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=20))"
+     "text": "Now: 38F (feels 32F), Overcast"
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "parts": [
+    {
+     "text": "Today: Overcast, high 41F / low 35F, 2% chance of precipitation, wind up to 7 mph"
     }
    ]
   },
@@ -62,15 +78,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "[NBA] Minnesota Timberwolves 116 @ Sacramento Kings 98  (Final)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NFL] Seattle Seahawks 17 @ San Francisco 49ers 20  (Final)"
+     "text": "[NBA] New Orleans Pelicans 113 @ Sacramento Kings 105  (Final)"
     }
    ]
   },
@@ -79,14 +87,6 @@
    "parts": [
     {
      "text": "Coming up"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NBA] New Orleans Pelicans at Sacramento Kings  - Mon Nov 30, 10:00 PM"
     }
    ]
   },
@@ -147,6 +147,14 @@
    ]
   },
   {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NHL] Seattle Kraken at San Jose Sharks  - Tue Dec 08, 10:00 PM"
+    }
+   ]
+  },
+  {
    "type": "divider"
   },
   {
@@ -161,7 +169,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "S&P 500 (SPY): 731.08  ▲ +2.76 (+0.38%)"
+     "text": "S&P 500 (SPY): 734.72  ▲ +1.80 (+0.25%)"
     }
    ]
   },
@@ -169,7 +177,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Nasdaq 100 (QQQ): 655.49  ▲ +4.50 (+0.69%)"
+     "text": "Nasdaq 100 (QQQ): 659.87  ▲ +1.72 (+0.26%)"
     }
    ]
   },
@@ -177,7 +185,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Dow (DIA): 508.56  ▲ +0.96 (+0.19%)"
+     "text": "Dow (DIA): 507.72  ▲ +0.29 (+0.06%)"
     }
    ]
   },
@@ -193,7 +201,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "AAPL: 357.41  ▼ -1.13 (-0.32%)"
+     "text": "AAPL: 351.26  ▼ -2.74 (-0.77%)"
     }
    ]
   },
@@ -201,7 +209,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "VOO: 672.02  ▲ +2.23 (+0.33%)"
+     "text": "VOO: 675.41  ▲ +2.57 (+0.38%)"
     }
    ]
   },
@@ -209,7 +217,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "NVDA: 147.71  ▼ -2.78 (-1.85%)"
+     "text": "NVDA: 156.35  ▲ +3.80 (+2.49%)"
     }
    ]
   },
@@ -228,7 +236,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1872: The first-ever international football match takes place at Hamilton Crescent, Glasgow, between Scotland and England."
+     "text": "1420: Henry V of England enters Paris alongside his father-in-law King Charles VI of France."
     }
    ]
   },
@@ -236,7 +244,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1941: The Holocaust: The SS-Einsatzgruppen round up roughly 25,000 Jews from the Riga Ghetto and kill them in the Rumbula massacre."
+     "text": "1941: World War II: Fiorello La Guardia, Mayor of New York City and Director of the Office of Civilian Defense, signs Administrative Order 9, creating the Civil Air Patrol."
     }
    ]
   },
@@ -244,7 +252,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1967: The People's Republic of Southern Yemen gains its independence from the United Kingdom"
+     "text": "1997: Fourteen-year-old Michael Carneal opens fire at a group of students in Heath High School in West Paducah, Kentucky, killing three and injuring five."
     }
    ]
   },
@@ -260,108 +268,10 @@
    ]
   },
   {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "2026-12-11  "
-    },
-    {
-     "text": "Daniel Avery - He Walked Until He Couldn’t / Isolation",
-     "url": "https://musicbrainz.org/release-group/7ef5e8ea-990c-44c2-8f84-74edc224ab6f"
-    },
-    {
-     "text": " (Single, out 2026-12-11)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "2026-12-04  "
-    },
-    {
-     "text": "yeule - a+e",
-     "url": "https://musicbrainz.org/release-group/b05ddd22-a10f-44b7-bfb5-b70e53bf2d5e"
-    },
-    {
-     "text": " (EP, out 2026-12-04)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "2026-11-19  "
-    },
-    {
-     "text": "Phoebe Bridgers - Anything",
-     "url": "https://musicbrainz.org/release-group/9732617e-3362-4454-8391-537be2b12e2e"
-    },
-    {
-     "text": " (EP)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "2026-11-19  "
-    },
-    {
-     "text": "Phoebe Bridgers - Anything",
-     "url": "https://musicbrainz.org/release-group/21ad1751-4684-4f2f-b22b-24487e1a21a3"
-    },
-    {
-     "text": " (Single)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "2026-11-18  "
-    },
-    {
-     "text": "Truth Club - Seeli/Hard to Change",
-     "url": "https://musicbrainz.org/release-group/e3e9ca6b-b88e-449a-931b-e965cb0ed574"
-    },
-    {
-     "text": " (Single)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "2026-11-17  "
-    },
-    {
-     "text": "Julien Baker - Hound",
-     "url": "https://musicbrainz.org/release-group/d1c28313-ba99-41b9-92bb-31f5dfee3301"
-    },
-    {
-     "text": " (Single)"
-    }
-   ]
-  },
-  {
    "type": "paragraph",
    "parts": [
     {
-     "text": "(MusicBrainz was unavailable for 1 of 15 checks, so some artists were not covered today.)"
-    }
-   ]
-  },
-  {
-   "type": "paragraph",
-   "parts": [
-    {
-     "text": "(20 lower-ranked artists skipped; couldn't be matched without a slow lookup.)"
+     "text": "New music lookup unavailable (403 Client Error: Forbidden for url: https://ws.audioscrobbler.com/2.0/?method=user.gettopartists&user=Halvy4&api_key=6b366d8dc031d9902564bd608756270e&format=json&period=12month&limit=250)"
     }
    ]
   },
@@ -373,6 +283,21 @@
    "parts": [
     {
      "text": "New podcast episodes"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Pablo Torre Finds Out: "
+    },
+    {
+     "text": "The Voice We Lost Too Soon (PTFO Vault)",
+     "url": "https://shows.acast.com/pablo-torre-finds-out/episodes/the-voice-we-lost-too-soon-ptfo-vault"
+    },
+    {
+     "text": "  (Tue Dec 01, 37 min)"
     }
    ]
   },
@@ -398,16 +323,122 @@
      "text": "The Zach Lowe Show: "
     },
     {
-     "text": "Spurs Back on Top, Hawks on the Rise, Celtics Stumble, and More!",
+     "text": "Spurs Back on Top, Hawks on the Rise, Celtics Stumble, Wizards Coaching Change and More!",
      "url": "https://pdst.fm/e/traffic.megaphone.fm/GLT1909760295.mp3"
     },
     {
-     "text": "  (Mon Nov 30, 92 min)"
+     "text": "  (Mon Nov 30, 91 min)"
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "parts": [
+    {
+     "text": "Members-only (Patreon / private feeds)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "TrueAnon: "
+    },
+    {
+     "text": "BONUS: Constantino",
+     "url": "https://www.patreon.com/TrueAnonPod/posts/bonus-176821710"
+    },
+    {
+     "text": "  (Mon Nov 30, 82 min)"
     }
    ]
   },
   {
    "type": "divider"
+  },
+  {
+   "type": "heading",
+   "parts": [
+    {
+     "text": "New newsletter posts"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Garbage Day: "
+    },
+    {
+     "text": "Silicon Valley doesn't care about email anymore",
+     "url": "https://elink835.www.garbageday.email/ss/c/u001.Qr6Ovh5taOidqUa5P-dRpe1McpL1EdNErS546cDbqU0qiRdRj7l10N3vN1NL6I11jP-RNkM-Mp_DOcurGddvbRbUAX_RM2d-A0Fv5svD-yd4pLxlugI4rYYoho0ql1EHh7PSPgaD5-wvC8NXkfhzy7wb79uHzZeY64tJqo2cVyvTR0h5ojuCmbKJDFVlNQLs66H3E-bM0277iG1zHcdRK4apUr3Rb-RFxUGrJG7CEJvVI4vtYf5hImS5yX2DUcB0w0IC4SZfTtfR0T29ZLH4Lh8jQXIzI2NTLXCya7kcpuHn1dT1p1AdP9Srintr4aoBHuQrFjdTJghKkYP9ETA9bkHGHu0YLoqZ7X6BmCYpU5UOQT_HgpnJ9vvByvXfPvzh6yfHu7bnUl9mjb7bGo9qzH1yQT3JYUfUVVsIXe4-YQydNVcRghZYDA6SGsBWkSwE-DyxUXE3v9V_4R_IKS04NMI3zwjymif9U3VZTkptsYphebmZFTEnNUWuNk1UUIR3ZMPT__BUb4pux6uIGDmLIIZxyFa-LqV1pwmzyr8klsDW-LPd5YKy0SlPVcqGcCrYme1KjinIgFvWLAMis5NIK2bZBc5p-dgTk0gQdAsAyLHkVJyzC9VN3JCENIdDlHOiwvzbLw6zOfCs1kqnrfIyWydu-8_0xFeuJOzh4r5rZtNZLdekycyY2DjclHA2pzGRCVFa-yi9VWHoCTy0vrTfuGlMIrrQb_q_4zkoVFkEZUICdQh-8hRyI5hOWH4dojDE6ioPW5ChWOI7tVL1Qu1foHI57iYcE63WPWrtmmhKY_c9QvDUwxWup5b0Hx8CNikY/4w6/4I7IAH71Txu1gyw123W3jA/h0/h001.xdYv7OrN27PCt9ZX_SQKISQkfWvvEk9hJhOw_I5ZtvU"
+    },
+    {
+     "text": "  (Mon Nov 30) - ---------- View image: ( Caption: -------------------- To celebrate our truly nuts 2026, we’re giving away a free 30-day trial of premium Garbage Day content. C..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Discordia Review: "
+    },
+    {
+     "text": "Margaret Atwood’s memoir is mind-numbing (and insane)",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261130152120.3.345c61375afdd8ca%40mg2.substack.com%3E"
+    },
+    {
+     "text": "  (Mon Nov 30) - View this post on the web at Most memoirs are mind-numbing. In fact, there is no form of literature more prone to being mind-numbing than that of “the memoir”—t..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Connor Wroe Southard from A Lonely Impulse of Delight: "
+    },
+    {
+     "text": "This is supposed to be hard",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261130143347.3.1ea00d1da89312d7%40mg2.substack.com%3E"
+    },
+    {
+     "text": "  (Mon Nov 30) - View this post on the web at Yet another writer [ ] is in an imbroglio over AI use. I previously wrote about [ ] an earlier AI fiction scandal. Since we all hav..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Substack: "
+    },
+    {
+     "text": "Connor Wroe Southard, Eris, and Chris Arnade posted new notes",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261130134207.3.d8f1e520294a9169.ng3aquxe%40mg-d1.substack.com%3E"
+    },
+    {
+     "text": "  (Mon Nov 30) - I think I’m going to try usually just ‘removing’ condescending and otherwise annoying replies. I’ve been quick to block, but there aren’t many users of this sit..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Derek Thompson: "
+    },
+    {
+     "text": "My 17 Favorite Books of 2026",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261130110303.3.9cb407b63b300068%40mg-d0.substack.com%3E"
+    },
+    {
+     "text": "  (Mon Nov 30) - View this post on the web at When my second child was born, I stopped reading books. Kind of. With my arms constantly filled with bottle parts, towels, blankets..."
+    }
+   ]
   },
   {
    "type": "divider"
@@ -440,8 +471,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Upton Sinclair's Oil! and the Mexican Revolution",
-     "url": "https://www.jstor.org/stable/10.5406/amerlitereal.48.3.0251"
+     "text": "Lincoln Steffens: The Muckraker Reconsidered",
+     "url": "https://www.jstor.org/stable/3485306"
     }
    ]
   },
@@ -449,7 +480,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "jstor.org - In contrast to Reed, muckraking journalist Lincoln Steffens, most famous for his articles detailing corruption in various American cities, collected in. The ..."
+     "text": "jstor.org - Lincoln Steffens: Muckraker Reconsidered dents they should seek power on the campus, should be represented in the selection of faculty, administrators and ..."
     }
    ]
   },
@@ -465,8 +496,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "The Shame of the Cities",
-     "url": "https://en.wikipedia.org/wiki/The_Shame_of_the_Cities"
+     "text": "Political Bosses: Analysis of Steffens & Plunkitt on Graft",
+     "url": "https://www.studocu.com/en-us/document/early-college-academy-la-trade-tech-college/us-history/politicalbossesstudentmaterials/119693241"
     }
    ]
   },
@@ -474,7 +505,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "en.wikipedia.org - Though Steffens' reporting did expose the broader public to examples of corruption in some major American cities, Steffens points out in The Shame of the Cities ..."
+     "text": "studocu.com - Lincoln Steffens: A muckraker who exposed corruption in American cities through his work, notably 'The Shame of the Cities'. · George Plunkitt: A political boss ..."
     }
    ]
   },
@@ -493,47 +524,11 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=i-went-to-a-zyn-exclusive-concert-in-nashville&_bhlid=a2...",
-     "url": "http://wired.com/story/hasan-pikers-starter-pack/?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=i-went-to-a-zyn-exclusive-concert-in-nashville&_bhlid=a21d09d8619ef7dd2457d6aeb83c885475f87109"
+     "text": "The perpetual present-tense",
+     "url": "https://internetprincess.substack.com/p/the-perpetual-present-tense?utm_source=post-email-title&publication_id=69119&post_id=155105872&utm_campaign=email-post-title&isFreemail=true&r=3htru&triedRedirect=true"
     },
     {
-     "text": "  (wired.com)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Client Challenge",
-     "url": "https://www.jstor.org/stable/2930378"
-    },
-    {
-     "text": "  (jstor.org)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "tom-bissell-video-game-cocaine-addiction",
-     "url": "https://www.theguardian.com/theobserver/2010/mar/21/tom-bissell-video-game-cocaine-addiction"
-    },
-    {
-     "text": "  (theguardian.com)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "The Internet Broke Our Taste. Will A.I. Destroy It for Good?",
-     "url": "https://www.nytimes.com/2026/11/20/magazine/ai-slop-taste-aesthetic-silicon-valley.html?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=the-far-right-kids-aren-t-alright&_bhlid=043550090d41027cd3d527a7faa816e8cbdbe9da"
-    },
-    {
-     "text": "  (nytimes.com)"
+     "text": "  (internetprincess.substack.com)"
     }
    ]
   },
@@ -550,6 +545,42 @@
    ]
   },
   {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Why does everything feel so joyless? Welcome to the age of decadence without pleasure | Michèle Mendelssohn and Charlie Tyson",
+     "url": "https://www.theguardian.com/us-news/ng-interactive/2026/jul/26/age-of-decadence-pleasure-ai?fbclid=IwY2xjawTTTiRleHRuA2FlbQIxMQBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEeNZJ1-ExeKyH9MsWplKb7d43z-b7_8r3oVVpxE4OcJQVl9_S5hvsqcoYJAs8_aem_NQXrKnUrnIqv0Qq9jvLQUQ"
+    },
+    {
+     "text": "  (theguardian.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "The University as Giant App | Los Angeles Review of Books",
+     "url": "https://lareviewofbooks.org/article/rule-world-education-power-stanford-tech-theo-baker/?fbclid=IwY2xjawSmwJ9leHRuA2FlbQIxMQBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEednxIvaw0ikdys7g5Y4G0VndetEJvcraYiO-rrrBFsXtj12-rwrpoBh1H3M0_aem_eF_gMo1oJLrEQM7cfBz38Q"
+    },
+    {
+     "text": "  (lareviewofbooks.org)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Jarvis Cocker: how Tom Wolfe’s The Electric Kool‑Aid Acid Test changed my life",
+     "url": "https://www.theguardian.com/books/2018/may/17/road-trip-how-tom-wolfes-acid-test-changed-the-way-we-see-the-world"
+    },
+    {
+     "text": "  (theguardian.com)"
+    }
+   ]
+  },
+  {
    "type": "divider"
   },
   {
@@ -562,13 +593,13 @@
   },
   {
    "type": "image",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Pitepalt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Lalab_platter_and_Sambal.jpg/960px-Lalab_platter_and_Sambal.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Pitepalt"
+     "text": "Lalab"
     }
    ]
   },
@@ -576,7 +607,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Pitepalt (Swedish pronunciation: [ˈpiːtɛˈpaltː]; see palt) is a Swedish dish related to kroppkakor or meat-filled dumplings. It is especially associated with the city of Piteå  in Norrbotten County,  thought to be its place of origin."
+     "text": "Lalab (Sundanese: ᮜᮜᮘ᮪; Indonesian: lalap/lalapan) is a Sundanese raw vegetable salad served with sambal terasi popular and originated in West and Banten regions of Java, Indonesia.\nAny edible vegetables can be made into lalab. However, the most common raw vegetables are cucumber, tomato, cabbage, lettuce, lemon basil, leunca, and long beans. While the blanched or boiled vegetables may include amaranth, papaya leaves, and chayote."
     }
    ]
   },
@@ -584,7 +615,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "https://en.wikipedia.org/wiki/Pitepalt  (Wikipedia, CC BY-SA)"
+     "text": "https://en.wikipedia.org/wiki/Lalab  (Wikipedia, CC BY-SA)"
     }
    ]
   }
