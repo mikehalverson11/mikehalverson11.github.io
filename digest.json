@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-01T09:38:55-05:00",
+ "generated": "2026-12-02T09:23:11-05:00",
  "blocks": [
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Daily digest for Tuesday, December 01, 2026"
+     "text": "Daily digest for Wednesday, December 02, 2026"
     }
    ]
   },
@@ -17,14 +17,6 @@
    "parts": [
     {
      "text": "Today's reminders"
-    }
-   ]
-  },
-  {
-   "type": "todo",
-   "parts": [
-    {
-     "text": "Fantasy Football Waivers Day"
     }
    ]
   },
@@ -51,7 +43,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Now: 38F (feels 32F), Overcast"
+     "text": "Now: 35F (feels 26F), Clear"
     }
    ]
   },
@@ -59,7 +51,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Today: Overcast, high 41F / low 35F, 2% chance of precipitation, wind up to 7 mph"
+     "text": "Today: Overcast, high 47F / low 32F, 1% chance of precipitation, wind up to 11 mph"
     }
    ]
   },
@@ -78,7 +70,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "[NBA] New Orleans Pelicans 113 @ Sacramento Kings 105  (Final)"
+     "text": "[NHL] San Jose Sharks 2 @ New Jersey Devils 5  (Final)"
     }
    ]
   },
@@ -87,14 +79,6 @@
    "parts": [
     {
      "text": "Coming up"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NHL] San Jose Sharks at New Jersey Devils  - Tue Dec 01, 07:30 PM"
     }
    ]
   },
@@ -155,6 +139,14 @@
    ]
   },
   {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NHL] San Jose Sharks at Los Angeles Kings  - Wed Dec 09, 09:30 PM"
+    }
+   ]
+  },
+  {
    "type": "divider"
   },
   {
@@ -169,7 +161,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "S&P 500 (SPY): 734.72  ▲ +1.80 (+0.25%)"
+     "text": "S&P 500 (SPY): 739.05  ▲ +6.13 (+0.84%)"
     }
    ]
   },
@@ -177,7 +169,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Nasdaq 100 (QQQ): 659.87  ▲ +1.72 (+0.26%)"
+     "text": "Nasdaq 100 (QQQ): 670.01  ▲ +11.86 (+1.80%)"
     }
    ]
   },
@@ -185,7 +177,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Dow (DIA): 507.72  ▲ +0.29 (+0.06%)"
+     "text": "Dow (DIA): 509.16  ▲ +1.73 (+0.34%)"
     }
    ]
   },
@@ -201,7 +193,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "AAPL: 351.26  ▼ -2.74 (-0.77%)"
+     "text": "AAPL: 351.19  ▼ -2.81 (-0.79%)"
     }
    ]
   },
@@ -209,7 +201,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "VOO: 675.41  ▲ +2.57 (+0.38%)"
+     "text": "VOO: 679.33  ▲ +6.49 (+0.96%)"
     }
    ]
   },
@@ -217,7 +209,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "NVDA: 156.35  ▲ +3.80 (+2.49%)"
+     "text": "NVDA: 156.67  ▲ +4.12 (+2.70%)"
     }
    ]
   },
@@ -236,7 +228,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1420: Henry V of England enters Paris alongside his father-in-law King Charles VI of France."
+     "text": "1244: Pope Innocent IV arrives at Lyon for the First Council of Lyon."
     }
    ]
   },
@@ -244,7 +236,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1941: World War II: Fiorello La Guardia, Mayor of New York City and Director of the Office of Civilian Defense, signs Administrative Order 9, creating the Civil Air Patrol."
+     "text": "1988: Benazir Bhutto is sworn in as Prime Minister of Pakistan, becoming the first woman to head the government of a Muslim-majority state."
     }
    ]
   },
@@ -252,7 +244,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1997: Fourteen-year-old Michael Carneal opens fire at a group of students in Heath High School in West Paducah, Kentucky, killing three and injuring five."
+     "text": "2020: Cannabis is removed from the list of most dangerous drugs of the international drug control treaty by the UN Commission on Narcotic Drugs."
     }
    ]
   },
@@ -343,6 +335,21 @@
    "type": "bullet",
    "parts": [
     {
+     "text": "Chapo Trap House: "
+    },
+    {
+     "text": "1093 - Very Special Boys feat. Timothy Faust (12/1/26)",
+     "url": "https://www.patreon.com/chapotraphouse/posts/1093-very-boys-1-177000018"
+    },
+    {
+     "text": "  (Tue Dec 01, 72 min)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
      "text": "TrueAnon: "
     },
     {
@@ -362,6 +369,51 @@
    "parts": [
     {
      "text": "New newsletter posts"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Chasing Sundays: "
+    },
+    {
+     "text": "Reacting to Rate Your Music's Top 20 albums of 2026",
+     "url": "https://www.elienis.com/r/98082bba?m=fdad0dc7-4c46-4aae-b5a2-b321e4ccfdb9"
+    },
+    {
+     "text": "  (Wed Dec 02) - Chasing Sundays [ Reacting to Rate Your Music's Top 20 albums of 2026 [ By Eli Enis • 2 Dec 2026 View in browser [ View in browser [ Allow me to begin with a qu..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Today in Tabs: "
+    },
+    {
+     "text": "It's Giving Tuesday IV: Vice City",
+     "url": "https://link.mail.beehiiv.com/ss/c/u001.ZEAz7Uq2KesQq-soVMJjwzXtjBiMQP01nnF30shLE-6bxMf_oR1BZ-26NLLtAhJPDPWJO59mrgp6ehDMkwHryaF61MlDuRldNK10nVyzM1sn2IPEZAnZ-8HpDOvUFSEseietPBbrlE35jCyVmEi3_OOQaWF8wKPV7eMq42vyybuRvzGHvrm1PsU8X4ntzqL1DclIMKZE4w84QVv5kpPg8nDa2xzXT7urizF9rprySEppE90uM7Tiba6nF_CSfUT8K0MtNDzzn2G5V1Ab1KlKIg9nycEWW6Jt6tvGxMWkL8Pc64V7REJSgPwi7njzTnqOocUXeknq2ZrYPQkfoOOqUZ75J4UdchA5vRRB0lt4GO5o1pyTMcODu10y9ChA8cSaZb1YZEd5kaMWQ9S67CxypyKHrNmn4jk5SKl9BCzobaioR4Q88ymRPTuvVYFfmXip_2RnjNrKrV4tD73gnNuVoOBLGm-DL1zFSU2Yrn_be5SKx5-QqI0AASECJtvF000QZk-BZrLl6odId-CmmSsEDIbWKArt-HDS49Gral_XqMY2PlDkHqByAa0uoJQzse53q8wWmjqCrz1NIvxR5vf88NFUnuDI-IL6_fHrZBjOiwuEC5SY2SxdOVg-pW65a1rjpD_rRWStVQU9-cvHT8QqdQ/4w7/REreAm3WSl-qHnEanZ1nsg/h0/h001.ByE48ozkqXvi1VQxmbYUb0EHKF9ZdpIijcGU0zVwV8s"
+    },
+    {
+     "text": "  (Tue Dec 01) - December is the Friday of the year but today [it’s giving Tuesday]( It’s giving difficulty swallowing, blurry vision, vomiting, and paralysis—[the rebel canners..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Zach Lowe: "
+    },
+    {
+     "text": "The Warriors Still Have a Hand to Play",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261201170636.3.59bfa691d8ccbf8d%40mg2.substack.com%3E"
+    },
+    {
+     "text": "  (Tue Dec 01) - View this post on the web at Because my brain is broken, this Gui Santos jailbreak buzzer-beating, game-winning layup Sunday night ... ... triggered flashbacks ..."
     }
    ]
   },
@@ -480,7 +532,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "jstor.org - Lincoln Steffens: Muckraker Reconsidered dents they should seek power on the campus, should be represented in the selection of faculty, administrators and ..."
+     "text": "jstor.org - IF WE ARE to take a fresh look at Lincoln Steffens' life and thought, it would be helpful to reexamine some of the mythology that has grown up."
     }
    ]
   },
@@ -496,8 +548,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Political Bosses: Analysis of Steffens & Plunkitt on Graft",
-     "url": "https://www.studocu.com/en-us/document/early-college-academy-la-trade-tech-college/us-history/politicalbossesstudentmaterials/119693241"
+     "text": "Editorial Observer; 'The Shame' That Lincoln Steffens ...",
+     "url": "https://www.nytimes.com/2004/04/11/opinion/editorial-observer-shame-that-lincoln-steffens-found-has-not-left-our-country.html"
     }
    ]
   },
@@ -505,7 +557,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "studocu.com - Lincoln Steffens: A muckraker who exposed corruption in American cities through his work, notably 'The Shame of the Cities'. · George Plunkitt: A political boss ..."
+     "text": "nytimes.com - ''In all cities, the better classes -- the business men -- are the sources of corruption,'' Steffens wrote in ''The Shame of the Cities ..."
     }
    ]
   },
@@ -524,59 +576,59 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "The perpetual present-tense",
-     "url": "https://internetprincess.substack.com/p/the-perpetual-present-tense?utm_source=post-email-title&publication_id=69119&post_id=155105872&utm_campaign=email-post-title&isFreemail=true&r=3htru&triedRedirect=true"
-    },
-    {
-     "text": "  (internetprincess.substack.com)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Opinion | I Spent a Year Talking to Anthropic Employees. Here’s What They Believe.",
-     "url": "https://www.nytimes.com/2026/11/18/opinion/anthropic-ai-openai.html?unlocked_article_code=1.RVE.AUKz.AkiqfoAGG5ph&smid=url-share"
-    },
-    {
-     "text": "  (nytimes.com)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Why does everything feel so joyless? Welcome to the age of decadence without pleasure | Michèle Mendelssohn and Charlie Tyson",
-     "url": "https://www.theguardian.com/us-news/ng-interactive/2026/jul/26/age-of-decadence-pleasure-ai?fbclid=IwY2xjawTTTiRleHRuA2FlbQIxMQBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEeNZJ1-ExeKyH9MsWplKb7d43z-b7_8r3oVVpxE4OcJQVl9_S5hvsqcoYJAs8_aem_NQXrKnUrnIqv0Qq9jvLQUQ"
-    },
-    {
-     "text": "  (theguardian.com)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "The University as Giant App | Los Angeles Review of Books",
-     "url": "https://lareviewofbooks.org/article/rule-world-education-power-stanford-tech-theo-baker/?fbclid=IwY2xjawSmwJ9leHRuA2FlbQIxMQBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEednxIvaw0ikdys7g5Y4G0VndetEJvcraYiO-rrrBFsXtj12-rwrpoBh1H3M0_aem_eF_gMo1oJLrEQM7cfBz38Q"
-    },
-    {
-     "text": "  (lareviewofbooks.org)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
      "text": "Jarvis Cocker: how Tom Wolfe’s The Electric Kool‑Aid Acid Test changed my life",
      "url": "https://www.theguardian.com/books/2018/may/17/road-trip-how-tom-wolfes-acid-test-changed-the-way-we-see-the-world"
     },
     {
      "text": "  (theguardian.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "tom-bissell-video-game-cocaine-addiction",
+     "url": "https://www.theguardian.com/theobserver/2010/mar/21/tom-bissell-video-game-cocaine-addiction"
+    },
+    {
+     "text": "  (theguardian.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "How to Survive the Death of the Internet",
+     "url": "https://www.youtube.com/live/B-ul3b0lz-o"
+    },
+    {
+     "text": "  (youtube.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "A Heart So White by Javier Marías",
+     "url": "https://www.honest-broker.com/p/a-heart-so-white-by-javier-marias"
+    },
+    {
+     "text": "  (honest-broker.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Client Challenge",
+     "url": "https://www.jstor.org/stable/10.5406/amerlitereal.48.3.0251"
+    },
+    {
+     "text": "  (jstor.org)"
     }
    ]
   },
@@ -593,13 +645,13 @@
   },
   {
    "type": "image",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Lalab_platter_and_Sambal.jpg/960px-Lalab_platter_and_Sambal.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Chongqing_hotpot_2.jpg/960px-Chongqing_hotpot_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Lalab"
+     "text": "Chongqing hot pot"
     }
    ]
   },
@@ -607,7 +659,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Lalab (Sundanese: ᮜᮜᮘ᮪; Indonesian: lalap/lalapan) is a Sundanese raw vegetable salad served with sambal terasi popular and originated in West and Banten regions of Java, Indonesia.\nAny edible vegetables can be made into lalab. However, the most common raw vegetables are cucumber, tomato, cabbage, lettuce, lemon basil, leunca, and long beans. While the blanched or boiled vegetables may include amaranth, papaya leaves, and chayote."
+     "text": "Chongqing hot pot (simplified Chinese: 重庆火锅; traditional Chinese: 重慶火鍋; pinyin: Chóngqìng huǒguō), also known as spicy hot pot or mala hotpot, is usually eaten at restaurants, but otherwise is similar to roadside malatang. Chongqing hot pot is similar to the dry stir-fried mala xiang guo (麻辣香锅) which is also eaten in restaurants.\nThe traditional way of preparing and eating this style of dish is to put the food in a hot pot, wait for the food to cook, and when the food is ready, dip the pieces in sesame oil and eat them. People choose various kinds of food to prepare in Chongqing hot pot, such as beef, pork, chicken, Chinese sausages, beef strips, pig blood, and duck intestine."
     }
    ]
   },
@@ -615,7 +667,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "https://en.wikipedia.org/wiki/Lalab  (Wikipedia, CC BY-SA)"
+     "text": "https://en.wikipedia.org/wiki/Chongqing_hot_pot  (Wikipedia, CC BY-SA)"
     }
    ]
   }
