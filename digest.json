@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-02T22:11:03-05:00",
+ "generated": "2026-12-03T09:14:19-05:00",
  "blocks": [
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Daily digest for Wednesday, December 02, 2026"
+     "text": "Daily digest for Thursday, December 03, 2026"
     }
    ]
   },
@@ -17,6 +17,22 @@
    "parts": [
     {
      "text": "Today's reminders"
+    }
+   ]
+  },
+  {
+   "type": "todo",
+   "parts": [
+    {
+     "text": "Set Fantasy Football Lineup"
+    }
+   ]
+  },
+  {
+   "type": "todo",
+   "parts": [
+    {
+     "text": "Rec League Basketball"
     }
    ]
   },
@@ -43,7 +59,15 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Weather unavailable (HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=20))"
+     "text": "Now: 45F (feels 37F), Overcast"
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "parts": [
+    {
+     "text": "Today: Overcast, high 56F / low 43F, 0% chance of precipitation, wind up to 14 mph"
     }
    ]
   },
@@ -62,7 +86,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "[NHL] San Jose Sharks 2 @ New Jersey Devils 5  (Final)"
+     "text": "[NBA] Sacramento Kings 101 @ Phoenix Suns 116  (Final)"
     }
    ]
   },
@@ -127,6 +151,14 @@
    "parts": [
     {
      "text": "[NHL] San Jose Sharks at Los Angeles Kings  - Wed Dec 09, 09:30 PM"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NBA] Minnesota Timberwolves at Sacramento Kings  - Thu Dec 10, 10:00 PM"
     }
    ]
   },
@@ -212,7 +244,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1971: Abu Dhabi, Ajman, Fujairah, Sharjah, Dubai, and Umm al-Quwain form the United Arab Emirates."
+     "text": "1799: War of the Second Coalition: Battle of Wiesloch: Austrian Lieutenant Field Marshal Anton Sztáray defeats the French at Wiesloch."
     }
    ]
   },
@@ -220,7 +252,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1976: Fidel Castro becomes President of Cuba, replacing Osvaldo Dorticós Torrado."
+     "text": "1994: Sony releases the PlayStation game console in Japan."
     }
    ]
   },
@@ -228,7 +260,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1988: Benazir Bhutto is sworn in as Prime Minister of Pakistan, becoming the first woman to head the government of a Muslim-majority state."
+     "text": "2024: Martial law is declared in South Korea."
     }
    ]
   },
@@ -269,41 +301,11 @@
      "text": "Pablo Torre Finds Out: "
     },
     {
-     "text": "The Voice We Lost Too Soon (PTFO Vault)",
-     "url": "https://shows.acast.com/pablo-torre-finds-out/episodes/the-voice-we-lost-too-soon-ptfo-vault"
+     "text": "The Sporting Class: MLB Salary-Cap Stakes, Billionaire Basquiat-Ball and the Private-Equity Effect",
+     "url": "https://pablo.show"
     },
     {
-     "text": "  (Tue Dec 01, 37 min)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Doomscroll: "
-    },
-    {
-     "text": "DS 60: Yung Chomsky",
-     "url": "https://www.patreon.com/joshuacitarella/posts/ds-60-yung-176263742"
-    },
-    {
-     "text": "  (Mon Nov 30, 68 min)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "The Zach Lowe Show: "
-    },
-    {
-     "text": "Spurs Back on Top, Hawks on the Rise, Celtics Stumble, Wizards Coaching Change and More!",
-     "url": "https://pdst.fm/e/traffic.megaphone.fm/GLT1909760295.mp3"
-    },
-    {
-     "text": "  (Mon Nov 30, 91 min)"
+     "text": "  (Thu Dec 03, 54 min)"
     }
    ]
   },
@@ -312,6 +314,21 @@
    "parts": [
     {
      "text": "Members-only (Patreon / private feeds)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "TrueAnon: "
+    },
+    {
+     "text": "Episode 595: War Machine",
+     "url": "https://www.patreon.com/TrueAnonPod/posts/episode-595-war-177141494"
+    },
+    {
+     "text": "  (Thu Dec 03, 115 min)"
     }
    ]
   },
@@ -331,21 +348,6 @@
    ]
   },
   {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "TrueAnon: "
-    },
-    {
-     "text": "BONUS: Constantino",
-     "url": "https://www.patreon.com/TrueAnonPod/posts/bonus-176821710"
-    },
-    {
-     "text": "  (Mon Nov 30, 82 min)"
-    }
-   ]
-  },
-  {
    "type": "divider"
   },
   {
@@ -353,6 +355,21 @@
    "parts": [
     {
      "text": "New newsletter posts"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Andrew Sacher's Unhappy Place: "
+    },
+    {
+     "text": "50 Best Punk & Emo Albums of 2026",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261203130220.3.5c31c70474dd4fc8%40mg-d1.substack.com%3E"
+    },
+    {
+     "text": "  (Thu Dec 03) - View this post on the web at I recently put up my list of my 50 favorite albums of 2026 [ ] (which has a lot of punk and emo in it but which wasn’t limited to g..."
     }
    ]
   },
@@ -492,36 +509,6 @@
    ]
   },
   {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Substack: "
-    },
-    {
-     "text": "Connor Wroe Southard, Eris, and Chris Arnade posted new notes",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261130134207.3.d8f1e520294a9169.ng3aquxe%40mg-d1.substack.com%3E"
-    },
-    {
-     "text": "  (Mon Nov 30) - I think I’m going to try usually just ‘removing’ condescending and otherwise annoying replies. I’ve been quick to block, but there aren’t many users of this sit..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Derek Thompson: "
-    },
-    {
-     "text": "My 17 Favorite Books of 2026",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261130110303.3.9cb407b63b300068%40mg-d0.substack.com%3E"
-    },
-    {
-     "text": "  (Mon Nov 30) - View this post on the web at When my second child was born, I stopped reading books. Kind of. With my arms constantly filled with bottle parts, towels, blankets..."
-    }
-   ]
-  },
-  {
    "type": "divider"
   },
   {
@@ -552,8 +539,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "POLITICAL OVERCENTRALIZATION IN A COMPLEX ...",
-     "url": "https://www.jstor.org/stable/43206434"
+     "text": "MUCKRAKER'S PROGRESS",
+     "url": "https://www.jstor.org/stable/26441450"
     }
    ]
   },
@@ -561,7 +548,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "jstor.org - corruption in urban politics has been beautifully illustrated historically from the exposes of Lincoln Steffens (10) (11) to those of Reid and. Demans (12) ..."
+     "text": "jstor.org - corruption were superficial and without validity. \"It is not a ... his best columns into the volume, \"Lincoln Steffens Speaks,\" his heart suddenly stopped."
     }
    ]
   },
@@ -577,8 +564,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "The Shame of the Cities",
-     "url": "https://en.wikipedia.org/wiki/The_Shame_of_the_Cities"
+     "text": "Political Bosses: Analysis of Steffens & Plunkitt on Graft",
+     "url": "https://www.studocu.com/en-us/document/early-college-academy-la-trade-tech-college/us-history/politicalbossesstudentmaterials/119693241"
     }
    ]
   },
@@ -586,7 +573,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "en.wikipedia.org - Though Steffens' reporting did expose the broader public to examples of corruption in some major American cities, Steffens points out in The Shame of the Cities ..."
+     "text": "studocu.com - Lincoln Steffens: A muckraker who exposed corruption in American cities through his work, notably 'The Shame of the Cities'. George Plunkitt: A political ..."
     }
    ]
   },
@@ -598,6 +585,30 @@
    "parts": [
     {
      "text": "From your Are.na"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "A Heart So White by Javier Marías",
+     "url": "https://www.honest-broker.com/p/a-heart-so-white-by-javier-marias"
+    },
+    {
+     "text": "  (honest-broker.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Why does everything feel so joyless? Welcome to the age of decadence without pleasure | Michèle Mendelssohn and Charlie Tyson",
+     "url": "https://www.theguardian.com/us-news/ng-interactive/2026/jul/26/age-of-decadence-pleasure-ai?fbclid=IwY2xjawTTTiRleHRuA2FlbQIxMQBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEeNZJ1-ExeKyH9MsWplKb7d43z-b7_8r3oVVpxE4OcJQVl9_S5hvsqcoYJAs8_aem_NQXrKnUrnIqv0Qq9jvLQUQ"
+    },
+    {
+     "text": "  (theguardian.com)"
     }
    ]
   },
@@ -617,11 +628,11 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "The Internet Broke Our Taste. Will A.I. Destroy It for Good?",
-     "url": "https://www.nytimes.com/2026/11/20/magazine/ai-slop-taste-aesthetic-silicon-valley.html?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=the-far-right-kids-aren-t-alright&_bhlid=043550090d41027cd3d527a7faa816e8cbdbe9da"
+     "text": "Client Challenge",
+     "url": "https://www.jstor.org/stable/10.5406/amerlitereal.48.3.0251"
     },
     {
-     "text": "  (nytimes.com)"
+     "text": "  (jstor.org)"
     }
    ]
   },
@@ -629,35 +640,11 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "The University as Giant App | Los Angeles Review of Books",
-     "url": "https://lareviewofbooks.org/article/rule-world-education-power-stanford-tech-theo-baker/?fbclid=IwY2xjawSmwJ9leHRuA2FlbQIxMQBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEednxIvaw0ikdys7g5Y4G0VndetEJvcraYiO-rrrBFsXtj12-rwrpoBh1H3M0_aem_eF_gMo1oJLrEQM7cfBz38Q"
+     "text": "Just a moment...",
+     "url": "https://utppublishing.com/doi/10.3138/9781487523718.006"
     },
     {
-     "text": "  (lareviewofbooks.org)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "tom-bissell-video-game-cocaine-addiction",
-     "url": "https://www.theguardian.com/theobserver/2010/mar/21/tom-bissell-video-game-cocaine-addiction"
-    },
-    {
-     "text": "  (theguardian.com)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Marías: A Heart So White | The Modern Novel",
-     "url": "https://www.themodernnovel.org/europe/w-europe/spain/marias/corazon/"
-    },
-    {
-     "text": "  (themodernnovel.org)"
+     "text": "  (utppublishing.com)"
     }
    ]
   },
@@ -674,13 +661,13 @@
   },
   {
    "type": "image",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/%EB%A7%8C%EB%91%90.jpg/960px-%EB%A7%8C%EB%91%90.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Sinalau_2024.jpg/960px-Sinalau_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Mandu (food)"
+     "text": "Sinalau"
     }
    ]
   },
@@ -688,7 +675,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Mandu (Korean: 만두), or mandoo, are dumplings in Korean cuisine. Mandu can be steamed, boiled, pan-fried, or deep-fried. The styles also vary across regions in the Korean Peninsula. Mandu were long part of Korean royal court cuisine, but are now found in supermarkets, restaurants, and snack places such as pojangmacha and bunsikjip throughout South Korea."
+     "text": "Sinalau, salau or sinalai refers to the types of traditional smoked meat common among the indigenous Kadazan, Dusun, Murut, and Rungus of Sabah in Malaysia. It can also be referred to as the traditional method employed by the indigenous ethnics of smoking meat over indirect firewood and charcoal heat, which is also considered as a symbol of Sabah's cultural richness and culinary tradition."
     }
    ]
   },
@@ -696,7 +683,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "https://en.wikipedia.org/wiki/Mandu_(food)  (Wikipedia, CC BY-SA)"
+     "text": "https://en.wikipedia.org/wiki/Sinalau  (Wikipedia, CC BY-SA)"
     }
    ]
   }
