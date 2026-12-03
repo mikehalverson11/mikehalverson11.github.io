@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T09:23:11-05:00",
+ "generated": "2026-12-02T22:11:03-05:00",
  "blocks": [
   {
    "type": "paragraph",
@@ -43,15 +43,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Now: 35F (feels 26F), Clear"
-    }
-   ]
-  },
-  {
-   "type": "paragraph",
-   "parts": [
-    {
-     "text": "Today: Overcast, high 47F / low 32F, 1% chance of precipitation, wind up to 11 mph"
+     "text": "Weather unavailable (HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=20))"
     }
    ]
   },
@@ -79,14 +71,6 @@
    "parts": [
     {
      "text": "Coming up"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NBA] Sacramento Kings at Phoenix Suns  - Wed Dec 02, 09:00 PM"
     }
    ]
   },
@@ -161,7 +145,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "S&P 500 (SPY): 739.05  ▲ +6.13 (+0.84%)"
+     "text": "S&P 500 (SPY): 738.86  ▼ -0.19 (-0.03%)"
     }
    ]
   },
@@ -169,7 +153,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Nasdaq 100 (QQQ): 670.01  ▲ +11.86 (+1.80%)"
+     "text": "Nasdaq 100 (QQQ): 666.26  ▼ -3.75 (-0.56%)"
     }
    ]
   },
@@ -177,7 +161,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Dow (DIA): 509.16  ▲ +1.73 (+0.34%)"
+     "text": "Dow (DIA): 512.61  ▲ +3.45 (+0.68%)"
     }
    ]
   },
@@ -193,7 +177,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "AAPL: 351.19  ▼ -2.81 (-0.79%)"
+     "text": "AAPL: 350.95  ▼ -0.24 (-0.07%)"
     }
    ]
   },
@@ -201,7 +185,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "VOO: 679.33  ▲ +6.49 (+0.96%)"
+     "text": "VOO: 679.17  ▼ -0.16 (-0.02%)"
     }
    ]
   },
@@ -209,7 +193,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "NVDA: 156.67  ▲ +4.12 (+2.70%)"
+     "text": "NVDA: 151.72  ▼ -4.95 (-3.16%)"
     }
    ]
   },
@@ -228,7 +212,15 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1244: Pope Innocent IV arrives at Lyon for the First Council of Lyon."
+     "text": "1971: Abu Dhabi, Ajman, Fujairah, Sharjah, Dubai, and Umm al-Quwain form the United Arab Emirates."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "1976: Fidel Castro becomes President of Cuba, replacing Osvaldo Dorticós Torrado."
     }
    ]
   },
@@ -237,14 +229,6 @@
    "parts": [
     {
      "text": "1988: Benazir Bhutto is sworn in as Prime Minister of Pakistan, becoming the first woman to head the government of a Muslim-majority state."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "2020: Cannabis is removed from the list of most dangerous drugs of the international drug control treaty by the UN Commission on Narcotic Drugs."
     }
    ]
   },
@@ -369,6 +353,51 @@
    "parts": [
     {
      "text": "New newsletter posts"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Garbage Day: "
+    },
+    {
+     "text": "An AI-generated internet is boring actually",
+     "url": "https://elink835.www.garbageday.email/ss/c/u001.Qr6Ovh5taOidqUa5P-dRpe1McpL1EdNErS546cDbqU0ufcLqlYAPRZhPJBout1Xa15RO7L0cz6WidA1icVO7SpR784yyCtsSIIqEop4yGKsh6SpKEvYVd3rVOMLS1mkIooSPK7B02W2veBr8P-f1Aq0oG8pQmiaO3AEQ-iYfOVyfBV6rrEeZ0s0FA3SeG-Tli4dx5pmaXU8MzcnIdN0DTRVpRSnXm3crbAv76zYQl6eIjXk_op4CUNIMyrKeBoA1b9fe9WXPitk5W0gQtrx28OoBjIG3bt8C2JyST9KO_b244z1MtDNqIzldJMIllAz-hxFxWzEb3B9w-d1aImbLf7A8gXwzGUGOUA1nOcCLS0Bd_vRSFzsNprvUVkOX1W3aa75-Lb6W9e_2OT7pKR2E1X6meYf0USbccEoKnh7KsNyJhJ129qJNXAj5qvwjaH5PgcP48TsiJ6lmONL7ieKTNeD3XpE68asPXqGzAadvdv5YBJZadhg58O9KSICEaxKYb3glbHONXpvNUDpFvLsP2IeRoy7RqbP7FMkJJHFPpy_NcKLGkXBuquamlPklNWWYFVLTQFaDqc9_5ysFIPV0lQQBYBR4uJ9Ws38m0n9Gd0FTyStUU5bN7cJGPuUcN7c-7JcorFMmwNvNJCbM_pcxM9cAr7-IAx1u4exzPr_tCufkOrHUqsYlEYx29E_pvr8mu7cvdjAqYRzu08peP79Cs8gD_sUz-e1fRI6njW4gibbX2PrbZE_Pi0wm9RgDB6QLIAclrccKU9qNs2tniZ0FQcXr2ZA6TRHhdbzU1Y_gdBs/4w8/e_dSZBavQWWKg_a7pGWbgA/h0/h001.cl7f49AvTNCLEq8aFLNdLqz5Ja1uxduCXKW7u2Vnds0"
+    },
+    {
+     "text": "  (Wed Dec 02) - ---------- View image: ( Caption: -------------------- We’re giving away a free **30-day trial** of premium Garbage Day content. Click the button below to unloc..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Esther Rosenfield from Rodent Reflections: "
+    },
+    {
+     "text": "rodent roundup - november 2026",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261202174334.3.1fc4fecf96a38ad9%40mg-d0.substack.com%3E"
+    },
+    {
+     "text": "  (Wed Dec 02) - View this post on the web at video games Yes, we need to talk more about Grand Theft Auto VI. In the nearly two weeks since the game released I’ve logged over 6..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Andrew Sacher's Unhappy Place: "
+    },
+    {
+     "text": "Welcome to Unhappy Place",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261202165336.3.31a4fd50ba66bb46.b791n5u1%40mg2.substack.com%3E"
+    },
+    {
+     "text": "  (Wed Dec 02) - You're receiving free posts from Unhappy Place. You can also log into the website to read the full archives or access a clean, ad-free reading experience in the..."
     }
    ]
   },
@@ -523,8 +552,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Lincoln Steffens: The Muckraker Reconsidered",
-     "url": "https://www.jstor.org/stable/3485306"
+     "text": "POLITICAL OVERCENTRALIZATION IN A COMPLEX ...",
+     "url": "https://www.jstor.org/stable/43206434"
     }
    ]
   },
@@ -532,7 +561,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "jstor.org - IF WE ARE to take a fresh look at Lincoln Steffens' life and thought, it would be helpful to reexamine some of the mythology that has grown up."
+     "text": "jstor.org - corruption in urban politics has been beautifully illustrated historically from the exposes of Lincoln Steffens (10) (11) to those of Reid and. Demans (12) ..."
     }
    ]
   },
@@ -548,8 +577,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Editorial Observer; 'The Shame' That Lincoln Steffens ...",
-     "url": "https://www.nytimes.com/2004/04/11/opinion/editorial-observer-shame-that-lincoln-steffens-found-has-not-left-our-country.html"
+     "text": "The Shame of the Cities",
+     "url": "https://en.wikipedia.org/wiki/The_Shame_of_the_Cities"
     }
    ]
   },
@@ -557,7 +586,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "nytimes.com - ''In all cities, the better classes -- the business men -- are the sources of corruption,'' Steffens wrote in ''The Shame of the Cities ..."
+     "text": "en.wikipedia.org - Though Steffens' reporting did expose the broader public to examples of corruption in some major American cities, Steffens points out in The Shame of the Cities ..."
     }
    ]
   },
@@ -576,11 +605,35 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Jarvis Cocker: how Tom Wolfe’s The Electric Kool‑Aid Acid Test changed my life",
-     "url": "https://www.theguardian.com/books/2018/may/17/road-trip-how-tom-wolfes-acid-test-changed-the-way-we-see-the-world"
+     "text": "The perpetual present-tense",
+     "url": "https://internetprincess.substack.com/p/the-perpetual-present-tense?utm_source=post-email-title&publication_id=69119&post_id=155105872&utm_campaign=email-post-title&isFreemail=true&r=3htru&triedRedirect=true"
     },
     {
-     "text": "  (theguardian.com)"
+     "text": "  (internetprincess.substack.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "The Internet Broke Our Taste. Will A.I. Destroy It for Good?",
+     "url": "https://www.nytimes.com/2026/11/20/magazine/ai-slop-taste-aesthetic-silicon-valley.html?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=the-far-right-kids-aren-t-alright&_bhlid=043550090d41027cd3d527a7faa816e8cbdbe9da"
+    },
+    {
+     "text": "  (nytimes.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "The University as Giant App | Los Angeles Review of Books",
+     "url": "https://lareviewofbooks.org/article/rule-world-education-power-stanford-tech-theo-baker/?fbclid=IwY2xjawSmwJ9leHRuA2FlbQIxMQBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEednxIvaw0ikdys7g5Y4G0VndetEJvcraYiO-rrrBFsXtj12-rwrpoBh1H3M0_aem_eF_gMo1oJLrEQM7cfBz38Q"
+    },
+    {
+     "text": "  (lareviewofbooks.org)"
     }
    ]
   },
@@ -600,35 +653,11 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "How to Survive the Death of the Internet",
-     "url": "https://www.youtube.com/live/B-ul3b0lz-o"
+     "text": "Marías: A Heart So White | The Modern Novel",
+     "url": "https://www.themodernnovel.org/europe/w-europe/spain/marias/corazon/"
     },
     {
-     "text": "  (youtube.com)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "A Heart So White by Javier Marías",
-     "url": "https://www.honest-broker.com/p/a-heart-so-white-by-javier-marias"
-    },
-    {
-     "text": "  (honest-broker.com)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Client Challenge",
-     "url": "https://www.jstor.org/stable/10.5406/amerlitereal.48.3.0251"
-    },
-    {
-     "text": "  (jstor.org)"
+     "text": "  (themodernnovel.org)"
     }
    ]
   },
@@ -645,13 +674,13 @@
   },
   {
    "type": "image",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Chongqing_hotpot_2.jpg/960px-Chongqing_hotpot_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/%EB%A7%8C%EB%91%90.jpg/960px-%EB%A7%8C%EB%91%90.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Chongqing hot pot"
+     "text": "Mandu (food)"
     }
    ]
   },
@@ -659,7 +688,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Chongqing hot pot (simplified Chinese: 重庆火锅; traditional Chinese: 重慶火鍋; pinyin: Chóngqìng huǒguō), also known as spicy hot pot or mala hotpot, is usually eaten at restaurants, but otherwise is similar to roadside malatang. Chongqing hot pot is similar to the dry stir-fried mala xiang guo (麻辣香锅) which is also eaten in restaurants.\nThe traditional way of preparing and eating this style of dish is to put the food in a hot pot, wait for the food to cook, and when the food is ready, dip the pieces in sesame oil and eat them. People choose various kinds of food to prepare in Chongqing hot pot, such as beef, pork, chicken, Chinese sausages, beef strips, pig blood, and duck intestine."
+     "text": "Mandu (Korean: 만두), or mandoo, are dumplings in Korean cuisine. Mandu can be steamed, boiled, pan-fried, or deep-fried. The styles also vary across regions in the Korean Peninsula. Mandu were long part of Korean royal court cuisine, but are now found in supermarkets, restaurants, and snack places such as pojangmacha and bunsikjip throughout South Korea."
     }
    ]
   },
@@ -667,7 +696,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "https://en.wikipedia.org/wiki/Chongqing_hot_pot  (Wikipedia, CC BY-SA)"
+     "text": "https://en.wikipedia.org/wiki/Mandu_(food)  (Wikipedia, CC BY-SA)"
     }
    ]
   }
