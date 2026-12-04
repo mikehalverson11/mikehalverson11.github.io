@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T09:14:19-05:00",
+ "generated": "2026-12-03T23:50:00-05:00",
  "blocks": [
   {
    "type": "paragraph",
@@ -59,7 +59,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Now: 45F (feels 37F), Overcast"
+     "text": "Now: 47F (feels 41F), Overcast"
     }
    ]
   },
@@ -67,7 +67,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Today: Overcast, high 56F / low 43F, 0% chance of precipitation, wind up to 14 mph"
+     "text": "Today: Overcast, high 60F / low 43F, 0% chance of precipitation, wind up to 12 mph"
     }
    ]
   },
@@ -95,14 +95,6 @@
    "parts": [
     {
      "text": "Coming up"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NHL] San Jose Sharks at New York Rangers  - Thu Dec 03, 07:00 PM"
     }
    ]
   },
@@ -177,7 +169,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "S&P 500 (SPY): 738.86  ▼ -0.19 (-0.03%)"
+     "text": "S&P 500 (SPY): 739.18  ▲ +0.32 (+0.04%)"
     }
    ]
   },
@@ -185,7 +177,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Nasdaq 100 (QQQ): 666.26  ▼ -3.75 (-0.56%)"
+     "text": "Nasdaq 100 (QQQ): 672.16  ▲ +5.90 (+0.89%)"
     }
    ]
   },
@@ -193,7 +185,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Dow (DIA): 512.61  ▲ +3.45 (+0.68%)"
+     "text": "Dow (DIA): 511.73  ▼ -0.88 (-0.17%)"
     }
    ]
   },
@@ -209,7 +201,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "AAPL: 350.95  ▼ -0.24 (-0.07%)"
+     "text": "AAPL: 346.85  ▼ -4.10 (-1.17%)"
     }
    ]
   },
@@ -217,7 +209,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "VOO: 679.17  ▼ -0.16 (-0.02%)"
+     "text": "VOO: 679.48  ▲ +0.31 (+0.05%)"
     }
    ]
   },
@@ -225,7 +217,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "NVDA: 151.72  ▼ -4.95 (-3.16%)"
+     "text": "NVDA: 150.57  ▼ -1.15 (-0.76%)"
     }
    ]
   },
@@ -244,7 +236,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1799: War of the Second Coalition: Battle of Wiesloch: Austrian Lieutenant Field Marshal Anton Sztáray defeats the French at Wiesloch."
+     "text": "1898: The Duquesne Country and Athletic Club defeats an all-star collection of early football players 16–0, in what is considered to be the first all-star game for professional American football."
     }
    ]
   },
@@ -252,7 +244,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1994: Sony releases the PlayStation game console in Japan."
+     "text": "1919: After nearly 20 years of planning and construction, including two collapses causing 89 deaths, the Quebec Bridge opens to traffic."
     }
    ]
   },
@@ -260,7 +252,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "2024: Martial law is declared in South Korea."
+     "text": "1995: Cameroon Airlines Flight 3701 crashes on approach to Douala International Airport in Douala, Cameroon, killing 71 of the 76 people on board."
     }
    ]
   },
@@ -298,6 +290,21 @@
    "type": "bullet",
    "parts": [
     {
+     "text": "The Zach Lowe Show: "
+    },
+    {
+     "text": "The NBA Is Angsty! Trade Thoughts, Struggling Teams, and Rockets Rising!",
+     "url": "https://pdst.fm/e/traffic.megaphone.fm/GLT5638021541.mp3"
+    },
+    {
+     "text": "  (Thu Dec 03, 104 min)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
      "text": "Pablo Torre Finds Out: "
     },
     {
@@ -321,6 +328,21 @@
    "type": "bullet",
    "parts": [
     {
+     "text": "Chapo Trap House: "
+    },
+    {
+     "text": "1094 - Nut Spreaders feat. John Semley (12/3/26)",
+     "url": "https://www.patreon.com/chapotraphouse/posts/1094-nut-feat-12-177196762"
+    },
+    {
+     "text": "  (Thu Dec 03, 83 min)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
      "text": "TrueAnon: "
     },
     {
@@ -333,21 +355,6 @@
    ]
   },
   {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Chapo Trap House: "
-    },
-    {
-     "text": "1093 - Very Special Boys feat. Timothy Faust (12/1/26)",
-     "url": "https://www.patreon.com/chapotraphouse/posts/1093-very-boys-1-177000018"
-    },
-    {
-     "text": "  (Tue Dec 01, 72 min)"
-    }
-   ]
-  },
-  {
    "type": "divider"
   },
   {
@@ -355,6 +362,51 @@
    "parts": [
     {
      "text": "New newsletter posts"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Discordia Review: "
+    },
+    {
+     "text": "Catherine Leroux’s new novel demands we deplore the self-evidently deplorable",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261204001412.3.34cf4e0184517f15%40mg2.substack.com%3E"
+    },
+    {
+     "text": "  (Thu Dec 03) - View this post on the web at By Ryan David Allen There’s nothing technically wrong with the present tense. Sure, its immediacy is often a substitute for genuine..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Chris Arnade Walks the World: "
+    },
+    {
+     "text": "A Ladybug Laundry Thanksgiving",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261203234413.3.827210dd368f16e0%40mg2.substack.com%3E"
+    },
+    {
+     "text": "  (Thu Dec 03) - View this post on the web at This is at least my tenth attempt to write this piece. I’m currently sitting in an empty Terminal One in JFK waiting for my flight ..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "cc: helmet girl: "
+    },
+    {
+     "text": "GTA VI Is American Girl Dolls",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261203155830.3.92ad63353611d0de%40mg-d0.substack.com%3E"
+    },
+    {
+     "text": "  (Thu Dec 03) - View this post on the web at There’s a lot you can’t do in GTA VI. For the past two weeks, there have been hundred of posts a day about niche heist strategies a..."
     }
    ]
   },
@@ -464,51 +516,6 @@
    ]
   },
   {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Garbage Day: "
-    },
-    {
-     "text": "Silicon Valley doesn't care about email anymore",
-     "url": "https://elink835.www.garbageday.email/ss/c/u001.Qr6Ovh5taOidqUa5P-dRpe1McpL1EdNErS546cDbqU0qiRdRj7l10N3vN1NL6I11jP-RNkM-Mp_DOcurGddvbRbUAX_RM2d-A0Fv5svD-yd4pLxlugI4rYYoho0ql1EHh7PSPgaD5-wvC8NXkfhzy7wb79uHzZeY64tJqo2cVyvTR0h5ojuCmbKJDFVlNQLs66H3E-bM0277iG1zHcdRK4apUr3Rb-RFxUGrJG7CEJvVI4vtYf5hImS5yX2DUcB0w0IC4SZfTtfR0T29ZLH4Lh8jQXIzI2NTLXCya7kcpuHn1dT1p1AdP9Srintr4aoBHuQrFjdTJghKkYP9ETA9bkHGHu0YLoqZ7X6BmCYpU5UOQT_HgpnJ9vvByvXfPvzh6yfHu7bnUl9mjb7bGo9qzH1yQT3JYUfUVVsIXe4-YQydNVcRghZYDA6SGsBWkSwE-DyxUXE3v9V_4R_IKS04NMI3zwjymif9U3VZTkptsYphebmZFTEnNUWuNk1UUIR3ZMPT__BUb4pux6uIGDmLIIZxyFa-LqV1pwmzyr8klsDW-LPd5YKy0SlPVcqGcCrYme1KjinIgFvWLAMis5NIK2bZBc5p-dgTk0gQdAsAyLHkVJyzC9VN3JCENIdDlHOiwvzbLw6zOfCs1kqnrfIyWydu-8_0xFeuJOzh4r5rZtNZLdekycyY2DjclHA2pzGRCVFa-yi9VWHoCTy0vrTfuGlMIrrQb_q_4zkoVFkEZUICdQh-8hRyI5hOWH4dojDE6ioPW5ChWOI7tVL1Qu1foHI57iYcE63WPWrtmmhKY_c9QvDUwxWup5b0Hx8CNikY/4w6/4I7IAH71Txu1gyw123W3jA/h0/h001.xdYv7OrN27PCt9ZX_SQKISQkfWvvEk9hJhOw_I5ZtvU"
-    },
-    {
-     "text": "  (Mon Nov 30) - ---------- View image: ( Caption: -------------------- To celebrate our truly nuts 2026, we’re giving away a free 30-day trial of premium Garbage Day content. C..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Discordia Review: "
-    },
-    {
-     "text": "Margaret Atwood’s memoir is mind-numbing (and insane)",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261130152120.3.345c61375afdd8ca%40mg2.substack.com%3E"
-    },
-    {
-     "text": "  (Mon Nov 30) - View this post on the web at Most memoirs are mind-numbing. In fact, there is no form of literature more prone to being mind-numbing than that of “the memoir”—t..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Connor Wroe Southard from A Lonely Impulse of Delight: "
-    },
-    {
-     "text": "This is supposed to be hard",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261130143347.3.1ea00d1da89312d7%40mg2.substack.com%3E"
-    },
-    {
-     "text": "  (Mon Nov 30) - View this post on the web at Yet another writer [ ] is in an imbroglio over AI use. I previously wrote about [ ] an earlier AI fiction scandal. Since we all hav..."
-    }
-   ]
-  },
-  {
    "type": "divider"
   },
   {
@@ -539,8 +546,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "MUCKRAKER'S PROGRESS",
-     "url": "https://www.jstor.org/stable/26441450"
+     "text": "Upton Sinclair's Oil! and the Mexican Revolution",
+     "url": "https://www.jstor.org/stable/10.5406/amerlitereal.48.3.0251"
     }
    ]
   },
@@ -548,7 +555,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "jstor.org - corruption were superficial and without validity. \"It is not a ... his best columns into the volume, \"Lincoln Steffens Speaks,\" his heart suddenly stopped."
+     "text": "jstor.org - In contrast to Reed, muckraking journalist Lincoln Steffens, most famous for his articles detailing corruption in various American cities, collected in. The ..."
     }
    ]
   },
@@ -564,8 +571,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Political Bosses: Analysis of Steffens & Plunkitt on Graft",
-     "url": "https://www.studocu.com/en-us/document/early-college-academy-la-trade-tech-college/us-history/politicalbossesstudentmaterials/119693241"
+     "text": "The Shame of the Cities",
+     "url": "https://en.wikipedia.org/wiki/The_Shame_of_the_Cities"
     }
    ]
   },
@@ -573,7 +580,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "studocu.com - Lincoln Steffens: A muckraker who exposed corruption in American cities through his work, notably 'The Shame of the Cities'. George Plunkitt: A political ..."
+     "text": "en.wikipedia.org - Though Steffens' reporting did expose the broader public to examples of corruption in some major American cities, Steffens points out in The Shame of the Cities ..."
     }
    ]
   },
@@ -585,18 +592,6 @@
    "parts": [
     {
      "text": "From your Are.na"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "A Heart So White by Javier Marías",
-     "url": "https://www.honest-broker.com/p/a-heart-so-white-by-javier-marias"
-    },
-    {
-     "text": "  (honest-broker.com)"
     }
    ]
   },
@@ -616,23 +611,11 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "The perpetual present-tense",
-     "url": "https://internetprincess.substack.com/p/the-perpetual-present-tense?utm_source=post-email-title&publication_id=69119&post_id=155105872&utm_campaign=email-post-title&isFreemail=true&r=3htru&triedRedirect=true"
+     "text": "The University as Giant App | Los Angeles Review of Books",
+     "url": "https://lareviewofbooks.org/article/rule-world-education-power-stanford-tech-theo-baker/?fbclid=IwY2xjawSmwJ9leHRuA2FlbQIxMQBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEednxIvaw0ikdys7g5Y4G0VndetEJvcraYiO-rrrBFsXtj12-rwrpoBh1H3M0_aem_eF_gMo1oJLrEQM7cfBz38Q"
     },
     {
-     "text": "  (internetprincess.substack.com)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Client Challenge",
-     "url": "https://www.jstor.org/stable/10.5406/amerlitereal.48.3.0251"
-    },
-    {
-     "text": "  (jstor.org)"
+     "text": "  (lareviewofbooks.org)"
     }
    ]
   },
@@ -649,6 +632,30 @@
    ]
   },
   {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "The Internet Broke Our Taste. Will A.I. Destroy It for Good?",
+     "url": "https://www.nytimes.com/2026/11/20/magazine/ai-slop-taste-aesthetic-silicon-valley.html?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=the-far-right-kids-aren-t-alright&_bhlid=043550090d41027cd3d527a7faa816e8cbdbe9da"
+    },
+    {
+     "text": "  (nytimes.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Client Challenge",
+     "url": "https://www.jstor.org/stable/2930378"
+    },
+    {
+     "text": "  (jstor.org)"
+    }
+   ]
+  },
+  {
    "type": "divider"
   },
   {
@@ -661,13 +668,13 @@
   },
   {
    "type": "image",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Sinalau_2024.jpg/960px-Sinalau_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Fideua_-_xurde.jpg/960px-Fideua_-_xurde.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Sinalau"
+     "text": "Fideuà"
     }
    ]
   },
@@ -675,7 +682,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Sinalau, salau or sinalai refers to the types of traditional smoked meat common among the indigenous Kadazan, Dusun, Murut, and Rungus of Sabah in Malaysia. It can also be referred to as the traditional method employed by the indigenous ethnics of smoking meat over indirect firewood and charcoal heat, which is also considered as a symbol of Sabah's cultural richness and culinary tradition."
+     "text": "Fideuà (dialectal pronunciation of the Valencian word fideuada \"large amount of noodles\" from Andalusian Arabic fidáwš) is a seafood dish originally from the coast of Valencia that is similar to paella, and even more so to arròs a banda, but with pasta noodles instead of rice. Its main ingredients are pasta noodles (often hollow), fish (rockfish, monkfish, cuttlefish, squid), and shellfish (Squilla mantis, shrimp, crayfish). It is seasoned mainly with lemon."
     }
    ]
   },
@@ -683,7 +690,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "https://en.wikipedia.org/wiki/Sinalau  (Wikipedia, CC BY-SA)"
+     "text": "https://en.wikipedia.org/wiki/Fideu%C3%A0  (Wikipedia, CC BY-SA)"
     }
    ]
   }
