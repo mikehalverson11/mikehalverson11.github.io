@@ -1,46 +1,11 @@
 {
- "generated": "2026-12-03T23:50:00-05:00",
+ "generated": "2026-12-05T07:39:11-05:00",
  "blocks": [
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Daily digest for Thursday, December 03, 2026"
-    }
-   ]
-  },
-  {
-   "type": "divider"
-  },
-  {
-   "type": "heading",
-   "parts": [
-    {
-     "text": "Today's reminders"
-    }
-   ]
-  },
-  {
-   "type": "todo",
-   "parts": [
-    {
-     "text": "Set Fantasy Football Lineup"
-    }
-   ]
-  },
-  {
-   "type": "todo",
-   "parts": [
-    {
-     "text": "Rec League Basketball"
-    }
-   ]
-  },
-  {
-   "type": "todo",
-   "parts": [
-    {
-     "text": "Pay Rent"
+     "text": "Daily digest for Saturday, December 05, 2026"
     }
    ]
   },
@@ -59,7 +24,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Now: 47F (feels 41F), Overcast"
+     "text": "Now: 54F (feels 52F), Partly cloudy"
     }
    ]
   },
@@ -67,7 +32,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Today: Overcast, high 60F / low 43F, 0% chance of precipitation, wind up to 12 mph"
+     "text": "Today: Fog, high 58F / low 48F, 11% chance of precipitation, wind up to 11 mph"
     }
    ]
   },
@@ -86,7 +51,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "[NBA] Sacramento Kings 101 @ Phoenix Suns 116  (Final)"
+     "text": "[NHL] San Jose Sharks 3 @ New York Islanders 2  (Final)"
     }
    ]
   },
@@ -95,14 +60,6 @@
    "parts": [
     {
      "text": "Coming up"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NHL] San Jose Sharks at New York Islanders  - Fri Dec 04, 07:00 PM"
     }
    ]
   },
@@ -155,6 +112,14 @@
    ]
   },
   {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NHL] Los Angeles Kings at San Jose Sharks  - Fri Dec 11, 10:00 PM"
+    }
+   ]
+  },
+  {
    "type": "divider"
   },
   {
@@ -169,7 +134,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "S&P 500 (SPY): 739.18  ▲ +0.32 (+0.04%)"
+     "text": "S&P 500 (SPY): 728.08  ▼ -11.10 (-1.50%)"
     }
    ]
   },
@@ -177,7 +142,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Nasdaq 100 (QQQ): 672.16  ▲ +5.90 (+0.89%)"
+     "text": "Nasdaq 100 (QQQ): 654.41  ▼ -17.75 (-2.64%)"
     }
    ]
   },
@@ -185,7 +150,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Dow (DIA): 511.73  ▼ -0.88 (-0.17%)"
+     "text": "Dow (DIA): 507.56  ▼ -4.17 (-0.81%)"
     }
    ]
   },
@@ -201,7 +166,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "AAPL: 346.85  ▼ -4.10 (-1.17%)"
+     "text": "AAPL: 345.87  ▼ -0.98 (-0.28%)"
     }
    ]
   },
@@ -209,7 +174,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "VOO: 679.48  ▲ +0.31 (+0.05%)"
+     "text": "VOO: 669.37  ▼ -10.11 (-1.49%)"
     }
    ]
   },
@@ -217,7 +182,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "NVDA: 150.57  ▼ -1.15 (-0.76%)"
+     "text": "NVDA: 138.81  ▼ -11.76 (-7.81%)"
     }
    ]
   },
@@ -236,7 +201,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1898: The Duquesne Country and Athletic Club defeats an all-star collection of early football players 16–0, in what is considered to be the first all-star game for professional American football."
+     "text": "1848: California Gold Rush: In a message to the United States Congress, U.S. President James K. Polk confirms that large amounts of gold had been discovered in California."
     }
    ]
   },
@@ -244,7 +209,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1919: After nearly 20 years of planning and construction, including two collapses causing 89 deaths, the Quebec Bridge opens to traffic."
+     "text": "1865: Chincha Islands War: Peru allies with Chile against Spain."
     }
    ]
   },
@@ -252,7 +217,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1995: Cameroon Airlines Flight 3701 crashes on approach to Douala International Airport in Douala, Cameroon, killing 71 of the 76 people on board."
+     "text": "1919: Ukrainian War of Independence: The Polonsky conspiracy is suppressed and its participants are executed by the Kontrrazvedka."
     }
    ]
   },
@@ -290,14 +255,14 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "The Zach Lowe Show: "
+     "text": "Ones and Tooze: "
     },
     {
-     "text": "The NBA Is Angsty! Trade Thoughts, Struggling Teams, and Rockets Rising!",
-     "url": "https://pdst.fm/e/traffic.megaphone.fm/GLT5638021541.mp3"
+     "text": "Spain’s New Government",
+     "url": "https://mgln.ai/e/211/traffic.megaphone.fm/FGP1808215428.mp3"
     },
     {
-     "text": "  (Thu Dec 03, 104 min)"
+     "text": "  (Fri Dec 04, 45 min)"
     }
    ]
   },
@@ -308,11 +273,26 @@
      "text": "Pablo Torre Finds Out: "
     },
     {
-     "text": "The Sporting Class: MLB Salary-Cap Stakes, Billionaire Basquiat-Ball and the Private-Equity Effect",
-     "url": "https://pablo.show"
+     "text": "Following the Money of Floyd Mayweather's Comeback: Secret Deals, Shady Characters and Israel Connections",
+     "url": "https://shows.acast.com/pablo-torre-finds-out/episodes/following-the-money-of-floyd-mayweathers-comeback-secret-dea"
     },
     {
-     "text": "  (Thu Dec 03, 54 min)"
+     "text": "  (Fri Dec 04, 57 min)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "The Zach Lowe Show: "
+    },
+    {
+     "text": "The NBA Is Angsty! Trade Thoughts, Struggling Teams, and Rockets Rising!",
+     "url": "https://pdst.fm/e/traffic.megaphone.fm/GLT5638021541.mp3"
+    },
+    {
+     "text": "  (Thu Dec 03, 104 min)"
     }
    ]
   },
@@ -362,6 +342,81 @@
    "parts": [
     {
      "text": "New newsletter posts"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Today in Tabs: "
+    },
+    {
+     "text": "MISSING",
+     "url": "https://link.mail.beehiiv.com/ss/c/u001.ZEAz7Uq2KesQq-soVMJjwzXtjBiMQP01nnF30shLE-7IweCFia6cspjDDdFs-xkQ1g6qiT-_UpAVrnuNYWF2bD_UBTgHivOGSxoafpOMPu4lB3FPyVz3O7xpJZoMT4WWTM7_mm5CWt3RDMfTtW-wjvKWqCJoWB8zyukkWsUBRdkE4YlkiJ1F84Fhellzy43N8VB7I2oOlGUKjz0s7HvHx0a6-QStgiLg9ee-nTSNgqEH2QOK5yTb3_fJncbSWzzpZh_KMbh9Cihihu0Go7fxMz77OzWjX94L2EvlcjTVyIO7mtL6kvp8kUc5Qwo-iK8WvPGZ_aOqTjy5gmQwUPQLtCe3H1Si-E4bFLSsxvdKqsCoFt_tf44p51MPsF6ahRq89NyEeEAScx-ZTgFOWYbimQn7aYXmkp0NOvEN5oeMkS0TVRAO8kczCpW8nqwa7oAjCFPWKfyowPU54ylfrB2XWi1t28ZFez88PqOdniCK1XF2SOIMmu4ySIq2SgkLkHr-AJzAj8EVPrKAtyeMeUiluuoYFchJ9NPSV3cOVTnee4rvRkO6MMNmUt2d8nkiibX1ej3sN01j1pt5JPUOR-hgqMq7PCyQPUYf4KP6RxBjuJc/4wa/WkMBvmpvTYCmANQWyAUAzg/h0/h001.fgOx1Dbkdfce8RvaR0zuFVhm6T3f-f0yXQs_WjwqY8w"
+    },
+    {
+     "text": "  (Fri Dec 04) - ⚠️ “Britain’s greatest living explorer” the both ennobled and triple-barreled **Sir Ranulph Twisleton-Wykeham-Fiennes**, yet another in our multiplying panoply ..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Discordia Review: "
+    },
+    {
+     "text": "The housing crisis doesn’t need a dystopian novel",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261204134537.3.13d1d715062e7dfb%40mg-d0.substack.com%3E"
+    },
+    {
+     "text": "  (Fri Dec 04) - There’s nothing technically wrong with the present tense. Sure, its immediacy is often a substitute for genuine tension, but there are experiences whose narrati..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Andrew Sacher's Unhappy Place: "
+    },
+    {
+     "text": "My 10 Favorite Songs of 2026",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261204130210.3.c4369e8de6e90231%40mg-d1.substack.com%3E"
+    },
+    {
+     "text": "  (Fri Dec 04) - View this post on the web at I recently put up lists of my 50 favorite albums of 2026 [ ] and the 50 best punk & emo albums of 2026 [ ], and now here’s a list o..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Derek Thompson: "
+    },
+    {
+     "text": "The Hidden Cost of Getting Everything Right",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261204110213.3.49be0254aadc82e5%40mg-d0.substack.com%3E"
+    },
+    {
+     "text": "  (Fri Dec 04) - View this post on the web at If you live in the Washington, D.C., area, come see me at a live recording of “Plain English” at the Howard Theater on December 8, ..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Chasing Sundays: "
+    },
+    {
+     "text": "Chasing Fridays: nowhere else to be, Mondo du plantis, Nick Brobak, more",
+     "url": "https://www.elienis.com/r/7cad8802?m=fdad0dc7-4c46-4aae-b5a2-b321e4ccfdb9"
+    },
+    {
+     "text": "  (Fri Dec 04) - Chasing Sundays [ Chasing Fridays: nowhere else to be, Mondo du plantis, Nick Brobak, more [ By Eli Enis • 4 Dec 2026 View in browser [ View in browser [ nowher..."
     }
    ]
   },
@@ -471,51 +526,6 @@
    ]
   },
   {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Chasing Sundays: "
-    },
-    {
-     "text": "Reacting to Rate Your Music's Top 20 albums of 2026",
-     "url": "https://www.elienis.com/r/98082bba?m=fdad0dc7-4c46-4aae-b5a2-b321e4ccfdb9"
-    },
-    {
-     "text": "  (Wed Dec 02) - Chasing Sundays [ Reacting to Rate Your Music's Top 20 albums of 2026 [ By Eli Enis • 2 Dec 2026 View in browser [ View in browser [ Allow me to begin with a qu..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Today in Tabs: "
-    },
-    {
-     "text": "It's Giving Tuesday IV: Vice City",
-     "url": "https://link.mail.beehiiv.com/ss/c/u001.ZEAz7Uq2KesQq-soVMJjwzXtjBiMQP01nnF30shLE-6bxMf_oR1BZ-26NLLtAhJPDPWJO59mrgp6ehDMkwHryaF61MlDuRldNK10nVyzM1sn2IPEZAnZ-8HpDOvUFSEseietPBbrlE35jCyVmEi3_OOQaWF8wKPV7eMq42vyybuRvzGHvrm1PsU8X4ntzqL1DclIMKZE4w84QVv5kpPg8nDa2xzXT7urizF9rprySEppE90uM7Tiba6nF_CSfUT8K0MtNDzzn2G5V1Ab1KlKIg9nycEWW6Jt6tvGxMWkL8Pc64V7REJSgPwi7njzTnqOocUXeknq2ZrYPQkfoOOqUZ75J4UdchA5vRRB0lt4GO5o1pyTMcODu10y9ChA8cSaZb1YZEd5kaMWQ9S67CxypyKHrNmn4jk5SKl9BCzobaioR4Q88ymRPTuvVYFfmXip_2RnjNrKrV4tD73gnNuVoOBLGm-DL1zFSU2Yrn_be5SKx5-QqI0AASECJtvF000QZk-BZrLl6odId-CmmSsEDIbWKArt-HDS49Gral_XqMY2PlDkHqByAa0uoJQzse53q8wWmjqCrz1NIvxR5vf88NFUnuDI-IL6_fHrZBjOiwuEC5SY2SxdOVg-pW65a1rjpD_rRWStVQU9-cvHT8QqdQ/4w7/REreAm3WSl-qHnEanZ1nsg/h0/h001.ByE48ozkqXvi1VQxmbYUb0EHKF9ZdpIijcGU0zVwV8s"
-    },
-    {
-     "text": "  (Tue Dec 01) - December is the Friday of the year but today [it’s giving Tuesday]( It’s giving difficulty swallowing, blurry vision, vomiting, and paralysis—[the rebel canners..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Zach Lowe: "
-    },
-    {
-     "text": "The Warriors Still Have a Hand to Play",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261201170636.3.59bfa691d8ccbf8d%40mg2.substack.com%3E"
-    },
-    {
-     "text": "  (Tue Dec 01) - View this post on the web at Because my brain is broken, this Gui Santos jailbreak buzzer-beating, game-winning layup Sunday night ... ... triggered flashbacks ..."
-    }
-   ]
-  },
-  {
    "type": "divider"
   },
   {
@@ -546,8 +556,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Upton Sinclair's Oil! and the Mexican Revolution",
-     "url": "https://www.jstor.org/stable/10.5406/amerlitereal.48.3.0251"
+     "text": "Lincoln Steffens: The Muckraker Reconsidered",
+     "url": "https://www.jstor.org/stable/3485306"
     }
    ]
   },
@@ -555,7 +565,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "jstor.org - In contrast to Reed, muckraking journalist Lincoln Steffens, most famous for his articles detailing corruption in various American cities, collected in. The ..."
+     "text": "jstor.org - Lincoln Steffens: Muckraker Reconsidered dents they should seek power on the campus, should be represented in the selection of faculty, administrators and ..."
     }
    ]
   },
@@ -571,8 +581,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "The Shame of the Cities",
-     "url": "https://en.wikipedia.org/wiki/The_Shame_of_the_Cities"
+     "text": "Lincoln Steffens The Shame Of The Cities",
+     "url": "https://institutional-partnerships.unm.edu/ProductPdf/explore/Lincoln%20Steffens%20The%20Shame%20Of%20The%20Cities/T3AB5E448341"
     }
    ]
   },
@@ -580,7 +590,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "en.wikipedia.org - Though Steffens' reporting did expose the broader public to examples of corruption in some major American cities, Steffens points out in The Shame of the Cities ..."
+     "text": "institutional-partnerships.unm.edu - Beyond specific policy changes, The Shame of the Cities fundamentally altered the public perception of journalism. It demonstrated the power of ..."
     }
    ]
   },
@@ -599,11 +609,23 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Why does everything feel so joyless? Welcome to the age of decadence without pleasure | Michèle Mendelssohn and Charlie Tyson",
-     "url": "https://www.theguardian.com/us-news/ng-interactive/2026/jul/26/age-of-decadence-pleasure-ai?fbclid=IwY2xjawTTTiRleHRuA2FlbQIxMQBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEeNZJ1-ExeKyH9MsWplKb7d43z-b7_8r3oVVpxE4OcJQVl9_S5hvsqcoYJAs8_aem_NQXrKnUrnIqv0Qq9jvLQUQ"
+     "text": "Client Challenge",
+     "url": "https://www.jstor.org/stable/2930378"
     },
     {
-     "text": "  (theguardian.com)"
+     "text": "  (jstor.org)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Client Challenge",
+     "url": "https://www.jstor.org/stable/10.5406/amerlitereal.48.3.0251"
+    },
+    {
+     "text": "  (jstor.org)"
     }
    ]
   },
@@ -623,11 +645,11 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Just a moment...",
-     "url": "https://utppublishing.com/doi/10.3138/9781487523718.006"
+     "text": "Marías: A Heart So White | The Modern Novel",
+     "url": "https://www.themodernnovel.org/europe/w-europe/spain/marias/corazon/"
     },
     {
-     "text": "  (utppublishing.com)"
+     "text": "  (themodernnovel.org)"
     }
    ]
   },
@@ -635,23 +657,11 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "The Internet Broke Our Taste. Will A.I. Destroy It for Good?",
-     "url": "https://www.nytimes.com/2026/11/20/magazine/ai-slop-taste-aesthetic-silicon-valley.html?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=the-far-right-kids-aren-t-alright&_bhlid=043550090d41027cd3d527a7faa816e8cbdbe9da"
+     "text": "Opinion | Editorial Observer; ‘The Shame’ That Lincoln Steffens Found Has Not Left Our Country (Published 2004)",
+     "url": "https://www.nytimes.com/2004/04/11/opinion/editorial-observer-shame-that-lincoln-steffens-found-has-not-left-our-country.html"
     },
     {
      "text": "  (nytimes.com)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Client Challenge",
-     "url": "https://www.jstor.org/stable/2930378"
-    },
-    {
-     "text": "  (jstor.org)"
     }
    ]
   },
@@ -668,13 +678,13 @@
   },
   {
    "type": "image",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Fideua_-_xurde.jpg/960px-Fideua_-_xurde.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Baozi_Chengdu.JPG/960px-Baozi_Chengdu.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Fideuà"
+     "text": "Baozi"
     }
    ]
   },
@@ -682,7 +692,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Fideuà (dialectal pronunciation of the Valencian word fideuada \"large amount of noodles\" from Andalusian Arabic fidáwš) is a seafood dish originally from the coast of Valencia that is similar to paella, and even more so to arròs a banda, but with pasta noodles instead of rice. Its main ingredients are pasta noodles (often hollow), fish (rockfish, monkfish, cuttlefish, squid), and shellfish (Squilla mantis, shrimp, crayfish). It is seasoned mainly with lemon."
+     "text": "Baozi (Chinese: ), or simply bao, is a type of yeast-leavened filled bun in various Chinese cuisines. There are many variations in fillings (meat or vegetarian) and preparations, though the buns are most often made from wheat flour and steamed. They are a variation of mantou from Northern China.\nBaozi are popular throughout China and have even made their way into the cuisines of many other countries through the Chinese diaspora."
     }
    ]
   },
@@ -690,7 +700,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "https://en.wikipedia.org/wiki/Fideu%C3%A0  (Wikipedia, CC BY-SA)"
+     "text": "https://en.wikipedia.org/wiki/Baozi  (Wikipedia, CC BY-SA)"
     }
    ]
   }
