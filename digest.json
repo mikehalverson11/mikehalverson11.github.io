@@ -1,11 +1,30 @@
 {
- "generated": "2026-12-05T07:39:11-05:00",
+ "generated": "2026-12-06T07:39:47-05:00",
  "blocks": [
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Daily digest for Saturday, December 05, 2026"
+     "text": "Daily digest for Sunday, December 06, 2026"
+    }
+   ]
+  },
+  {
+   "type": "divider"
+  },
+  {
+   "type": "heading",
+   "parts": [
+    {
+     "text": "Today's reminders"
+    }
+   ]
+  },
+  {
+   "type": "todo",
+   "parts": [
+    {
+     "text": "Set Fantasy Football Lineup"
     }
    ]
   },
@@ -24,7 +43,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Now: 54F (feels 52F), Partly cloudy"
+     "text": "Now: 51F (feels 44F), Overcast"
     }
    ]
   },
@@ -32,7 +51,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Today: Fog, high 58F / low 48F, 11% chance of precipitation, wind up to 11 mph"
+     "text": "Today: Light rain, high 60F / low 48F, 84% chance of precipitation, wind up to 30 mph"
     }
    ]
   },
@@ -48,10 +67,10 @@
    ]
   },
   {
-   "type": "bullet",
+   "type": "paragraph",
    "parts": [
     {
-     "text": "[NHL] San Jose Sharks 3 @ New York Islanders 2  (Final)"
+     "text": "No games for your teams last night."
     }
    ]
   },
@@ -116,6 +135,22 @@
    "parts": [
     {
      "text": "[NHL] Los Angeles Kings at San Jose Sharks  - Fri Dec 11, 10:00 PM"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NFL] Los Angeles Rams at San Francisco 49ers  - Sun Dec 13, 04:25 PM"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NBA] New Orleans Pelicans at Sacramento Kings  - Sun Dec 13, 09:00 PM"
     }
    ]
   },
@@ -201,7 +236,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1848: California Gold Rush: In a message to the United States Congress, U.S. President James K. Polk confirms that large amounts of gold had been discovered in California."
+     "text": "1904: Theodore Roosevelt articulated his \"Corollary\" to the Monroe Doctrine, stating that the U.S. would intervene in the Western Hemisphere should Latin American governments prove incapable or unstable."
     }
    ]
   },
@@ -209,7 +244,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1865: Chincha Islands War: Peru allies with Chile against Spain."
+     "text": "1941: World War II:  Camp X opens in Canada to begin training Allied secret agents for the war."
     }
    ]
   },
@@ -217,7 +252,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1919: Ukrainian War of Independence: The Polonsky conspiracy is suppressed and its participants are executed by the Kontrrazvedka."
+     "text": "1969: Altamont Free Concert: At a free concert performed by the Rolling Stones, eighteen-year old Meredith Hunter is stabbed to death by Hells Angels security guards."
     }
    ]
   },
@@ -342,6 +377,36 @@
    "parts": [
     {
      "text": "New newsletter posts"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Ettingermentum from Ettingermentum Newsletter: "
+    },
+    {
+     "text": "Centrists Don’t Understand WAR",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261205184147.3.a6e7c8688c011c0a%40mg2.substack.com%3E"
+    },
+    {
+     "text": "  (Sat Dec 05) - View this post on the web at If there was ever any one election result that one would expect to unify a political party, it was last month’s midterms. After spe..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Andrew Sacher's Unhappy Place: "
+    },
+    {
+     "text": "My 8 favorite new songs across punk, emo, indie & more",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261205130225.3.f077da3ba588b90f%40mg-d1.substack.com%3E"
+    },
+    {
+     "text": "  (Sat Dec 05) - View this post on the web at The year is clearly winding down and this week tons of year-end lists came out, including three right here on Unhappy Place: My 50 ..."
     }
    ]
   },
@@ -481,51 +546,6 @@
    ]
   },
   {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Garbage Day: "
-    },
-    {
-     "text": "An AI-generated internet is boring actually",
-     "url": "https://elink835.www.garbageday.email/ss/c/u001.Qr6Ovh5taOidqUa5P-dRpe1McpL1EdNErS546cDbqU0ufcLqlYAPRZhPJBout1Xa15RO7L0cz6WidA1icVO7SpR784yyCtsSIIqEop4yGKsh6SpKEvYVd3rVOMLS1mkIooSPK7B02W2veBr8P-f1Aq0oG8pQmiaO3AEQ-iYfOVyfBV6rrEeZ0s0FA3SeG-Tli4dx5pmaXU8MzcnIdN0DTRVpRSnXm3crbAv76zYQl6eIjXk_op4CUNIMyrKeBoA1b9fe9WXPitk5W0gQtrx28OoBjIG3bt8C2JyST9KO_b244z1MtDNqIzldJMIllAz-hxFxWzEb3B9w-d1aImbLf7A8gXwzGUGOUA1nOcCLS0Bd_vRSFzsNprvUVkOX1W3aa75-Lb6W9e_2OT7pKR2E1X6meYf0USbccEoKnh7KsNyJhJ129qJNXAj5qvwjaH5PgcP48TsiJ6lmONL7ieKTNeD3XpE68asPXqGzAadvdv5YBJZadhg58O9KSICEaxKYb3glbHONXpvNUDpFvLsP2IeRoy7RqbP7FMkJJHFPpy_NcKLGkXBuquamlPklNWWYFVLTQFaDqc9_5ysFIPV0lQQBYBR4uJ9Ws38m0n9Gd0FTyStUU5bN7cJGPuUcN7c-7JcorFMmwNvNJCbM_pcxM9cAr7-IAx1u4exzPr_tCufkOrHUqsYlEYx29E_pvr8mu7cvdjAqYRzu08peP79Cs8gD_sUz-e1fRI6njW4gibbX2PrbZE_Pi0wm9RgDB6QLIAclrccKU9qNs2tniZ0FQcXr2ZA6TRHhdbzU1Y_gdBs/4w8/e_dSZBavQWWKg_a7pGWbgA/h0/h001.cl7f49AvTNCLEq8aFLNdLqz5Ja1uxduCXKW7u2Vnds0"
-    },
-    {
-     "text": "  (Wed Dec 02) - ---------- View image: ( Caption: -------------------- We’re giving away a free **30-day trial** of premium Garbage Day content. Click the button below to unloc..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Esther Rosenfield from Rodent Reflections: "
-    },
-    {
-     "text": "rodent roundup - november 2026",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261202174334.3.1fc4fecf96a38ad9%40mg-d0.substack.com%3E"
-    },
-    {
-     "text": "  (Wed Dec 02) - View this post on the web at video games Yes, we need to talk more about Grand Theft Auto VI. In the nearly two weeks since the game released I’ve logged over 6..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Andrew Sacher's Unhappy Place: "
-    },
-    {
-     "text": "Welcome to Unhappy Place",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261202165336.3.31a4fd50ba66bb46.b791n5u1%40mg2.substack.com%3E"
-    },
-    {
-     "text": "  (Wed Dec 02) - You're receiving free posts from Unhappy Place. You can also log into the website to read the full archives or access a clean, ad-free reading experience in the..."
-    }
-   ]
-  },
-  {
    "type": "divider"
   },
   {
@@ -556,8 +576,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Lincoln Steffens: The Muckraker Reconsidered",
-     "url": "https://www.jstor.org/stable/3485306"
+     "text": "MUCKRAKER'S PROGRESS",
+     "url": "https://www.jstor.org/stable/26441450"
     }
    ]
   },
@@ -565,7 +585,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "jstor.org - Lincoln Steffens: Muckraker Reconsidered dents they should seek power on the campus, should be represented in the selection of faculty, administrators and ..."
+     "text": "jstor.org - corruption were superficial and without validity. \"It is not a ... his best columns into the volume, \"Lincoln Steffens Speaks,\" his heart suddenly stopped."
     }
    ]
   },
@@ -590,7 +610,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "institutional-partnerships.unm.edu - Beyond specific policy changes, The Shame of the Cities fundamentally altered the public perception of journalism. It demonstrated the power of ..."
+     "text": "institutional-partnerships.unm.edu - The Shame Unveiled: Corruption in American Cities \"The Shame of the Cities\" meticulously documented the pervasiveness of corruption in American ..."
     }
    ]
   },
@@ -609,47 +629,11 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Client Challenge",
-     "url": "https://www.jstor.org/stable/2930378"
+     "text": "Jarvis Cocker: how Tom Wolfe’s The Electric Kool‑Aid Acid Test changed my life",
+     "url": "https://www.theguardian.com/books/2018/may/17/road-trip-how-tom-wolfes-acid-test-changed-the-way-we-see-the-world"
     },
     {
-     "text": "  (jstor.org)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Client Challenge",
-     "url": "https://www.jstor.org/stable/10.5406/amerlitereal.48.3.0251"
-    },
-    {
-     "text": "  (jstor.org)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "The University as Giant App | Los Angeles Review of Books",
-     "url": "https://lareviewofbooks.org/article/rule-world-education-power-stanford-tech-theo-baker/?fbclid=IwY2xjawSmwJ9leHRuA2FlbQIxMQBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEednxIvaw0ikdys7g5Y4G0VndetEJvcraYiO-rrrBFsXtj12-rwrpoBh1H3M0_aem_eF_gMo1oJLrEQM7cfBz38Q"
-    },
-    {
-     "text": "  (lareviewofbooks.org)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Marías: A Heart So White | The Modern Novel",
-     "url": "https://www.themodernnovel.org/europe/w-europe/spain/marias/corazon/"
-    },
-    {
-     "text": "  (themodernnovel.org)"
+     "text": "  (theguardian.com)"
     }
    ]
   },
@@ -666,6 +650,42 @@
    ]
   },
   {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Just a moment...",
+     "url": "https://www.researchgate.net/publication/356569424_'Good_food'_in_an_Instagram_age_Rethinking_hierarchies_of_culture_criticism_and_taste"
+    },
+    {
+     "text": "  (researchgate.net)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "The Internet Broke Our Taste. Will A.I. Destroy It for Good?",
+     "url": "https://www.nytimes.com/2026/11/20/magazine/ai-slop-taste-aesthetic-silicon-valley.html?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=the-far-right-kids-aren-t-alright&_bhlid=043550090d41027cd3d527a7faa816e8cbdbe9da"
+    },
+    {
+     "text": "  (nytimes.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Why does everything feel so joyless? Welcome to the age of decadence without pleasure | Michèle Mendelssohn and Charlie Tyson",
+     "url": "https://www.theguardian.com/us-news/ng-interactive/2026/jul/26/age-of-decadence-pleasure-ai?fbclid=IwY2xjawTTTiRleHRuA2FlbQIxMQBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEeNZJ1-ExeKyH9MsWplKb7d43z-b7_8r3oVVpxE4OcJQVl9_S5hvsqcoYJAs8_aem_NQXrKnUrnIqv0Qq9jvLQUQ"
+    },
+    {
+     "text": "  (theguardian.com)"
+    }
+   ]
+  },
+  {
    "type": "divider"
   },
   {
@@ -678,13 +698,13 @@
   },
   {
    "type": "image",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Baozi_Chengdu.JPG/960px-Baozi_Chengdu.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Chicken_salad_sandwich_01.jpg/960px-Chicken_salad_sandwich_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Baozi"
+     "text": "Chicken sandwich"
     }
    ]
   },
@@ -692,7 +712,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Baozi (Chinese: ), or simply bao, is a type of yeast-leavened filled bun in various Chinese cuisines. There are many variations in fillings (meat or vegetarian) and preparations, though the buns are most often made from wheat flour and steamed. They are a variation of mantou from Northern China.\nBaozi are popular throughout China and have even made their way into the cuisines of many other countries through the Chinese diaspora."
+     "text": "A chicken sandwich is a sandwich that typically consists of boneless, sometimes skinless either chicken breast or thigh, served between slices of bread. Variations on the \"chicken sandwich\" include chicken on a bun, chicken on a Kaiser, hot chicken, or chicken salad sandwich. A sandwich of hot chicken breast, or a ground chicken patty, is known as a chicken burger."
     }
    ]
   },
@@ -700,7 +720,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "https://en.wikipedia.org/wiki/Baozi  (Wikipedia, CC BY-SA)"
+     "text": "https://en.wikipedia.org/wiki/Chicken_sandwich  (Wikipedia, CC BY-SA)"
     }
    ]
   }
