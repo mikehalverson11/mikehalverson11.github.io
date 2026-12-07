@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-06T07:39:47-05:00",
+ "generated": "2026-12-07T09:15:46-05:00",
  "blocks": [
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Daily digest for Sunday, December 06, 2026"
+     "text": "Daily digest for Monday, December 07, 2026"
     }
    ]
   },
@@ -24,7 +24,7 @@
    "type": "todo",
    "parts": [
     {
-     "text": "Set Fantasy Football Lineup"
+     "text": "Set Fantasy Basketball Lineup"
     }
    ]
   },
@@ -43,7 +43,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Now: 51F (feels 44F), Overcast"
+     "text": "Now: 38F (feels 25F), Overcast"
     }
    ]
   },
@@ -51,7 +51,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Today: Light rain, high 60F / low 48F, 84% chance of precipitation, wind up to 30 mph"
+     "text": "Today: Heavy rain, high 58F / low 35F, 85% chance of precipitation, wind up to 23 mph"
     }
    ]
   },
@@ -67,10 +67,26 @@
    ]
   },
   {
-   "type": "paragraph",
+   "type": "bullet",
    "parts": [
     {
-     "text": "No games for your teams last night."
+     "text": "[NBA] Sacramento Kings 102 @ Denver Nuggets 115  (Final)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NFL] San Francisco 49ers 33 @ New York Giants 23  (Final)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NHL] San Jose Sharks 2 @ Pittsburgh Penguins 3  (Final/OT)"
     }
    ]
   },
@@ -79,30 +95,6 @@
    "parts": [
     {
      "text": "Coming up"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NFL] San Francisco 49ers at New York Giants  - Sun Dec 06, 01:00 PM"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NHL] San Jose Sharks at Pittsburgh Penguins  - Sun Dec 06, 03:00 PM"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NBA] Sacramento Kings at Denver Nuggets  - Sun Dec 06, 09:00 PM"
     }
    ]
   },
@@ -151,6 +143,14 @@
    "parts": [
     {
      "text": "[NBA] New Orleans Pelicans at Sacramento Kings  - Sun Dec 13, 09:00 PM"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NHL] Vancouver Canucks at San Jose Sharks  - Mon Dec 14, 10:00 PM"
     }
    ]
   },
@@ -236,7 +236,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1904: Theodore Roosevelt articulated his \"Corollary\" to the Monroe Doctrine, stating that the U.S. would intervene in the Western Hemisphere should Latin American governments prove incapable or unstable."
+     "text": "1703: The Great Storm of 1703, the greatest windstorm ever recorded in the southern part of Great Britain, makes landfall. Winds gust up to 120 mph, and 9,000 people die."
     }
    ]
   },
@@ -244,7 +244,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1941: World War II:  Camp X opens in Canada to begin training Allied secret agents for the war."
+     "text": "1932: German-born Swiss physicist Albert Einstein is granted an American visa."
     }
    ]
   },
@@ -252,7 +252,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1969: Altamont Free Concert: At a free concert performed by the Rolling Stones, eighteen-year old Meredith Hunter is stabbed to death by Hells Angels security guards."
+     "text": "1995: The Galileo spacecraft arrives at Jupiter, a little more than six years after it was launched by Space Shuttle Atlantis during Mission STS-34."
     }
    ]
   },
@@ -290,82 +290,14 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Ones and Tooze: "
+     "text": "Doomscroll: "
     },
     {
-     "text": "Spain’s New Government",
-     "url": "https://mgln.ai/e/211/traffic.megaphone.fm/FGP1808215428.mp3"
+     "text": "[PREVIEW] DS 60.5: Yung Chomsky",
+     "url": "https://www.patreon.com/joshuacitarella/posts/ds-60-5-yung-176264051"
     },
     {
-     "text": "  (Fri Dec 04, 45 min)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Pablo Torre Finds Out: "
-    },
-    {
-     "text": "Following the Money of Floyd Mayweather's Comeback: Secret Deals, Shady Characters and Israel Connections",
-     "url": "https://shows.acast.com/pablo-torre-finds-out/episodes/following-the-money-of-floyd-mayweathers-comeback-secret-dea"
-    },
-    {
-     "text": "  (Fri Dec 04, 57 min)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "The Zach Lowe Show: "
-    },
-    {
-     "text": "The NBA Is Angsty! Trade Thoughts, Struggling Teams, and Rockets Rising!",
-     "url": "https://pdst.fm/e/traffic.megaphone.fm/GLT5638021541.mp3"
-    },
-    {
-     "text": "  (Thu Dec 03, 104 min)"
-    }
-   ]
-  },
-  {
-   "type": "paragraph",
-   "parts": [
-    {
-     "text": "Members-only (Patreon / private feeds)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Chapo Trap House: "
-    },
-    {
-     "text": "1094 - Nut Spreaders feat. John Semley (12/3/26)",
-     "url": "https://www.patreon.com/chapotraphouse/posts/1094-nut-feat-12-177196762"
-    },
-    {
-     "text": "  (Thu Dec 03, 83 min)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "TrueAnon: "
-    },
-    {
-     "text": "Episode 595: War Machine",
-     "url": "https://www.patreon.com/TrueAnonPod/posts/episode-595-war-177141494"
-    },
-    {
-     "text": "  (Thu Dec 03, 115 min)"
+     "text": "  (Mon Dec 07, 16 min)"
     }
    ]
   },
@@ -377,6 +309,51 @@
    "parts": [
     {
      "text": "New newsletter posts"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Substack: "
+    },
+    {
+     "text": "Eris, Sam Kriss, and kate wagner posted new notes",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261207130409.3.d8f1e520294a9169.wkt1ra67%40mg2.substack.com%3E"
+    },
+    {
+     "text": "  (Mon Dec 07) - Obsessed with this 1971 Shelley Duval photoshoot for Vogue. Every single one of these outfits is a 10/10. Absolutely floored me. I lost consciousness. Eris, Sam..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Discordia Review: "
+    },
+    {
+     "text": "There’s nothing to fear now. Dying is done.",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261207120205.3.ce6406ccad85491b%40mg-d1.substack.com%3E"
+    },
+    {
+     "text": "  (Mon Dec 07) - View this post on the web at Discordia does not, it turns out, hate everything. Every other week, we share a piece of work from an artist who has earned our res..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Sam Kriss from Numb at the Lodge: "
+    },
+    {
+     "text": "Numb in Central Asia, part 3: The entire earth is our pasture",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261206150120.3.eadf2f3ea066e258%40mg-d1.substack.com%3E"
+    },
+    {
+     "text": "  (Sun Dec 06) - View this post on the web at Once again, Numb at the Lodge is on holiday. Paid subscribers can join us in a brain-melting tourist odyssey across the past and fu..."
     }
    ]
   },
@@ -426,126 +403,6 @@
    ]
   },
   {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Discordia Review: "
-    },
-    {
-     "text": "The housing crisis doesn’t need a dystopian novel",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261204134537.3.13d1d715062e7dfb%40mg-d0.substack.com%3E"
-    },
-    {
-     "text": "  (Fri Dec 04) - There’s nothing technically wrong with the present tense. Sure, its immediacy is often a substitute for genuine tension, but there are experiences whose narrati..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Andrew Sacher's Unhappy Place: "
-    },
-    {
-     "text": "My 10 Favorite Songs of 2026",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261204130210.3.c4369e8de6e90231%40mg-d1.substack.com%3E"
-    },
-    {
-     "text": "  (Fri Dec 04) - View this post on the web at I recently put up lists of my 50 favorite albums of 2026 [ ] and the 50 best punk & emo albums of 2026 [ ], and now here’s a list o..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Derek Thompson: "
-    },
-    {
-     "text": "The Hidden Cost of Getting Everything Right",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261204110213.3.49be0254aadc82e5%40mg-d0.substack.com%3E"
-    },
-    {
-     "text": "  (Fri Dec 04) - View this post on the web at If you live in the Washington, D.C., area, come see me at a live recording of “Plain English” at the Howard Theater on December 8, ..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Chasing Sundays: "
-    },
-    {
-     "text": "Chasing Fridays: nowhere else to be, Mondo du plantis, Nick Brobak, more",
-     "url": "https://www.elienis.com/r/7cad8802?m=fdad0dc7-4c46-4aae-b5a2-b321e4ccfdb9"
-    },
-    {
-     "text": "  (Fri Dec 04) - Chasing Sundays [ Chasing Fridays: nowhere else to be, Mondo du plantis, Nick Brobak, more [ By Eli Enis • 4 Dec 2026 View in browser [ View in browser [ nowher..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Discordia Review: "
-    },
-    {
-     "text": "Catherine Leroux’s new novel demands we deplore the self-evidently deplorable",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261204001412.3.34cf4e0184517f15%40mg2.substack.com%3E"
-    },
-    {
-     "text": "  (Thu Dec 03) - View this post on the web at By Ryan David Allen There’s nothing technically wrong with the present tense. Sure, its immediacy is often a substitute for genuine..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Chris Arnade Walks the World: "
-    },
-    {
-     "text": "A Ladybug Laundry Thanksgiving",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261203234413.3.827210dd368f16e0%40mg2.substack.com%3E"
-    },
-    {
-     "text": "  (Thu Dec 03) - View this post on the web at This is at least my tenth attempt to write this piece. I’m currently sitting in an empty Terminal One in JFK waiting for my flight ..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "cc: helmet girl: "
-    },
-    {
-     "text": "GTA VI Is American Girl Dolls",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261203155830.3.92ad63353611d0de%40mg-d0.substack.com%3E"
-    },
-    {
-     "text": "  (Thu Dec 03) - View this post on the web at There’s a lot you can’t do in GTA VI. For the past two weeks, there have been hundred of posts a day about niche heist strategies a..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Andrew Sacher's Unhappy Place: "
-    },
-    {
-     "text": "50 Best Punk & Emo Albums of 2026",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261203130220.3.5c31c70474dd4fc8%40mg-d1.substack.com%3E"
-    },
-    {
-     "text": "  (Thu Dec 03) - View this post on the web at I recently put up my list of my 50 favorite albums of 2026 [ ] (which has a lot of punk and emo in it but which wasn’t limited to g..."
-    }
-   ]
-  },
-  {
    "type": "divider"
   },
   {
@@ -576,8 +433,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "MUCKRAKER'S PROGRESS",
-     "url": "https://www.jstor.org/stable/26441450"
+     "text": "Upton Sinclair's Oil! and the Mexican Revolution",
+     "url": "https://www.jstor.org/stable/10.5406/amerlitereal.48.3.0251"
     }
    ]
   },
@@ -585,7 +442,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "jstor.org - corruption were superficial and without validity. \"It is not a ... his best columns into the volume, \"Lincoln Steffens Speaks,\" his heart suddenly stopped."
+     "text": "jstor.org - In contrast to Reed, muckraking journalist Lincoln Steffens, most famous for his articles detailing corruption in various American cities, collected in. The ..."
     }
    ]
   },
@@ -601,8 +458,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Lincoln Steffens The Shame Of The Cities",
-     "url": "https://institutional-partnerships.unm.edu/ProductPdf/explore/Lincoln%20Steffens%20The%20Shame%20Of%20The%20Cities/T3AB5E448341"
+     "text": "Lincoln Steffens, The Shame of the Cities",
+     "url": "https://objectofhistory.org/objects/show/votingmachine/10.html"
     }
    ]
   },
@@ -610,7 +467,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "institutional-partnerships.unm.edu - The Shame Unveiled: Corruption in American Cities \"The Shame of the Cities\" meticulously documented the pervasiveness of corruption in American ..."
+     "text": "objectofhistory.org - The spirit of graft and of lawlessness is the American spirit. Source. Lincoln Steffens, The Shame of the Cities (New York: McClure, Philips & Co., 1904), 1 ..."
     }
    ]
   },
@@ -629,11 +486,47 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Jarvis Cocker: how Tom Wolfe’s The Electric Kool‑Aid Acid Test changed my life",
-     "url": "https://www.theguardian.com/books/2018/may/17/road-trip-how-tom-wolfes-acid-test-changed-the-way-we-see-the-world"
+     "text": "The University as Giant App | Los Angeles Review of Books",
+     "url": "https://lareviewofbooks.org/article/rule-world-education-power-stanford-tech-theo-baker/?fbclid=IwY2xjawSmwJ9leHRuA2FlbQIxMQBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEednxIvaw0ikdys7g5Y4G0VndetEJvcraYiO-rrrBFsXtj12-rwrpoBh1H3M0_aem_eF_gMo1oJLrEQM7cfBz38Q"
     },
     {
-     "text": "  (theguardian.com)"
+     "text": "  (lareviewofbooks.org)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Just a moment...",
+     "url": "https://journals.sagepub.com/doi/epub/10.1177/13675494211055733"
+    },
+    {
+     "text": "  (journals.sagepub.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Marías: A Heart So White | The Modern Novel",
+     "url": "https://www.themodernnovel.org/europe/w-europe/spain/marias/corazon/"
+    },
+    {
+     "text": "  (themodernnovel.org)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "How to Survive the Death of the Internet",
+     "url": "https://www.youtube.com/live/B-ul3b0lz-o"
+    },
+    {
+     "text": "  (youtube.com)"
     }
    ]
   },
@@ -650,42 +543,6 @@
    ]
   },
   {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Just a moment...",
-     "url": "https://www.researchgate.net/publication/356569424_'Good_food'_in_an_Instagram_age_Rethinking_hierarchies_of_culture_criticism_and_taste"
-    },
-    {
-     "text": "  (researchgate.net)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "The Internet Broke Our Taste. Will A.I. Destroy It for Good?",
-     "url": "https://www.nytimes.com/2026/11/20/magazine/ai-slop-taste-aesthetic-silicon-valley.html?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=the-far-right-kids-aren-t-alright&_bhlid=043550090d41027cd3d527a7faa816e8cbdbe9da"
-    },
-    {
-     "text": "  (nytimes.com)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Why does everything feel so joyless? Welcome to the age of decadence without pleasure | Michèle Mendelssohn and Charlie Tyson",
-     "url": "https://www.theguardian.com/us-news/ng-interactive/2026/jul/26/age-of-decadence-pleasure-ai?fbclid=IwY2xjawTTTiRleHRuA2FlbQIxMQBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEeNZJ1-ExeKyH9MsWplKb7d43z-b7_8r3oVVpxE4OcJQVl9_S5hvsqcoYJAs8_aem_NQXrKnUrnIqv0Qq9jvLQUQ"
-    },
-    {
-     "text": "  (theguardian.com)"
-    }
-   ]
-  },
-  {
    "type": "divider"
   },
   {
@@ -698,13 +555,13 @@
   },
   {
    "type": "image",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Chicken_salad_sandwich_01.jpg/960px-Chicken_salad_sandwich_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Kuai-tiao_rat_na_mu.JPG/960px-Kuai-tiao_rat_na_mu.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Chicken sandwich"
+     "text": "Rad naa"
     }
    ]
   },
@@ -712,7 +569,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "A chicken sandwich is a sandwich that typically consists of boneless, sometimes skinless either chicken breast or thigh, served between slices of bread. Variations on the \"chicken sandwich\" include chicken on a bun, chicken on a Kaiser, hot chicken, or chicken salad sandwich. A sandwich of hot chicken breast, or a ground chicken patty, is known as a chicken burger."
+     "text": "Rad naa (Thai: ราดหน้า, RTGS: radna, pronounced [râːd.nâː]; Lao: ລາດໜ້າ; literally: 'topping'), also written as rad na or lad na, is a Thai-Chinese noodle dish. The name of the dish is pronounced [lâːd nâː] in Thai colloquial speech.\nIt is made with stir-fried wide rice noodles; a meat such as chicken, beef, pork, or seafood, or tofu; garlic, and gai lan (Thai: คะน้า; RTGS: khana). The dish is covered in a sauce made with fermented soy beans and thickened with tapioca starch or cornstarch."
     }
    ]
   },
@@ -720,7 +577,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "https://en.wikipedia.org/wiki/Chicken_sandwich  (Wikipedia, CC BY-SA)"
+     "text": "https://en.wikipedia.org/wiki/Rad_naa  (Wikipedia, CC BY-SA)"
     }
    ]
   }
