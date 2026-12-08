@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-07T09:15:46-05:00",
+ "generated": "2026-12-08T09:55:30-05:00",
  "blocks": [
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Daily digest for Monday, December 07, 2026"
+     "text": "Daily digest for Tuesday, December 08, 2026"
     }
    ]
   },
@@ -24,7 +24,7 @@
    "type": "todo",
    "parts": [
     {
-     "text": "Set Fantasy Basketball Lineup"
+     "text": "Fantasy Football Waivers Day"
     }
    ]
   },
@@ -43,7 +43,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Now: 38F (feels 25F), Overcast"
+     "text": "Now: 33F (feels 23F), Clear"
     }
    ]
   },
@@ -51,7 +51,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Today: Heavy rain, high 58F / low 35F, 85% chance of precipitation, wind up to 23 mph"
+     "text": "Today: Overcast, high 42F / low 30F, 0% chance of precipitation, wind up to 14 mph"
     }
    ]
   },
@@ -67,26 +67,10 @@
    ]
   },
   {
-   "type": "bullet",
+   "type": "paragraph",
    "parts": [
     {
-     "text": "[NBA] Sacramento Kings 102 @ Denver Nuggets 115  (Final)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NFL] San Francisco 49ers 33 @ New York Giants 23  (Final)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NHL] San Jose Sharks 2 @ Pittsburgh Penguins 3  (Final/OT)"
+     "text": "No games for your teams last night."
     }
    ]
   },
@@ -169,7 +153,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "S&P 500 (SPY): 728.08  ▼ -11.10 (-1.50%)"
+     "text": "S&P 500 (SPY): 725.44  ▲ +4.30 (+0.60%)"
     }
    ]
   },
@@ -177,7 +161,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Nasdaq 100 (QQQ): 654.41  ▼ -17.75 (-2.64%)"
+     "text": "Nasdaq 100 (QQQ): 651.16  ▲ +7.00 (+1.09%)"
     }
    ]
   },
@@ -185,7 +169,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Dow (DIA): 507.56  ▼ -4.17 (-0.81%)"
+     "text": "Dow (DIA): 506.38  ▲ +1.96 (+0.39%)"
     }
    ]
   },
@@ -201,7 +185,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "AAPL: 345.87  ▼ -0.98 (-0.28%)"
+     "text": "AAPL: 352.73  ▲ +3.27 (+0.94%)"
     }
    ]
   },
@@ -209,7 +193,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "VOO: 669.37  ▼ -10.11 (-1.49%)"
+     "text": "VOO: 666.87  ▲ +3.98 (+0.60%)"
     }
    ]
   },
@@ -217,7 +201,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "NVDA: 138.81  ▼ -11.76 (-7.81%)"
+     "text": "NVDA: 131.88  ▲ +1.01 (+0.77%)"
     }
    ]
   },
@@ -236,7 +220,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1703: The Great Storm of 1703, the greatest windstorm ever recorded in the southern part of Great Britain, makes landfall. Winds gust up to 120 mph, and 9,000 people die."
+     "text": "1953: U.S. President Dwight D. Eisenhower delivers his \"Atoms for Peace\" speech, which leads to an American program to supply equipment and information on nuclear power to schools, hospitals, and research institutions around the world."
     }
    ]
   },
@@ -244,7 +228,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1932: German-born Swiss physicist Albert Einstein is granted an American visa."
+     "text": "2009: Bombings in Baghdad, Iraq kill 127 people and injure 448 others."
     }
    ]
   },
@@ -252,7 +236,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1995: The Galileo spacecraft arrives at Jupiter, a little more than six years after it was launched by Space Shuttle Atlantis during Mission STS-34."
+     "text": "2025: Singapore, under the government's approval, published its now-declassified Albatross file, comprising information relating to the Proclamation of Singapore dating back six decades ago."
     }
    ]
   },
@@ -290,6 +274,36 @@
    "type": "bullet",
    "parts": [
     {
+     "text": "Pablo Torre Finds Out: "
+    },
+    {
+     "text": "Jensen Huang Isn't the National Champion We Need. (But Lina Khan Is.)",
+     "url": "https://shows.acast.com/pablo-torre-finds-out/episodes/jensen-huang-isnt-the-national-champion-we-need-but-lina-kha"
+    },
+    {
+     "text": "  (Tue Dec 08, 41 min)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "The Zach Lowe Show: "
+    },
+    {
+     "text": "The Wide-Open East! Plus, Spurs or the Field, the Knicks’ Struggles, and More!",
+     "url": "https://pdst.fm/e/traffic.megaphone.fm/GLT5438066409.mp3"
+    },
+    {
+     "text": "  (Mon Dec 07, 93 min)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
      "text": "Doomscroll: "
     },
     {
@@ -302,6 +316,44 @@
    ]
   },
   {
+   "type": "paragraph",
+   "parts": [
+    {
+     "text": "Members-only (Patreon / private feeds)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Chapo Trap House: "
+    },
+    {
+     "text": "1095 - The Twelver Days of Christmas feat. Séamus Malekafzali (12/7/26)",
+     "url": "https://www.patreon.com/chapotraphouse/posts/1095-twelver-of-177593279"
+    },
+    {
+     "text": "  (Mon Dec 07, 74 min)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "TrueAnon: "
+    },
+    {
+     "text": "Episode 596: 15 Cubits",
+     "url": "https://www.patreon.com/TrueAnonPod/posts/episode-596-15-177570581"
+    },
+    {
+     "text": "  (Mon Dec 07, 143 min)"
+    }
+   ]
+  },
+  {
    "type": "divider"
   },
   {
@@ -309,6 +361,81 @@
    "parts": [
     {
      "text": "New newsletter posts"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Ettingermentum from Ettingermentum Newsletter: "
+    },
+    {
+     "text": "💬 New thread from ettingermentum",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261208140943.3.155dd0e7778d047e.vnhgvwmn%40mg1.substack.com%3E"
+    },
+    {
+     "text": "  (Tue Dec 08) - Ettingermentum Newsletter subscriber chat ettingermentum just started a thread Join the chat for Ettingermentum Newsletter now in the Substack app or web reader..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Zach Lowe: "
+    },
+    {
+     "text": "Revelations of a Relapsed Sports Fan",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261208132429.3.2d3725712ea6ab71%40mg-d1.substack.com%3E"
+    },
+    {
+     "text": "  (Tue Dec 08) - View this post on the web at In October 2015, I wrote something I was hesitant to publish—something personal, not about basketball. It ended up being low-grade ..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Chasing Sundays: "
+    },
+    {
+     "text": "The 15 Best Indietronica Songs of 2026",
+     "url": "https://www.elienis.com/r/a8eef547?m=fdad0dc7-4c46-4aae-b5a2-b321e4ccfdb9"
+    },
+    {
+     "text": "  (Tue Dec 08) - Chasing Sundays [ The 15 Best Indietronica Songs of 2026 [ By Eli Enis • 8 Dec 2026 View in browser [ View in browser [ Indietronica is a word that I was reluct..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Garbage Day: "
+    },
+    {
+     "text": "The chud backlash is coming",
+     "url": "https://elink835.www.garbageday.email/ss/c/u001.Qr6Ovh5taOidqUa5P-dRpe1McpL1EdNErS546cDbqU1auLGeAThNk4PvIv2Lka1HfUbbj0BpDwx_g7J8dx_uakXxqv0sRJGfkDvuQak6wwqEqd2o6LtoNQiYQQZV5MNX_ywXTHuQoi0durdnQQYWuKlqfvx265pZv0RA-eQDtuDW2LoYACjA8uCqzU0keG83LVH63spEqwSeC2mFo0pHD-WCzXu88qtU2xDYMl3FmsQI4W4GhPfi0gJ-dlynV1nRPujGbk4eHypZqRjt8U3Sgzm1eVbGGjb9sNew94KwdAn3T3PCBdL1kqO1dfh--67L7VIEIXB12uSLREQ6xdjieBiq0Ylqc53RpqVXsEk_4qQhezGK8xU5yXBt_pqs_yRvqrcIxdTRc-e5ozYEPLPHIed_gAGOeFaN9ewXkiGazWiyfzCWtiLn0Ruk6P8vahMTK-YpsR5axcVG5ih3xZy24wd3DDazckGKxua7LLKpRGtIlJHpcGueOZJ89qDp0vFVI6IUiOR8rwQacpTWaMoso2JXOCsN09DvV-4AEl9P-leOQop1rshfG837SHZGBVEq5BrE9_bfRu2FBo-bZmCDlbHrumVpUcccRO5WXMC04Vgka5a1gRVS6UmJx9Oh7nOU-7TlvAuAk_2NJZKDV0oANLcQ564JKU6vj-YpcqwcCv3nx231SS99DgwHtPbMi0QJ9lKmyLw41xv61EVB7I1vGly_tuwFPAOJ9XxMzlR6Yo9xnWbeD42RvB4SbENIBxtX/4wd/VUfkAquVT4Sf9GSRaTUBpQ/h0/h001.Hb15zavGRKtZIsZx9h6u6MWuC-nrWUOZ9lDlavX1p64"
+    },
+    {
+     "text": "  (Mon Dec 07) - ---------- View image: ( Caption: -------------------- Our **30-day free trial** is only open for a few more days! You’ve got until Friday to grab a free 30 day..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Séamus Malekafzali: "
+    },
+    {
+     "text": "Neither War Nor Peace",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261207181410.3.f6c9347f7b0fb6bb%40mg-d1.substack.com%3E"
+    },
+    {
+     "text": "  (Mon Dec 07) - View this post on the web at On December 4, an F-16, operating in what CENTCOM would later claim was a “highly dynamic operating environment,” [ ] went down in ..."
     }
    ]
   },
@@ -373,36 +500,6 @@
    ]
   },
   {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Andrew Sacher's Unhappy Place: "
-    },
-    {
-     "text": "My 8 favorite new songs across punk, emo, indie & more",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261205130225.3.f077da3ba588b90f%40mg-d1.substack.com%3E"
-    },
-    {
-     "text": "  (Sat Dec 05) - View this post on the web at The year is clearly winding down and this week tons of year-end lists came out, including three right here on Unhappy Place: My 50 ..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Today in Tabs: "
-    },
-    {
-     "text": "MISSING",
-     "url": "https://link.mail.beehiiv.com/ss/c/u001.ZEAz7Uq2KesQq-soVMJjwzXtjBiMQP01nnF30shLE-7IweCFia6cspjDDdFs-xkQ1g6qiT-_UpAVrnuNYWF2bD_UBTgHivOGSxoafpOMPu4lB3FPyVz3O7xpJZoMT4WWTM7_mm5CWt3RDMfTtW-wjvKWqCJoWB8zyukkWsUBRdkE4YlkiJ1F84Fhellzy43N8VB7I2oOlGUKjz0s7HvHx0a6-QStgiLg9ee-nTSNgqEH2QOK5yTb3_fJncbSWzzpZh_KMbh9Cihihu0Go7fxMz77OzWjX94L2EvlcjTVyIO7mtL6kvp8kUc5Qwo-iK8WvPGZ_aOqTjy5gmQwUPQLtCe3H1Si-E4bFLSsxvdKqsCoFt_tf44p51MPsF6ahRq89NyEeEAScx-ZTgFOWYbimQn7aYXmkp0NOvEN5oeMkS0TVRAO8kczCpW8nqwa7oAjCFPWKfyowPU54ylfrB2XWi1t28ZFez88PqOdniCK1XF2SOIMmu4ySIq2SgkLkHr-AJzAj8EVPrKAtyeMeUiluuoYFchJ9NPSV3cOVTnee4rvRkO6MMNmUt2d8nkiibX1ej3sN01j1pt5JPUOR-hgqMq7PCyQPUYf4KP6RxBjuJc/4wa/WkMBvmpvTYCmANQWyAUAzg/h0/h001.fgOx1Dbkdfce8RvaR0zuFVhm6T3f-f0yXQs_WjwqY8w"
-    },
-    {
-     "text": "  (Fri Dec 04) - ⚠️ “Britain’s greatest living explorer” the both ennobled and triple-barreled **Sir Ranulph Twisleton-Wykeham-Fiennes**, yet another in our multiplying panoply ..."
-    }
-   ]
-  },
-  {
    "type": "divider"
   },
   {
@@ -433,8 +530,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Upton Sinclair's Oil! and the Mexican Revolution",
-     "url": "https://www.jstor.org/stable/10.5406/amerlitereal.48.3.0251"
+     "text": "The Discovery That Business Corrupts Politics",
+     "url": "https://www.jstor.org/stable/1857438"
     }
    ]
   },
@@ -442,7 +539,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "jstor.org - In contrast to Reed, muckraking journalist Lincoln Steffens, most famous for his articles detailing corruption in various American cities, collected in. The ..."
+     "text": "jstor.org - ' Muckraking journalism, not only by Steffens but also by ... York, 1925), 70-72, 100-12; and Steffens, The Autobiography of Lincoln Steffens (New York, 1931), ..."
     }
    ]
   },
@@ -458,8 +555,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Lincoln Steffens, The Shame of the Cities",
-     "url": "https://objectofhistory.org/objects/show/votingmachine/10.html"
+     "text": "The Shame of the Cities | work by Steffens",
+     "url": "https://www.britannica.com/topic/The-Shame-of-the-Cities"
     }
    ]
   },
@@ -467,7 +564,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "objectofhistory.org - The spirit of graft and of lawlessness is the American spirit. Source. Lincoln Steffens, The Shame of the Cities (New York: McClure, Philips & Co., 1904), 1 ..."
+     "text": "britannica.com - The Shame of the Cities is a collection of articles by Lincoln Steffens published in 1904. It exposed political corruption in major American ..."
     }
    ]
   },
@@ -479,18 +576,6 @@
    "parts": [
     {
      "text": "From your Are.na"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "The University as Giant App | Los Angeles Review of Books",
-     "url": "https://lareviewofbooks.org/article/rule-world-education-power-stanford-tech-theo-baker/?fbclid=IwY2xjawSmwJ9leHRuA2FlbQIxMQBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEednxIvaw0ikdys7g5Y4G0VndetEJvcraYiO-rrrBFsXtj12-rwrpoBh1H3M0_aem_eF_gMo1oJLrEQM7cfBz38Q"
-    },
-    {
-     "text": "  (lareviewofbooks.org)"
     }
    ]
   },
@@ -515,6 +600,18 @@
     },
     {
      "text": "  (themodernnovel.org)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Why Cookbooks Are the Next Frontier for Narrative Writing",
+     "url": "https://www.culturedmag.com/article/2026/03/25/food-writing-cookbooks-recipes-ella-quittner/"
+    },
+    {
+     "text": "  (culturedmag.com)"
     }
    ]
   },
@@ -554,14 +651,10 @@
    ]
   },
   {
-   "type": "image",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Kuai-tiao_rat_na_mu.JPG/960px-Kuai-tiao_rat_na_mu.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-  },
-  {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Rad naa"
+     "text": "Kateh"
     }
    ]
   },
@@ -569,7 +662,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Rad naa (Thai: ราดหน้า, RTGS: radna, pronounced [râːd.nâː]; Lao: ລາດໜ້າ; literally: 'topping'), also written as rad na or lad na, is a Thai-Chinese noodle dish. The name of the dish is pronounced [lâːd nâː] in Thai colloquial speech.\nIt is made with stir-fried wide rice noodles; a meat such as chicken, beef, pork, or seafood, or tofu; garlic, and gai lan (Thai: คะน้า; RTGS: khana). The dish is covered in a sauce made with fermented soy beans and thickened with tapioca starch or cornstarch."
+     "text": "Kateh (Persian: کته) is an Iranian rice dish from the Caspian region of Iran. Unlike polo, or cholo, kateh is sticky and does not have tahdig (the rice, bread or potato crust at the bottom), though it does form a crust on the bottom where the salt and oil collect. Generally, kateh needs half the cooking time of polo-style rice and has a denser flavor due to the addition of butter or oil in the cooking process.\nKateh is considered generally the simplest Iranian rice as the ease and speed of cooking makes it popular for casual dinners."
     }
    ]
   },
@@ -577,7 +670,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "https://en.wikipedia.org/wiki/Rad_naa  (Wikipedia, CC BY-SA)"
+     "text": "https://en.wikipedia.org/wiki/Kateh  (Wikipedia, CC BY-SA)"
     }
    ]
   }
