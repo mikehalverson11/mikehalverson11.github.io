@@ -1,30 +1,11 @@
 {
- "generated": "2026-12-08T09:55:30-05:00",
+ "generated": "2026-12-09T12:24:32-05:00",
  "blocks": [
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Daily digest for Tuesday, December 08, 2026"
-    }
-   ]
-  },
-  {
-   "type": "divider"
-  },
-  {
-   "type": "heading",
-   "parts": [
-    {
-     "text": "Today's reminders"
-    }
-   ]
-  },
-  {
-   "type": "todo",
-   "parts": [
-    {
-     "text": "Fantasy Football Waivers Day"
+     "text": "Daily digest for Wednesday, December 09, 2026"
     }
    ]
   },
@@ -43,7 +24,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Now: 33F (feels 23F), Clear"
+     "text": "Now: 41F (feels 35F), Mostly clear"
     }
    ]
   },
@@ -51,7 +32,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Today: Overcast, high 42F / low 30F, 0% chance of precipitation, wind up to 14 mph"
+     "text": "Today: Overcast, high 45F / low 32F, 7% chance of precipitation, wind up to 9 mph"
     }
    ]
   },
@@ -67,10 +48,10 @@
    ]
   },
   {
-   "type": "paragraph",
+   "type": "bullet",
    "parts": [
     {
-     "text": "No games for your teams last night."
+     "text": "[NHL] Seattle Kraken 4 @ San Jose Sharks 5  (Final/OT)"
     }
    ]
   },
@@ -79,14 +60,6 @@
    "parts": [
     {
      "text": "Coming up"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NHL] Seattle Kraken at San Jose Sharks  - Tue Dec 08, 10:00 PM"
     }
    ]
   },
@@ -139,6 +112,22 @@
    ]
   },
   {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NBA] Sacramento Kings at Oklahoma City Thunder  - Wed Dec 16, 08:00 PM"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NHL] San Jose Sharks at Vegas Golden Knights  - Wed Dec 16, 10:00 PM"
+    }
+   ]
+  },
+  {
    "type": "divider"
   },
   {
@@ -153,7 +142,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "S&P 500 (SPY): 725.44  ▲ +4.30 (+0.60%)"
+     "text": "S&P 500 (SPY): 723.57  ▼ -0.79 (-0.11%)"
     }
    ]
   },
@@ -161,7 +150,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Nasdaq 100 (QQQ): 651.16  ▲ +7.00 (+1.09%)"
+     "text": "Nasdaq 100 (QQQ): 651.38  ▲ +1.65 (+0.25%)"
     }
    ]
   },
@@ -169,7 +158,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Dow (DIA): 506.38  ▲ +1.96 (+0.39%)"
+     "text": "Dow (DIA): 506.88  ▼ -0.64 (-0.13%)"
     }
    ]
   },
@@ -185,7 +174,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "AAPL: 352.73  ▲ +3.27 (+0.94%)"
+     "text": "AAPL: 351.85  ▼ -2.20 (-0.62%)"
     }
    ]
   },
@@ -193,7 +182,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "VOO: 666.87  ▲ +3.98 (+0.60%)"
+     "text": "VOO: 665.20  ▼ -0.68 (-0.10%)"
     }
    ]
   },
@@ -201,7 +190,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "NVDA: 131.88  ▲ +1.01 (+0.77%)"
+     "text": "NVDA: 132.82  ▲ +2.96 (+2.28%)"
     }
    ]
   },
@@ -220,7 +209,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1953: U.S. President Dwight D. Eisenhower delivers his \"Atoms for Peace\" speech, which leads to an American program to supply equipment and information on nuclear power to schools, hospitals, and research institutions around the world."
+     "text": "1961: Tanganyika becomes independent from Britain."
     }
    ]
   },
@@ -228,7 +217,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "2009: Bombings in Baghdad, Iraq kill 127 people and injure 448 others."
+     "text": "1968: Douglas Engelbart gave what became known as \"The Mother of All Demos\", publicly debuting the computer mouse, hypertext, and the bit-mapped graphical user interface using the oN-Line System (NLS)."
     }
    ]
   },
@@ -236,7 +225,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "2025: Singapore, under the government's approval, published its now-declassified Albatross file, comprising information relating to the Proclamation of Singapore dating back six decades ago."
+     "text": "2019: A volcano on Whakaari / White Island, New Zealand, kills 22 people after it erupts."
     }
    ]
   },
@@ -330,11 +319,11 @@
      "text": "Chapo Trap House: "
     },
     {
-     "text": "1095 - The Twelver Days of Christmas feat. Séamus Malekafzali (12/7/26)",
-     "url": "https://www.patreon.com/chapotraphouse/posts/1095-twelver-of-177593279"
+     "text": "BONUS: Major League feat. Tipping Pitches",
+     "url": "https://www.patreon.com/chapotraphouse/posts/bonus-major-feat-177677455"
     },
     {
-     "text": "  (Mon Dec 07, 74 min)"
+     "text": "  (Tue Dec 08, 43 min)"
     }
    ]
   },
@@ -470,36 +459,6 @@
    ]
   },
   {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Sam Kriss from Numb at the Lodge: "
-    },
-    {
-     "text": "Numb in Central Asia, part 3: The entire earth is our pasture",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261206150120.3.eadf2f3ea066e258%40mg-d1.substack.com%3E"
-    },
-    {
-     "text": "  (Sun Dec 06) - View this post on the web at Once again, Numb at the Lodge is on holiday. Paid subscribers can join us in a brain-melting tourist odyssey across the past and fu..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Ettingermentum from Ettingermentum Newsletter: "
-    },
-    {
-     "text": "Centrists Don’t Understand WAR",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261205184147.3.a6e7c8688c011c0a%40mg2.substack.com%3E"
-    },
-    {
-     "text": "  (Sat Dec 05) - View this post on the web at If there was ever any one election result that one would expect to unify a political party, it was last month’s midterms. After spe..."
-    }
-   ]
-  },
-  {
    "type": "divider"
   },
   {
@@ -555,8 +514,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "The Shame of the Cities | work by Steffens",
-     "url": "https://www.britannica.com/topic/The-Shame-of-the-Cities"
+     "text": "Political Bosses: Analysis of Steffens & Plunkitt on Graft",
+     "url": "https://www.studocu.com/en-us/document/early-college-academy-la-trade-tech-college/us-history/politicalbossesstudentmaterials/119693241"
     }
    ]
   },
@@ -564,7 +523,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "britannica.com - The Shame of the Cities is a collection of articles by Lincoln Steffens published in 1904. It exposed political corruption in major American ..."
+     "text": "studocu.com - Lincoln Steffens: A muckraker who exposed corruption in American cities through his work, notably 'The Shame of the Cities'. George Plunkitt: A political ..."
     }
    ]
   },
@@ -576,6 +535,18 @@
    "parts": [
     {
      "text": "From your Are.na"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "A Heart So White by Javier Marías",
+     "url": "https://www.honest-broker.com/p/a-heart-so-white-by-javier-marias"
+    },
+    {
+     "text": "  (honest-broker.com)"
     }
    ]
   },
@@ -595,47 +566,35 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Marías: A Heart So White | The Modern Novel",
-     "url": "https://www.themodernnovel.org/europe/w-europe/spain/marias/corazon/"
-    },
-    {
-     "text": "  (themodernnovel.org)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Why Cookbooks Are the Next Frontier for Narrative Writing",
-     "url": "https://www.culturedmag.com/article/2026/03/25/food-writing-cookbooks-recipes-ella-quittner/"
-    },
-    {
-     "text": "  (culturedmag.com)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "How to Survive the Death of the Internet",
-     "url": "https://www.youtube.com/live/B-ul3b0lz-o"
-    },
-    {
-     "text": "  (youtube.com)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Opinion | Editorial Observer; ‘The Shame’ That Lincoln Steffens Found Has Not Left Our Country (Published 2004)",
-     "url": "https://www.nytimes.com/2004/04/11/opinion/editorial-observer-shame-that-lincoln-steffens-found-has-not-left-our-country.html"
+     "text": "Opinion | I Spent a Year Talking to Anthropic Employees. Here’s What They Believe.",
+     "url": "https://www.nytimes.com/2026/11/18/opinion/anthropic-ai-openai.html?unlocked_article_code=1.RVE.AUKz.AkiqfoAGG5ph&smid=url-share"
     },
     {
      "text": "  (nytimes.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Please Let the Internet Die",
+     "url": "https://www.wired.com/story/let-the-internet-die/?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=i-went-to-a-zyn-exclusive-concert-in-nashville&_bhlid=61b32d2f2b789ef479ed2e2cbe29b74cbdab33f1"
+    },
+    {
+     "text": "  (wired.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Client Challenge",
+     "url": "https://www.jstor.org/stable/10.5406/amerlitereal.48.3.0251"
+    },
+    {
+     "text": "  (jstor.org)"
     }
    ]
   },
@@ -654,7 +613,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Kateh"
+     "text": "Mie ikan"
     }
    ]
   },
@@ -662,7 +621,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Kateh (Persian: کته) is an Iranian rice dish from the Caspian region of Iran. Unlike polo, or cholo, kateh is sticky and does not have tahdig (the rice, bread or potato crust at the bottom), though it does form a crust on the bottom where the salt and oil collect. Generally, kateh needs half the cooking time of polo-style rice and has a denser flavor due to the addition of butter or oil in the cooking process.\nKateh is considered generally the simplest Iranian rice as the ease and speed of cooking makes it popular for casual dinners."
+     "text": "Mie ikan is an Indonesian noodle dish made of noodles and fish. The fish is used to make its soup and also becomes a topping or condiment for the dish. One of the famous ones is mie ikan from Toboali, South Bangka Regency."
     }
    ]
   },
@@ -670,7 +629,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "https://en.wikipedia.org/wiki/Kateh  (Wikipedia, CC BY-SA)"
+     "text": "https://en.wikipedia.org/wiki/Mie_ikan  (Wikipedia, CC BY-SA)"
     }
    ]
   }
