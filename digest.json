@@ -1,11 +1,38 @@
 {
- "generated": "2026-12-09T12:24:32-05:00",
+ "generated": "2026-12-10T13:57:28-05:00",
  "blocks": [
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Daily digest for Wednesday, December 09, 2026"
+     "text": "Daily digest for Thursday, December 10, 2026"
+    }
+   ]
+  },
+  {
+   "type": "divider"
+  },
+  {
+   "type": "heading",
+   "parts": [
+    {
+     "text": "Today's reminders"
+    }
+   ]
+  },
+  {
+   "type": "todo",
+   "parts": [
+    {
+     "text": "Set Fantasy Football Lineup"
+    }
+   ]
+  },
+  {
+   "type": "todo",
+   "parts": [
+    {
+     "text": "Rec League Basketball"
     }
    ]
   },
@@ -24,7 +51,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Now: 41F (feels 35F), Mostly clear"
+     "text": "Now: 47F (feels 42F), Clear"
     }
    ]
   },
@@ -32,7 +59,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Today: Overcast, high 45F / low 32F, 7% chance of precipitation, wind up to 9 mph"
+     "text": "Today: Overcast, high 48F / low 32F, 5% chance of precipitation, wind up to 6 mph"
     }
    ]
   },
@@ -51,7 +78,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "[NHL] Seattle Kraken 4 @ San Jose Sharks 5  (Final/OT)"
+     "text": "[NHL] San Jose Sharks 3 @ Los Angeles Kings 6  (Final)"
     }
    ]
   },
@@ -60,14 +87,6 @@
    "parts": [
     {
      "text": "Coming up"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NHL] San Jose Sharks at Los Angeles Kings  - Wed Dec 09, 09:30 PM"
     }
    ]
   },
@@ -128,6 +147,14 @@
    ]
   },
   {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NFL] San Francisco 49ers at Los Angeles Chargers  - Thu Dec 17, 08:15 PM"
+    }
+   ]
+  },
+  {
    "type": "divider"
   },
   {
@@ -142,7 +169,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "S&P 500 (SPY): 723.57  ▼ -0.79 (-0.11%)"
+     "text": "S&P 500 (SPY): 706.06  ▼ -18.69 (-2.58%)"
     }
    ]
   },
@@ -150,7 +177,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Nasdaq 100 (QQQ): 651.38  ▲ +1.65 (+0.25%)"
+     "text": "Nasdaq 100 (QQQ): 635.03  ▼ -18.66 (-2.85%)"
     }
    ]
   },
@@ -158,7 +185,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Dow (DIA): 506.88  ▼ -0.64 (-0.13%)"
+     "text": "Dow (DIA): 493.51  ▼ -14.09 (-2.78%)"
     }
    ]
   },
@@ -174,7 +201,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "AAPL: 351.85  ▼ -2.20 (-0.62%)"
+     "text": "AAPL: 343.11  ▼ -9.16 (-2.60%)"
     }
    ]
   },
@@ -182,7 +209,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "VOO: 665.20  ▼ -0.68 (-0.10%)"
+     "text": "VOO: 648.99  ▼ -17.09 (-2.57%)"
     }
    ]
   },
@@ -190,7 +217,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "NVDA: 132.82  ▲ +2.96 (+2.28%)"
+     "text": "NVDA: 126.73  ▼ -6.09 (-4.59%)"
     }
    ]
   },
@@ -209,7 +236,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1961: Tanganyika becomes independent from Britain."
+     "text": "1861: American Civil War: The Confederate States of America accept a rival state government's pronouncement that declares Kentucky to be the 12th state of the Confederacy."
     }
    ]
   },
@@ -217,7 +244,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1968: Douglas Engelbart gave what became known as \"The Mother of All Demos\", publicly debuting the computer mouse, hypertext, and the bit-mapped graphical user interface using the oN-Line System (NLS)."
+     "text": "1864: American Civil War: Sherman's March to the Sea: Major General William Tecumseh Sherman's Union Army troops reach the outer Confederate defenses of Savannah, Georgia."
     }
    ]
   },
@@ -225,7 +252,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "2019: A volcano on Whakaari / White Island, New Zealand, kills 22 people after it erupts."
+     "text": "1999: Helen Clark is sworn in as Prime Minister of New Zealand, the second woman to hold the post and the first following an election."
     }
    ]
   },
@@ -263,29 +290,14 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Pablo Torre Finds Out: "
-    },
-    {
-     "text": "Jensen Huang Isn't the National Champion We Need. (But Lina Khan Is.)",
-     "url": "https://shows.acast.com/pablo-torre-finds-out/episodes/jensen-huang-isnt-the-national-champion-we-need-but-lina-kha"
-    },
-    {
-     "text": "  (Tue Dec 08, 41 min)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
      "text": "The Zach Lowe Show: "
     },
     {
-     "text": "The Wide-Open East! Plus, Spurs or the Field, the Knicks’ Struggles, and More!",
-     "url": "https://pdst.fm/e/traffic.megaphone.fm/GLT5438066409.mp3"
+     "text": "Biggest NBA Stories … So Far. Plus, Best Teams For AD, and Rough All-NBA Teams.",
+     "url": "https://pdst.fm/e/traffic.megaphone.fm/GLT1290767090.mp3"
     },
     {
-     "text": "  (Mon Dec 07, 93 min)"
+     "text": "  (Thu Dec 10, 100 min)"
     }
    ]
   },
@@ -293,14 +305,14 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Doomscroll: "
+     "text": "Pablo Torre Finds Out: "
     },
     {
-     "text": "[PREVIEW] DS 60.5: Yung Chomsky",
-     "url": "https://www.patreon.com/joshuacitarella/posts/ds-60-5-yung-176264051"
+     "text": "Tiger, Phil, Trump and the $7 Billion Saudi Fail: A Scandalous Golf Autopsy, with Alan Shipnuck",
+     "url": "https://shows.acast.com/pablo-torre-finds-out/episodes/tiger-phil-trump-and-the-7-billion-saudi-fail-a-scandalous-g"
     },
     {
-     "text": "  (Mon Dec 07, 16 min)"
+     "text": "  (Thu Dec 10, 36 min)"
     }
    ]
   },
@@ -309,6 +321,21 @@
    "parts": [
     {
      "text": "Members-only (Patreon / private feeds)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "TrueAnon: "
+    },
+    {
+     "text": "Episode 597: The Memory Remembers",
+     "url": "https://www.patreon.com/TrueAnonPod/posts/episode-597-177836434"
+    },
+    {
+     "text": "  (Thu Dec 10, 138 min)"
     }
    ]
   },
@@ -328,21 +355,6 @@
    ]
   },
   {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "TrueAnon: "
-    },
-    {
-     "text": "Episode 596: 15 Cubits",
-     "url": "https://www.patreon.com/TrueAnonPod/posts/episode-596-15-177570581"
-    },
-    {
-     "text": "  (Mon Dec 07, 143 min)"
-    }
-   ]
-  },
-  {
    "type": "divider"
   },
   {
@@ -350,6 +362,66 @@
    "parts": [
     {
      "text": "New newsletter posts"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "cc: helmet girl: "
+    },
+    {
+     "text": "This Is Technically A Review of “Dune Part Three”",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261210153934.3.690bca09e40bc44f%40mg2.substack.com%3E"
+    },
+    {
+     "text": "  (Thu Dec 10) - View this post on the web at If you’re thinking, “Wow, I was looking forward to some serious writing from Sam this week” - you’re in luck! I have an essay up at..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Discordia Review: "
+    },
+    {
+     "text": "What’s this ‘Protocols of the Elders of Zion’ doing in my sci-fi novel?",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261210123830.3.883ad46215b8218a%40mg-d1.substack.com%3E"
+    },
+    {
+     "text": "  (Thu Dec 10) - View this post on the web at What can be salvaged from LA’s “vibe-shift” literature? By James Brine Los Angeles has had some bad vibes lately. Rampant homelessn..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Garbage Day: "
+    },
+    {
+     "text": "The stinky guys just lost their biggest sponsor",
+     "url": "https://elink835.www.garbageday.email/ss/c/u001.Qr6Ovh5taOidqUa5P-dRpe1McpL1EdNErS546cDbqU2oKyNPQaMv0wExnX_KwKMYAE1ZA3awpUBpjVWebfAmIKe8_yZfLBP0k3YWpCAgtu9uXVLBlTOW0Vlrt3RumerfjMtW8Bsz1ebf5QyyEidZ7rUx0knO32pqXFESIpdQOarfYONO4QaI6D-FTLtWe0COcBD4T-6jebeITIjeAIDjOtc7L1jEGy-FA7Iy7-UFEKrpFNfQ4U1n2MDdHfG8SpjW8hS5OBSKj3T7j1SR1U3Pcv9Rx3u-Yb_PgUD1XFSJNtXdsK8q1oJRlOwZ472_Caw8IeQ5oJNC9alb61xFQ7PmFC0FyUavDHA3hUnapYoVIxgBQ_QvouGnRxMP4e8ogC1iuj7nCj_KDTgcVggO3FVU7ZNZerVU3QLMOGl90MlrcfOP4kBlI9oxz2yt2V_b-PJqtbzXWolWBivj4EXMiAabmcaPbq9LJ-JWm6j1QqVxhaqEdYeFvTjb5Msqebybeqp2DoDQKmj_pMcviUhXx-PCj19BIA8oO2tcvl5VqMwoFOsi4VyBK88C3BNgT-6XsL8BtINCjR-XxA-k49tUtSG6qrJURJPWWd9tFNua8Q4keufB3naepa4N-EsvwV1pJt1kwV-VlBdCObS_08u_jG46CNtZ_s_NxFQyYfEGVJjTz27UlKNwT4-6WR29Bgy-TuZG6P-75NuV4SiEGahgIusx5Io0LOFhOmMA3u_lPviLOOFRUpXaWhozOwAMlXam91J-j_poTIprqs1xvNcr9pA80H_bPi3cq_LUhKCTLSYlfgqtPcVbSTQZy6eq1l5QVjoV/4wf/EPyLzNbQRkqcB79YexPvVA/h0/h001.xUKSrUdU4fe4fBeV3ykBeFCYhmsUYKUYiaydZgRPcAA"
+    },
+    {
+     "text": "  (Wed Dec 09) - ---------- View image: ( Caption: -------------------- You’ve got until **Friday** to grab a **free 30 days** of premium garbage. Click the button below to unlo..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Zach Lowe: "
+    },
+    {
+     "text": "My NBA Cup Pick, Plus Random Takes on the League (and Other Things)",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261209190131.3.dda905821362a970%40mg-d0.substack.com%3E"
+    },
+    {
+     "text": "  (Wed Dec 09) - View this post on the web at With a rare off night in the NBA, I thought it a good time to get off some random takes—some about basketball, some not. Let’s empt..."
     }
    ]
   },
@@ -414,51 +486,6 @@
    ]
   },
   {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Séamus Malekafzali: "
-    },
-    {
-     "text": "Neither War Nor Peace",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261207181410.3.f6c9347f7b0fb6bb%40mg-d1.substack.com%3E"
-    },
-    {
-     "text": "  (Mon Dec 07) - View this post on the web at On December 4, an F-16, operating in what CENTCOM would later claim was a “highly dynamic operating environment,” [ ] went down in ..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Substack: "
-    },
-    {
-     "text": "Eris, Sam Kriss, and kate wagner posted new notes",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261207130409.3.d8f1e520294a9169.wkt1ra67%40mg2.substack.com%3E"
-    },
-    {
-     "text": "  (Mon Dec 07) - Obsessed with this 1971 Shelley Duval photoshoot for Vogue. Every single one of these outfits is a 10/10. Absolutely floored me. I lost consciousness. Eris, Sam..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Discordia Review: "
-    },
-    {
-     "text": "There’s nothing to fear now. Dying is done.",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261207120205.3.ce6406ccad85491b%40mg-d1.substack.com%3E"
-    },
-    {
-     "text": "  (Mon Dec 07) - View this post on the web at Discordia does not, it turns out, hate everything. Every other week, we share a piece of work from an artist who has earned our res..."
-    }
-   ]
-  },
-  {
    "type": "divider"
   },
   {
@@ -489,8 +516,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "The Discovery That Business Corrupts Politics",
-     "url": "https://www.jstor.org/stable/1857438"
+     "text": "Lincoln Steffens: The Muckraker Reconsidered",
+     "url": "https://www.jstor.org/stable/3485306"
     }
    ]
   },
@@ -498,7 +525,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "jstor.org - ' Muckraking journalism, not only by Steffens but also by ... York, 1925), 70-72, 100-12; and Steffens, The Autobiography of Lincoln Steffens (New York, 1931), ..."
+     "text": "jstor.org - Lincoln Steffens: Muckraker Reconsidered dents they should seek power on the campus, should be represented in the selection of faculty, administrators and ..."
     }
    ]
   },
@@ -514,8 +541,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Political Bosses: Analysis of Steffens & Plunkitt on Graft",
-     "url": "https://www.studocu.com/en-us/document/early-college-academy-la-trade-tech-college/us-history/politicalbossesstudentmaterials/119693241"
+     "text": "The Shame of the Cities",
+     "url": "https://en.wikipedia.org/wiki/The_Shame_of_the_Cities"
     }
    ]
   },
@@ -523,7 +550,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "studocu.com - Lincoln Steffens: A muckraker who exposed corruption in American cities through his work, notably 'The Shame of the Cities'. George Plunkitt: A political ..."
+     "text": "en.wikipedia.org - Though Steffens' reporting did expose the broader public to examples of corruption in some major American cities, Steffens points out in The Shame of the Cities ..."
     }
    ]
   },
@@ -542,11 +569,35 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "A Heart So White by Javier Marías",
-     "url": "https://www.honest-broker.com/p/a-heart-so-white-by-javier-marias"
+     "text": "The Internet Broke Our Taste. Will A.I. Destroy It for Good?",
+     "url": "https://www.nytimes.com/2026/11/20/magazine/ai-slop-taste-aesthetic-silicon-valley.html?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=the-far-right-kids-aren-t-alright&_bhlid=043550090d41027cd3d527a7faa816e8cbdbe9da"
     },
     {
-     "text": "  (honest-broker.com)"
+     "text": "  (nytimes.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Marías: A Heart So White | The Modern Novel",
+     "url": "https://www.themodernnovel.org/europe/w-europe/spain/marias/corazon/"
+    },
+    {
+     "text": "  (themodernnovel.org)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Opinion | Editorial Observer; ‘The Shame’ That Lincoln Steffens Found Has Not Left Our Country (Published 2004)",
+     "url": "https://www.nytimes.com/2004/04/11/opinion/editorial-observer-shame-that-lincoln-steffens-found-has-not-left-our-country.html"
+    },
+    {
+     "text": "  (nytimes.com)"
     }
    ]
   },
@@ -566,35 +617,11 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Opinion | I Spent a Year Talking to Anthropic Employees. Here’s What They Believe.",
-     "url": "https://www.nytimes.com/2026/11/18/opinion/anthropic-ai-openai.html?unlocked_article_code=1.RVE.AUKz.AkiqfoAGG5ph&smid=url-share"
+     "text": "Jarvis Cocker: how Tom Wolfe’s The Electric Kool‑Aid Acid Test changed my life",
+     "url": "https://www.theguardian.com/books/2018/may/17/road-trip-how-tom-wolfes-acid-test-changed-the-way-we-see-the-world"
     },
     {
-     "text": "  (nytimes.com)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Please Let the Internet Die",
-     "url": "https://www.wired.com/story/let-the-internet-die/?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=i-went-to-a-zyn-exclusive-concert-in-nashville&_bhlid=61b32d2f2b789ef479ed2e2cbe29b74cbdab33f1"
-    },
-    {
-     "text": "  (wired.com)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Client Challenge",
-     "url": "https://www.jstor.org/stable/10.5406/amerlitereal.48.3.0251"
-    },
-    {
-     "text": "  (jstor.org)"
+     "text": "  (theguardian.com)"
     }
    ]
   },
@@ -610,10 +637,14 @@
    ]
   },
   {
+   "type": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Spaghetti_vongole_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Mie ikan"
+     "text": "Spaghetti alle vongole"
     }
    ]
   },
@@ -621,7 +652,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Mie ikan is an Indonesian noodle dish made of noodles and fish. The fish is used to make its soup and also becomes a topping or condiment for the dish. One of the famous ones is mie ikan from Toboali, South Bangka Regency."
+     "text": "Spaghetti alle vongole (Italian: [spaˈɡetti alle ˈvoŋɡole, - ˈvɔŋɡole]; lit. 'spaghetti with clams') is a pasta dish consisting of spaghetti cooked with fresh clams, originating in the coastal regions of Italy, particularly in southern Italy. The preparation typically involves garlic, parsley, olive oil, and occasionally white wine. Palourde, or carpet-shell clams (Italian: vongole veraci; pl.), are commonly used, along with the small Mediterranean wedge shell (Donax trunculus, also known as the Tellina or \"bean clam\"). There are numerous regional variations of the dish."
     }
    ]
   },
@@ -629,7 +660,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "https://en.wikipedia.org/wiki/Mie_ikan  (Wikipedia, CC BY-SA)"
+     "text": "https://en.wikipedia.org/wiki/Spaghetti_alle_vongole  (Wikipedia, CC BY-SA)"
     }
    ]
   }
