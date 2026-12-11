@@ -1,38 +1,11 @@
 {
- "generated": "2026-12-10T13:57:28-05:00",
+ "generated": "2026-12-11T15:09:20-05:00",
  "blocks": [
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Daily digest for Thursday, December 10, 2026"
-    }
-   ]
-  },
-  {
-   "type": "divider"
-  },
-  {
-   "type": "heading",
-   "parts": [
-    {
-     "text": "Today's reminders"
-    }
-   ]
-  },
-  {
-   "type": "todo",
-   "parts": [
-    {
-     "text": "Set Fantasy Football Lineup"
-    }
-   ]
-  },
-  {
-   "type": "todo",
-   "parts": [
-    {
-     "text": "Rec League Basketball"
+     "text": "Daily digest for Friday, December 11, 2026"
     }
    ]
   },
@@ -51,7 +24,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Now: 47F (feels 42F), Clear"
+     "text": "Now: 40F (feels 30F), Overcast"
     }
    ]
   },
@@ -59,7 +32,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Today: Overcast, high 48F / low 32F, 5% chance of precipitation, wind up to 6 mph"
+     "text": "Today: Light drizzle, high 41F / low 34F, 44% chance of precipitation, wind up to 15 mph"
     }
    ]
   },
@@ -78,7 +51,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "[NHL] San Jose Sharks 3 @ Los Angeles Kings 6  (Final)"
+     "text": "[NBA] Minnesota Timberwolves 106 @ Sacramento Kings 109  (Final)"
     }
    ]
   },
@@ -87,14 +60,6 @@
    "parts": [
     {
      "text": "Coming up"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NBA] Minnesota Timberwolves at Sacramento Kings  - Thu Dec 10, 10:00 PM"
     }
    ]
   },
@@ -155,6 +120,14 @@
    ]
   },
   {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NBA] Sacramento Kings at New Orleans Pelicans  - Fri Dec 18, 08:00 PM"
+    }
+   ]
+  },
+  {
    "type": "divider"
   },
   {
@@ -169,7 +142,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "S&P 500 (SPY): 706.06  ▼ -18.69 (-2.58%)"
+     "text": "S&P 500 (SPY): 706.25  ▲ +2.75 (+0.39%)"
     }
    ]
   },
@@ -177,7 +150,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Nasdaq 100 (QQQ): 635.03  ▼ -18.66 (-2.85%)"
+     "text": "Nasdaq 100 (QQQ): 640.17  ▲ +7.57 (+1.20%)"
     }
    ]
   },
@@ -185,7 +158,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Dow (DIA): 493.51  ▼ -14.09 (-2.78%)"
+     "text": "Dow (DIA): 491.30  ▼ -0.28 (-0.06%)"
     }
    ]
   },
@@ -201,7 +174,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "AAPL: 343.11  ▼ -9.16 (-2.60%)"
+     "text": "AAPL: 340.09  ▼ -1.34 (-0.39%)"
     }
    ]
   },
@@ -209,7 +182,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "VOO: 648.99  ▼ -17.09 (-2.57%)"
+     "text": "VOO: 649.18  ▲ +2.45 (+0.38%)"
     }
    ]
   },
@@ -217,7 +190,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "NVDA: 126.73  ▼ -6.09 (-4.59%)"
+     "text": "NVDA: 128.44  ▲ +2.87 (+2.29%)"
     }
    ]
   },
@@ -236,7 +209,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1861: American Civil War: The Confederate States of America accept a rival state government's pronouncement that declares Kentucky to be the 12th state of the Confederacy."
+     "text": "1958: French Upper Volta and French Dahomey gain self-government from France, becoming the Republic of Upper Volta (now Burkina Faso) and the Republic of Dahomey (now Benin), respectively, and joining the French Community."
     }
    ]
   },
@@ -244,7 +217,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1864: American Civil War: Sherman's March to the Sea: Major General William Tecumseh Sherman's Union Army troops reach the outer Confederate defenses of Savannah, Georgia."
+     "text": "1990: Demonstrations by students and workers across Albania begin, which eventually trigger the fall of communism in Albania."
     }
    ]
   },
@@ -252,7 +225,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1999: Helen Clark is sworn in as Prime Minister of New Zealand, the second woman to hold the post and the first following an election."
+     "text": "1990: Several fatal collisions in the 1990 Interstate 75 fog disaster result in a total of 12 deaths and 42 being injured"
     }
    ]
   },
@@ -290,6 +263,36 @@
    "type": "bullet",
    "parts": [
     {
+     "text": "Ones and Tooze: "
+    },
+    {
+     "text": "Russia's War on Ukraine's Energy Infrastructure",
+     "url": "https://mgln.ai/e/211/traffic.megaphone.fm/FGP1020036840.mp3"
+    },
+    {
+     "text": "  (Fri Dec 11, 55 min)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Pablo Torre Finds Out: "
+    },
+    {
+     "text": "Casino Culture: How the Fight Game Sold Out, with Luke Thomas",
+     "url": "https://shows.acast.com/pablo-torre-finds-out/episodes/casino-culture-how-the-fight-game-sold-out-with-luke-thomas"
+    },
+    {
+     "text": "  (Fri Dec 11, 44 min)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
      "text": "The Zach Lowe Show: "
     },
     {
@@ -302,25 +305,25 @@
    ]
   },
   {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Pablo Torre Finds Out: "
-    },
-    {
-     "text": "Tiger, Phil, Trump and the $7 Billion Saudi Fail: A Scandalous Golf Autopsy, with Alan Shipnuck",
-     "url": "https://shows.acast.com/pablo-torre-finds-out/episodes/tiger-phil-trump-and-the-7-billion-saudi-fail-a-scandalous-g"
-    },
-    {
-     "text": "  (Thu Dec 10, 36 min)"
-    }
-   ]
-  },
-  {
    "type": "paragraph",
    "parts": [
     {
      "text": "Members-only (Patreon / private feeds)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Chapo Trap House: "
+    },
+    {
+     "text": "1096 - Female Trouble feat. Katherine Krueger (12/10/26)",
+     "url": "https://www.patreon.com/chapotraphouse/posts/1096-female-feat-177900395"
+    },
+    {
+     "text": "  (Fri Dec 11, 74 min)"
     }
    ]
   },
@@ -340,21 +343,6 @@
    ]
   },
   {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Chapo Trap House: "
-    },
-    {
-     "text": "BONUS: Major League feat. Tipping Pitches",
-     "url": "https://www.patreon.com/chapotraphouse/posts/bonus-major-feat-177677455"
-    },
-    {
-     "text": "  (Tue Dec 08, 43 min)"
-    }
-   ]
-  },
-  {
    "type": "divider"
   },
   {
@@ -362,6 +350,51 @@
    "parts": [
     {
      "text": "New newsletter posts"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Garbage Day: "
+    },
+    {
+     "text": "Making sense of Kai Cenat's new Amazon deal",
+     "url": "https://elink835.www.garbageday.email/ss/c/u001.Qr6Ovh5taOidqUa5P-dRpe1McpL1EdNErS546cDbqU23bdnJ-AXtUgxdwY-9a5VXJD2H54iSWJj3Vrv5AJWiBGuf5lBlLQP6BMg5tGaDwUbMbR72IZRzJTuoh9Y3bDPkcJfA_Gvp95MlTkiweyWYzH0BWx6dFkOxU1HphzES3Vv15JXdcYHu51exxqRecgqlPy-ps6WP4mXt2fw3NqMIy4fBD6qz9qUdNRWUGkxfpx40W3Vkl8kyaLdoZocpPwVnYpQwPpZe-f7e4Du3x8pQ9r-2U6kP7dNfM3Zh6TrGEb9x4D9-9HYPttlY162I8TveaBuKYYiRD_nXYjqf6YsqaLF84kesnMlLQO13HwrJzHqWoU7Mi73h2e5e-jEOrwHBfNP6kOr6fBflz6KiGMTwzP5NAlsqZLp3InnoTRXaOU3x1IeuKhAE7wxNF6o5Sfgec_2MGjJkG_yTzvjh8n3VniNKEvVa6lT4ut6jA-NzTjKpcgS3uZZqrMROzVkB5PEOul9V1i9fgN8-Od5TuRZciA9j3MNVQlwmheX_Ev30GC_jSIg7rVcMpyBVxZNz7cnBUdxVscy8HQZzNx58xa4nsngMlwpL2vsuaSMU5VYL0klqUFmuPiGHzSu9tUTh9xqRaIyU5ouVjm6jtfPTuGmlqJPHwTJddDVAzGiHahTaDdHg4JbG0FexwrRadLAtrm_1RH4IR-hgMX5yoyZmP310P-xtxUIozwzsbquPaF47Z5xsPBKNOawaK8d6LtlITFl8i18KASpPNK8Phfirq9TBcGdUHSX6h3VU79ewMvqDkWQ/4wh/zOp2QWkmTWGkeiS3V8sVvg/h0/h001.vlijEZpLfvK6GDsWEq59IgMMtfqiGm69Q0XmAe9W0ms"
+    },
+    {
+     "text": "  (Fri Dec 11) - ---------- View image: ( Caption: -------------------- Our **30-day free trial** is ending today! You’ve got until the end of today to grab a free 30 days of pr..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Derek Thompson: "
+    },
+    {
+     "text": "The Regret Economy",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261211110209.3.e71f1cc09280f488%40mg2.substack.com%3E"
+    },
+    {
+     "text": "  (Fri Dec 11) - View this post on the web at 1. The Merchants of Regret Several months ago, an executive at Spotify told me something I couldn’t shake out of my head. In a surv..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Chasing Sundays: "
+    },
+    {
+     "text": "Chasing Fridays: Alex G covers comp, cute, Rockie Rode Q&A, more",
+     "url": "https://www.elienis.com/r/e0fde97e?m=fdad0dc7-4c46-4aae-b5a2-b321e4ccfdb9"
+    },
+    {
+     "text": "  (Fri Dec 11) - Chasing Sundays [ Chasing Fridays: Alex G covers comp, cute, Rockie Rode Q&A, more [ By Eli Enis • 11 Dec 2026 View in browser [ View in browser [ Rockie Rode (..."
     }
    ]
   },
@@ -426,66 +459,6 @@
    ]
   },
   {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Ettingermentum from Ettingermentum Newsletter: "
-    },
-    {
-     "text": "💬 New thread from ettingermentum",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261208140943.3.155dd0e7778d047e.vnhgvwmn%40mg1.substack.com%3E"
-    },
-    {
-     "text": "  (Tue Dec 08) - Ettingermentum Newsletter subscriber chat ettingermentum just started a thread Join the chat for Ettingermentum Newsletter now in the Substack app or web reader..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Zach Lowe: "
-    },
-    {
-     "text": "Revelations of a Relapsed Sports Fan",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261208132429.3.2d3725712ea6ab71%40mg-d1.substack.com%3E"
-    },
-    {
-     "text": "  (Tue Dec 08) - View this post on the web at In October 2015, I wrote something I was hesitant to publish—something personal, not about basketball. It ended up being low-grade ..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Chasing Sundays: "
-    },
-    {
-     "text": "The 15 Best Indietronica Songs of 2026",
-     "url": "https://www.elienis.com/r/a8eef547?m=fdad0dc7-4c46-4aae-b5a2-b321e4ccfdb9"
-    },
-    {
-     "text": "  (Tue Dec 08) - Chasing Sundays [ The 15 Best Indietronica Songs of 2026 [ By Eli Enis • 8 Dec 2026 View in browser [ View in browser [ Indietronica is a word that I was reluct..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Garbage Day: "
-    },
-    {
-     "text": "The chud backlash is coming",
-     "url": "https://elink835.www.garbageday.email/ss/c/u001.Qr6Ovh5taOidqUa5P-dRpe1McpL1EdNErS546cDbqU1auLGeAThNk4PvIv2Lka1HfUbbj0BpDwx_g7J8dx_uakXxqv0sRJGfkDvuQak6wwqEqd2o6LtoNQiYQQZV5MNX_ywXTHuQoi0durdnQQYWuKlqfvx265pZv0RA-eQDtuDW2LoYACjA8uCqzU0keG83LVH63spEqwSeC2mFo0pHD-WCzXu88qtU2xDYMl3FmsQI4W4GhPfi0gJ-dlynV1nRPujGbk4eHypZqRjt8U3Sgzm1eVbGGjb9sNew94KwdAn3T3PCBdL1kqO1dfh--67L7VIEIXB12uSLREQ6xdjieBiq0Ylqc53RpqVXsEk_4qQhezGK8xU5yXBt_pqs_yRvqrcIxdTRc-e5ozYEPLPHIed_gAGOeFaN9ewXkiGazWiyfzCWtiLn0Ruk6P8vahMTK-YpsR5axcVG5ih3xZy24wd3DDazckGKxua7LLKpRGtIlJHpcGueOZJ89qDp0vFVI6IUiOR8rwQacpTWaMoso2JXOCsN09DvV-4AEl9P-leOQop1rshfG837SHZGBVEq5BrE9_bfRu2FBo-bZmCDlbHrumVpUcccRO5WXMC04Vgka5a1gRVS6UmJx9Oh7nOU-7TlvAuAk_2NJZKDV0oANLcQ564JKU6vj-YpcqwcCv3nx231SS99DgwHtPbMi0QJ9lKmyLw41xv61EVB7I1vGly_tuwFPAOJ9XxMzlR6Yo9xnWbeD42RvB4SbENIBxtX/4wd/VUfkAquVT4Sf9GSRaTUBpQ/h0/h001.Hb15zavGRKtZIsZx9h6u6MWuC-nrWUOZ9lDlavX1p64"
-    },
-    {
-     "text": "  (Mon Dec 07) - ---------- View image: ( Caption: -------------------- Our **30-day free trial** is only open for a few more days! You’ve got until Friday to grab a free 30 day..."
-    }
-   ]
-  },
-  {
    "type": "divider"
   },
   {
@@ -516,8 +489,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Lincoln Steffens: The Muckraker Reconsidered",
-     "url": "https://www.jstor.org/stable/3485306"
+     "text": "SAMUEL PENNYPACKER AND FREEDOM OF THE PRESS",
+     "url": "https://www.jstor.org/stable/27773236"
     }
    ]
   },
@@ -525,7 +498,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "jstor.org - Lincoln Steffens: Muckraker Reconsidered dents they should seek power on the campus, should be represented in the selection of faculty, administrators and ..."
+     "text": "jstor.org - See Lincoln Steffens, \"Pittsburgh: A City Ashamed,\" McClures 21 (May, 1903),. 24-39; \"Philadelphia: Corrupt and Contented,\" McClure's 21 (July, 1903), 249-63."
     }
    ]
   },
@@ -541,8 +514,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "The Shame of the Cities",
-     "url": "https://en.wikipedia.org/wiki/The_Shame_of_the_Cities"
+     "text": "Political Bosses: Analysis of Steffens & Plunkitt on Graft",
+     "url": "https://www.studocu.com/en-us/document/early-college-academy-la-trade-tech-college/us-history/politicalbossesstudentmaterials/119693241"
     }
    ]
   },
@@ -550,7 +523,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "en.wikipedia.org - Though Steffens' reporting did expose the broader public to examples of corruption in some major American cities, Steffens points out in The Shame of the Cities ..."
+     "text": "studocu.com - Lincoln Steffens: A muckraker who exposed corruption in American cities through his work, notably 'The Shame of the Cities'. George Plunkitt: A political ..."
     }
    ]
   },
@@ -562,42 +535,6 @@
    "parts": [
     {
      "text": "From your Are.na"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "The Internet Broke Our Taste. Will A.I. Destroy It for Good?",
-     "url": "https://www.nytimes.com/2026/11/20/magazine/ai-slop-taste-aesthetic-silicon-valley.html?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=the-far-right-kids-aren-t-alright&_bhlid=043550090d41027cd3d527a7faa816e8cbdbe9da"
-    },
-    {
-     "text": "  (nytimes.com)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Marías: A Heart So White | The Modern Novel",
-     "url": "https://www.themodernnovel.org/europe/w-europe/spain/marias/corazon/"
-    },
-    {
-     "text": "  (themodernnovel.org)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Opinion | Editorial Observer; ‘The Shame’ That Lincoln Steffens Found Has Not Left Our Country (Published 2004)",
-     "url": "https://www.nytimes.com/2004/04/11/opinion/editorial-observer-shame-that-lincoln-steffens-found-has-not-left-our-country.html"
-    },
-    {
-     "text": "  (nytimes.com)"
     }
    ]
   },
@@ -617,11 +554,47 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Jarvis Cocker: how Tom Wolfe’s The Electric Kool‑Aid Acid Test changed my life",
-     "url": "https://www.theguardian.com/books/2018/may/17/road-trip-how-tom-wolfes-acid-test-changed-the-way-we-see-the-world"
+     "text": "Please Let the Internet Die",
+     "url": "https://www.wired.com/story/let-the-internet-die/?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=i-went-to-a-zyn-exclusive-concert-in-nashville&_bhlid=61b32d2f2b789ef479ed2e2cbe29b74cbdab33f1"
     },
     {
-     "text": "  (theguardian.com)"
+     "text": "  (wired.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "A Heart So White by Javier Marías",
+     "url": "https://www.honest-broker.com/p/a-heart-so-white-by-javier-marias"
+    },
+    {
+     "text": "  (honest-broker.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Marías: A Heart So White | The Modern Novel",
+     "url": "https://www.themodernnovel.org/europe/w-europe/spain/marias/corazon/"
+    },
+    {
+     "text": "  (themodernnovel.org)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Food/media: eating, cooking, and provisioning in a digital world",
+     "url": "https://www.tandfonline.com/doi/epdf/10.1080/22041451.2018.1482075?needAccess=true"
+    },
+    {
+     "text": "  (tandfonline.com)"
     }
    ]
   },
@@ -638,13 +611,13 @@
   },
   {
    "type": "image",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Spaghetti_vongole_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Tuwo_Shinkafa_with_garden_egg_Soup.jpg/960px-Tuwo_Shinkafa_with_garden_egg_Soup.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Spaghetti alle vongole"
+     "text": "Tuwon shinkafa"
     }
    ]
   },
@@ -652,7 +625,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Spaghetti alle vongole (Italian: [spaˈɡetti alle ˈvoŋɡole, - ˈvɔŋɡole]; lit. 'spaghetti with clams') is a pasta dish consisting of spaghetti cooked with fresh clams, originating in the coastal regions of Italy, particularly in southern Italy. The preparation typically involves garlic, parsley, olive oil, and occasionally white wine. Palourde, or carpet-shell clams (Italian: vongole veraci; pl.), are commonly used, along with the small Mediterranean wedge shell (Donax trunculus, also known as the Tellina or \"bean clam\"). There are numerous regional variations of the dish."
+     "text": "Tuwon shinkafa is a type of Nigerian and Nigerien rice swallow from Niger and the northern part of Nigeria. \nIt is a thick pudding prepared from local rice that is soft and sticky, and is usually served with different types of soups like miyan kuka and miyan taushe. Two variants made from maize and sorghum flour are called tuwon masara and tuwon dawa (made with sorghum), respectively. In Ghana, tuwon shinkafa is called omo tuo(Akan) or mɔlukple(Ewe)."
     }
    ]
   },
@@ -660,7 +633,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "https://en.wikipedia.org/wiki/Spaghetti_alle_vongole  (Wikipedia, CC BY-SA)"
+     "text": "https://en.wikipedia.org/wiki/Tuwon_shinkafa  (Wikipedia, CC BY-SA)"
     }
    ]
   }
