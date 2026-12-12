@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-11T15:09:20-05:00",
+ "generated": "2026-12-12T13:57:37-05:00",
  "blocks": [
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Daily digest for Friday, December 11, 2026"
+     "text": "Daily digest for Saturday, December 12, 2026"
     }
    ]
   },
@@ -24,7 +24,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Now: 40F (feels 30F), Overcast"
+     "text": "Now: 46F (feels 36F), Clear"
     }
    ]
   },
@@ -32,7 +32,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Today: Light drizzle, high 41F / low 34F, 44% chance of precipitation, wind up to 15 mph"
+     "text": "Today: Fog, high 47F / low 31F, 2% chance of precipitation, wind up to 20 mph"
     }
    ]
   },
@@ -51,7 +51,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "[NBA] Minnesota Timberwolves 106 @ Sacramento Kings 109  (Final)"
+     "text": "[NHL] Los Angeles Kings 2 @ San Jose Sharks 5  (Final)"
     }
    ]
   },
@@ -60,14 +60,6 @@
    "parts": [
     {
      "text": "Coming up"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NHL] Los Angeles Kings at San Jose Sharks  - Fri Dec 11, 10:00 PM"
     }
    ]
   },
@@ -128,6 +120,14 @@
    ]
   },
   {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NHL] San Jose Sharks at Vancouver Canucks  - Sat Dec 19, 10:00 PM"
+    }
+   ]
+  },
+  {
    "type": "divider"
   },
   {
@@ -142,7 +142,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "S&P 500 (SPY): 706.25  ▲ +2.75 (+0.39%)"
+     "text": "S&P 500 (SPY): 705.29  ▲ +1.79 (+0.25%)"
     }
    ]
   },
@@ -150,7 +150,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Nasdaq 100 (QQQ): 640.17  ▲ +7.57 (+1.20%)"
+     "text": "Nasdaq 100 (QQQ): 640.57  ▲ +7.97 (+1.26%)"
     }
    ]
   },
@@ -158,7 +158,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Dow (DIA): 491.30  ▼ -0.28 (-0.06%)"
+     "text": "Dow (DIA): 490.21  ▼ -1.37 (-0.28%)"
     }
    ]
   },
@@ -174,7 +174,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "AAPL: 340.09  ▼ -1.34 (-0.39%)"
+     "text": "AAPL: 338.65  ▼ -2.78 (-0.81%)"
     }
    ]
   },
@@ -182,7 +182,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "VOO: 649.18  ▲ +2.45 (+0.38%)"
+     "text": "VOO: 648.43  ▲ +1.70 (+0.26%)"
     }
    ]
   },
@@ -190,7 +190,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "NVDA: 128.44  ▲ +2.87 (+2.29%)"
+     "text": "NVDA: 127.53  ▲ +1.96 (+1.56%)"
     }
    ]
   },
@@ -209,7 +209,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1958: French Upper Volta and French Dahomey gain self-government from France, becoming the Republic of Upper Volta (now Burkina Faso) and the Republic of Dahomey (now Benin), respectively, and joining the French Community."
+     "text": "1946: United Nations Security Council Resolution 13 relating to acceptance of Siam (now Thailand) to the United Nations is adopted."
     }
    ]
   },
@@ -217,7 +217,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1990: Demonstrations by students and workers across Albania begin, which eventually trigger the fall of communism in Albania."
+     "text": "1988: The Clapham Junction rail crash kills thirty-five and injures hundreds after two collisions of three commuter trains—one of the worst train crashes in the United Kingdom."
     }
    ]
   },
@@ -225,7 +225,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1990: Several fatal collisions in the 1990 Interstate 75 fog disaster result in a total of 12 deaths and 42 being injured"
+     "text": "2021: Dutch Formula One racing driver Max Verstappen wins the controversial 2021 Abu Dhabi Grand Prix, beating seven-time World Champion Lewis Hamilton to become the first Formula One World Champion to come from the Netherlands."
     }
    ]
   },
@@ -350,6 +350,36 @@
    "parts": [
     {
      "text": "New newsletter posts"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Andrew Sacher's Unhappy Place: "
+    },
+    {
+     "text": "My favorite music of the week across punk, emo, indie & more",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261212132314.3.3f13cdefb21ba5e0%40mg2.substack.com%3E"
+    },
+    {
+     "text": "  (Sat Dec 12) - View this post on the web at We’re in the home stretch of 2026, which means there’s still great music coming out but much less than there was in the first 11 mo..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Esther Rosenfield from Rodent Reflections: "
+    },
+    {
+     "text": "‘The Further Mis-Adventures of Cliff Booth’ Review",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261211212738.3.91ad14eeca13d24e%40mg-d0.substack.com%3E"
+    },
+    {
+     "text": "  (Fri Dec 11) - View this post on the web at We are greeted, after the Nicole Kidman promo and the dancing Coke drinkers and the IMAX countdown, with an unusual sight. The Netf..."
     }
    ]
   },
@@ -489,8 +519,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "SAMUEL PENNYPACKER AND FREEDOM OF THE PRESS",
-     "url": "https://www.jstor.org/stable/27773236"
+     "text": "Upton Sinclair's Oil! and the Mexican Revolution",
+     "url": "https://www.jstor.org/stable/10.5406/amerlitereal.48.3.0251"
     }
    ]
   },
@@ -498,7 +528,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "jstor.org - See Lincoln Steffens, \"Pittsburgh: A City Ashamed,\" McClures 21 (May, 1903),. 24-39; \"Philadelphia: Corrupt and Contented,\" McClure's 21 (July, 1903), 249-63."
+     "text": "jstor.org - In contrast to Reed, muckraking journalist Lincoln Steffens, most famous for his articles detailing corruption in various American cities, collected in. The ..."
     }
    ]
   },
@@ -514,8 +544,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Political Bosses: Analysis of Steffens & Plunkitt on Graft",
-     "url": "https://www.studocu.com/en-us/document/early-college-academy-la-trade-tech-college/us-history/politicalbossesstudentmaterials/119693241"
+     "text": "Lincoln Steffens The Shame of the Cities",
+     "url": "https://beta.mwillis.com/Resources/g0CPeg/3AD116/lincoln_steffens-the__shame-of-the-cities.pdf"
     }
    ]
   },
@@ -523,7 +553,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "studocu.com - Lincoln Steffens: A muckraker who exposed corruption in American cities through his work, notably 'The Shame of the Cities'. George Plunkitt: A political ..."
+     "text": "beta.mwillis.com - Among them, Lincoln Steffens stood out, his pen a weapon against corruption and his words a beacon for change. His seminal work,. 'The Shame of the Cities,' ..."
     }
    ]
   },
@@ -543,10 +573,10 @@
    "parts": [
     {
      "text": "Just a moment...",
-     "url": "https://journals.sagepub.com/doi/epub/10.1177/13675494211055733"
+     "url": "https://www.researchgate.net/publication/356569424_'Good_food'_in_an_Instagram_age_Rethinking_hierarchies_of_culture_criticism_and_taste"
     },
     {
-     "text": "  (journals.sagepub.com)"
+     "text": "  (researchgate.net)"
     }
    ]
   },
@@ -554,11 +584,11 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Please Let the Internet Die",
-     "url": "https://www.wired.com/story/let-the-internet-die/?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=i-went-to-a-zyn-exclusive-concert-in-nashville&_bhlid=61b32d2f2b789ef479ed2e2cbe29b74cbdab33f1"
+     "text": "Just a moment...",
+     "url": "https://journals.sagepub.com/doi/epub/10.1177/13675494211055733"
     },
     {
-     "text": "  (wired.com)"
+     "text": "  (journals.sagepub.com)"
     }
    ]
   },
@@ -578,11 +608,11 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Marías: A Heart So White | The Modern Novel",
-     "url": "https://www.themodernnovel.org/europe/w-europe/spain/marias/corazon/"
+     "text": "Please Let the Internet Die",
+     "url": "https://www.wired.com/story/let-the-internet-die/?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=i-went-to-a-zyn-exclusive-concert-in-nashville&_bhlid=61b32d2f2b789ef479ed2e2cbe29b74cbdab33f1"
     },
     {
-     "text": "  (themodernnovel.org)"
+     "text": "  (wired.com)"
     }
    ]
   },
@@ -590,11 +620,11 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Food/media: eating, cooking, and provisioning in a digital world",
-     "url": "https://www.tandfonline.com/doi/epdf/10.1080/22041451.2018.1482075?needAccess=true"
+     "text": "Opinion | I Spent a Year Talking to Anthropic Employees. Here’s What They Believe.",
+     "url": "https://www.nytimes.com/2026/11/18/opinion/anthropic-ai-openai.html?unlocked_article_code=1.RVE.AUKz.AkiqfoAGG5ph&smid=url-share"
     },
     {
-     "text": "  (tandfonline.com)"
+     "text": "  (nytimes.com)"
     }
    ]
   },
@@ -611,13 +641,13 @@
   },
   {
    "type": "image",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Tuwo_Shinkafa_with_garden_egg_Soup.jpg/960px-Tuwo_Shinkafa_with_garden_egg_Soup.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/BuddhaBowlLot.jpg/960px-BuddhaBowlLot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Tuwon shinkafa"
+     "text": "Buddha bowl"
     }
    ]
   },
@@ -625,7 +655,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Tuwon shinkafa is a type of Nigerian and Nigerien rice swallow from Niger and the northern part of Nigeria. \nIt is a thick pudding prepared from local rice that is soft and sticky, and is usually served with different types of soups like miyan kuka and miyan taushe. Two variants made from maize and sorghum flour are called tuwon masara and tuwon dawa (made with sorghum), respectively. In Ghana, tuwon shinkafa is called omo tuo(Akan) or mɔlukple(Ewe)."
+     "text": "A Buddha bowl is a vegetarian meal, served in a single bowl or on a high-rimmed plate, which consists of small portions of several foods, served cold. These may include whole grains such as quinoa or brown rice, plant proteins such as chickpeas or tofu, and vegetables. The portions are not mixed on the plate nor in the bowl but arranged \"artfully\". Buddha bowls have been compared to nourish bowls (a non-vegetarian version) and to poké bowls (a Hawaiian raw fish dish)."
     }
    ]
   },
@@ -633,7 +663,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "https://en.wikipedia.org/wiki/Tuwon_shinkafa  (Wikipedia, CC BY-SA)"
+     "text": "https://en.wikipedia.org/wiki/Buddha_bowl  (Wikipedia, CC BY-SA)"
     }
    ]
   }
