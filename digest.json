@@ -1,11 +1,30 @@
 {
- "generated": "2026-12-12T13:57:37-05:00",
+ "generated": "2026-12-13T13:30:45-05:00",
  "blocks": [
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Daily digest for Saturday, December 12, 2026"
+     "text": "Daily digest for Sunday, December 13, 2026"
+    }
+   ]
+  },
+  {
+   "type": "divider"
+  },
+  {
+   "type": "heading",
+   "parts": [
+    {
+     "text": "Today's reminders"
+    }
+   ]
+  },
+  {
+   "type": "todo",
+   "parts": [
+    {
+     "text": "Set Fantasy Football Lineup"
     }
    ]
   },
@@ -24,7 +43,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Now: 46F (feels 36F), Clear"
+     "text": "Now: 48F (feels 42F), Overcast"
     }
    ]
   },
@@ -32,7 +51,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Today: Fog, high 47F / low 31F, 2% chance of precipitation, wind up to 20 mph"
+     "text": "Today: Light rain, high 51F / low 45F, 92% chance of precipitation, wind up to 18 mph"
     }
    ]
   },
@@ -48,10 +67,10 @@
    ]
   },
   {
-   "type": "bullet",
+   "type": "paragraph",
    "parts": [
     {
-     "text": "[NHL] Los Angeles Kings 2 @ San Jose Sharks 5  (Final)"
+     "text": "No games for your teams last night."
     }
    ]
   },
@@ -124,6 +143,14 @@
    "parts": [
     {
      "text": "[NHL] San Jose Sharks at Vancouver Canucks  - Sat Dec 19, 10:00 PM"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NBA] Sacramento Kings at Miami Heat  - Sun Dec 20, 06:00 PM"
     }
    ]
   },
@@ -209,7 +236,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1946: United Nations Security Council Resolution 13 relating to acceptance of Siam (now Thailand) to the United Nations is adopted."
+     "text": "1570: The Treaty of Stettin ends the Northern Seven Years' War and stipulates among other things a peace treaty between Denmark and Sweden. This results in over forty years of peace in Scandinavia, the longest period in the two centuries following the end of the Kalmar Union."
     }
    ]
   },
@@ -217,7 +244,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1988: The Clapham Junction rail crash kills thirty-five and injures hundreds after two collisions of three commuter trains—one of the worst train crashes in the United Kingdom."
+     "text": "1643: English Civil War: The Battle of Alton takes place in Hampshire."
     }
    ]
   },
@@ -225,7 +252,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "2021: Dutch Formula One racing driver Max Verstappen wins the controversial 2021 Abu Dhabi Grand Prix, beating seven-time World Champion Lewis Hamilton to become the first Formula One World Champion to come from the Netherlands."
+     "text": "1994: Flagship Airlines Flight 3379 crashes in Morrisville, North Carolina, near Raleigh–Durham International Airport, killing 15."
     }
    ]
   },
@@ -290,21 +317,6 @@
    ]
   },
   {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "The Zach Lowe Show: "
-    },
-    {
-     "text": "Biggest NBA Stories … So Far. Plus, Best Teams For AD, and Rough All-NBA Teams.",
-     "url": "https://pdst.fm/e/traffic.megaphone.fm/GLT1290767090.mp3"
-    },
-    {
-     "text": "  (Thu Dec 10, 100 min)"
-    }
-   ]
-  },
-  {
    "type": "paragraph",
    "parts": [
     {
@@ -324,21 +336,6 @@
     },
     {
      "text": "  (Fri Dec 11, 74 min)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "TrueAnon: "
-    },
-    {
-     "text": "Episode 597: The Memory Remembers",
-     "url": "https://www.patreon.com/TrueAnonPod/posts/episode-597-177836434"
-    },
-    {
-     "text": "  (Thu Dec 10, 138 min)"
     }
    ]
   },
@@ -429,66 +426,6 @@
    ]
   },
   {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "cc: helmet girl: "
-    },
-    {
-     "text": "This Is Technically A Review of “Dune Part Three”",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261210153934.3.690bca09e40bc44f%40mg2.substack.com%3E"
-    },
-    {
-     "text": "  (Thu Dec 10) - View this post on the web at If you’re thinking, “Wow, I was looking forward to some serious writing from Sam this week” - you’re in luck! I have an essay up at..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Discordia Review: "
-    },
-    {
-     "text": "What’s this ‘Protocols of the Elders of Zion’ doing in my sci-fi novel?",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261210123830.3.883ad46215b8218a%40mg-d1.substack.com%3E"
-    },
-    {
-     "text": "  (Thu Dec 10) - View this post on the web at What can be salvaged from LA’s “vibe-shift” literature? By James Brine Los Angeles has had some bad vibes lately. Rampant homelessn..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Garbage Day: "
-    },
-    {
-     "text": "The stinky guys just lost their biggest sponsor",
-     "url": "https://elink835.www.garbageday.email/ss/c/u001.Qr6Ovh5taOidqUa5P-dRpe1McpL1EdNErS546cDbqU2oKyNPQaMv0wExnX_KwKMYAE1ZA3awpUBpjVWebfAmIKe8_yZfLBP0k3YWpCAgtu9uXVLBlTOW0Vlrt3RumerfjMtW8Bsz1ebf5QyyEidZ7rUx0knO32pqXFESIpdQOarfYONO4QaI6D-FTLtWe0COcBD4T-6jebeITIjeAIDjOtc7L1jEGy-FA7Iy7-UFEKrpFNfQ4U1n2MDdHfG8SpjW8hS5OBSKj3T7j1SR1U3Pcv9Rx3u-Yb_PgUD1XFSJNtXdsK8q1oJRlOwZ472_Caw8IeQ5oJNC9alb61xFQ7PmFC0FyUavDHA3hUnapYoVIxgBQ_QvouGnRxMP4e8ogC1iuj7nCj_KDTgcVggO3FVU7ZNZerVU3QLMOGl90MlrcfOP4kBlI9oxz2yt2V_b-PJqtbzXWolWBivj4EXMiAabmcaPbq9LJ-JWm6j1QqVxhaqEdYeFvTjb5Msqebybeqp2DoDQKmj_pMcviUhXx-PCj19BIA8oO2tcvl5VqMwoFOsi4VyBK88C3BNgT-6XsL8BtINCjR-XxA-k49tUtSG6qrJURJPWWd9tFNua8Q4keufB3naepa4N-EsvwV1pJt1kwV-VlBdCObS_08u_jG46CNtZ_s_NxFQyYfEGVJjTz27UlKNwT4-6WR29Bgy-TuZG6P-75NuV4SiEGahgIusx5Io0LOFhOmMA3u_lPviLOOFRUpXaWhozOwAMlXam91J-j_poTIprqs1xvNcr9pA80H_bPi3cq_LUhKCTLSYlfgqtPcVbSTQZy6eq1l5QVjoV/4wf/EPyLzNbQRkqcB79YexPvVA/h0/h001.xUKSrUdU4fe4fBeV3ykBeFCYhmsUYKUYiaydZgRPcAA"
-    },
-    {
-     "text": "  (Wed Dec 09) - ---------- View image: ( Caption: -------------------- You’ve got until **Friday** to grab a **free 30 days** of premium garbage. Click the button below to unlo..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Zach Lowe: "
-    },
-    {
-     "text": "My NBA Cup Pick, Plus Random Takes on the League (and Other Things)",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261209190131.3.dda905821362a970%40mg-d0.substack.com%3E"
-    },
-    {
-     "text": "  (Wed Dec 09) - View this post on the web at With a rare off night in the NBA, I thought it a good time to get off some random takes—some about basketball, some not. Let’s empt..."
-    }
-   ]
-  },
-  {
    "type": "divider"
   },
   {
@@ -519,8 +456,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Upton Sinclair's Oil! and the Mexican Revolution",
-     "url": "https://www.jstor.org/stable/10.5406/amerlitereal.48.3.0251"
+     "text": "MUCKRAKER'S PROGRESS",
+     "url": "https://www.jstor.org/stable/26441450"
     }
    ]
   },
@@ -528,7 +465,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "jstor.org - In contrast to Reed, muckraking journalist Lincoln Steffens, most famous for his articles detailing corruption in various American cities, collected in. The ..."
+     "text": "jstor.org - corruption were superficial and without validity. \"It is not a ... his best columns into the volume, \"Lincoln Steffens Speaks,\" his heart suddenly stopped."
     }
    ]
   },
@@ -544,8 +481,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Lincoln Steffens The Shame of the Cities",
-     "url": "https://beta.mwillis.com/Resources/g0CPeg/3AD116/lincoln_steffens-the__shame-of-the-cities.pdf"
+     "text": "The Shame of the Cities",
+     "url": "https://en.wikipedia.org/wiki/The_Shame_of_the_Cities"
     }
    ]
   },
@@ -553,7 +490,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "beta.mwillis.com - Among them, Lincoln Steffens stood out, his pen a weapon against corruption and his words a beacon for change. His seminal work,. 'The Shame of the Cities,' ..."
+     "text": "en.wikipedia.org - Though Steffens' reporting did expose the broader public to examples of corruption in some major American cities, Steffens points out in The Shame of the Cities ..."
     }
    ]
   },
@@ -565,6 +502,30 @@
    "parts": [
     {
      "text": "From your Are.na"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Opinion | Editorial Observer; ‘The Shame’ That Lincoln Steffens Found Has Not Left Our Country (Published 2004)",
+     "url": "https://www.nytimes.com/2004/04/11/opinion/editorial-observer-shame-that-lincoln-steffens-found-has-not-left-our-country.html"
+    },
+    {
+     "text": "  (nytimes.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "The University as Giant App | Los Angeles Review of Books",
+     "url": "https://lareviewofbooks.org/article/rule-world-education-power-stanford-tech-theo-baker/?fbclid=IwY2xjawSmwJ9leHRuA2FlbQIxMQBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEednxIvaw0ikdys7g5Y4G0VndetEJvcraYiO-rrrBFsXtj12-rwrpoBh1H3M0_aem_eF_gMo1oJLrEQM7cfBz38Q"
+    },
+    {
+     "text": "  (lareviewofbooks.org)"
     }
    ]
   },
@@ -584,47 +545,23 @@
    "type": "bullet",
    "parts": [
     {
+     "text": "Client Challenge",
+     "url": "https://www.jstor.org/stable/2930378"
+    },
+    {
+     "text": "  (jstor.org)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
      "text": "Just a moment...",
      "url": "https://journals.sagepub.com/doi/epub/10.1177/13675494211055733"
     },
     {
      "text": "  (journals.sagepub.com)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "A Heart So White by Javier Marías",
-     "url": "https://www.honest-broker.com/p/a-heart-so-white-by-javier-marias"
-    },
-    {
-     "text": "  (honest-broker.com)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Please Let the Internet Die",
-     "url": "https://www.wired.com/story/let-the-internet-die/?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=i-went-to-a-zyn-exclusive-concert-in-nashville&_bhlid=61b32d2f2b789ef479ed2e2cbe29b74cbdab33f1"
-    },
-    {
-     "text": "  (wired.com)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Opinion | I Spent a Year Talking to Anthropic Employees. Here’s What They Believe.",
-     "url": "https://www.nytimes.com/2026/11/18/opinion/anthropic-ai-openai.html?unlocked_article_code=1.RVE.AUKz.AkiqfoAGG5ph&smid=url-share"
-    },
-    {
-     "text": "  (nytimes.com)"
     }
    ]
   },
@@ -640,14 +577,10 @@
    ]
   },
   {
-   "type": "image",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/BuddhaBowlLot.jpg/960px-BuddhaBowlLot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-  },
-  {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Buddha bowl"
+     "text": "Spinach matsoni"
     }
    ]
   },
@@ -655,7 +588,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "A Buddha bowl is a vegetarian meal, served in a single bowl or on a high-rimmed plate, which consists of small portions of several foods, served cold. These may include whole grains such as quinoa or brown rice, plant proteins such as chickpeas or tofu, and vegetables. The portions are not mixed on the plate nor in the bowl but arranged \"artfully\". Buddha bowls have been compared to nourish bowls (a non-vegetarian version) and to poké bowls (a Hawaiian raw fish dish)."
+     "text": "Spinach matsoni (Georgian: ისპანახი მაწვნით, romanized: isp'anakhi mats'vnit) is a Georgian salad dish composed of cooked and minced spinach mixed with matsoni yoghurt. Garlic, salt and cilantro are added as flavouring to the dish while preparing."
     }
    ]
   },
@@ -663,7 +596,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "https://en.wikipedia.org/wiki/Buddha_bowl  (Wikipedia, CC BY-SA)"
+     "text": "https://en.wikipedia.org/wiki/Spinach_matsoni  (Wikipedia, CC BY-SA)"
     }
    ]
   }
