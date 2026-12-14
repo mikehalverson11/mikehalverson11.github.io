@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-13T13:30:45-05:00",
+ "generated": "2026-12-14T11:00:22-05:00",
  "blocks": [
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Daily digest for Sunday, December 13, 2026"
+     "text": "Daily digest for Monday, December 14, 2026"
     }
    ]
   },
@@ -24,7 +24,7 @@
    "type": "todo",
    "parts": [
     {
-     "text": "Set Fantasy Football Lineup"
+     "text": "Set Fantasy Basketball Lineup"
     }
    ]
   },
@@ -43,7 +43,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Now: 48F (feels 42F), Overcast"
+     "text": "Now: 44F (feels 38F), Heavy drizzle"
     }
    ]
   },
@@ -51,7 +51,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Today: Light rain, high 51F / low 45F, 92% chance of precipitation, wind up to 18 mph"
+     "text": "Today: Rain, high 48F / low 38F, 100% chance of precipitation, wind up to 15 mph"
     }
    ]
   },
@@ -67,10 +67,18 @@
    ]
   },
   {
-   "type": "paragraph",
+   "type": "bullet",
    "parts": [
     {
-     "text": "No games for your teams last night."
+     "text": "[NBA] New Orleans Pelicans 122 @ Sacramento Kings 110  (Final)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NFL] Los Angeles Rams 12 @ San Francisco 49ers 27  (Final)"
     }
    ]
   },
@@ -79,22 +87,6 @@
    "parts": [
     {
      "text": "Coming up"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NFL] Los Angeles Rams at San Francisco 49ers  - Sun Dec 13, 04:25 PM"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NBA] New Orleans Pelicans at Sacramento Kings  - Sun Dec 13, 09:00 PM"
     }
    ]
   },
@@ -155,6 +147,14 @@
    ]
   },
   {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NBA] Sacramento Kings at Orlando Magic  - Mon Dec 21, 07:00 PM"
+    }
+   ]
+  },
+  {
    "type": "divider"
   },
   {
@@ -169,7 +169,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "S&P 500 (SPY): 705.29  ▲ +1.79 (+0.25%)"
+     "text": "S&P 500 (SPY): 708.22  ▲ +2.93 (+0.42%)"
     }
    ]
   },
@@ -177,7 +177,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Nasdaq 100 (QQQ): 640.57  ▲ +7.97 (+1.26%)"
+     "text": "Nasdaq 100 (QQQ): 645.43  ▲ +4.86 (+0.76%)"
     }
    ]
   },
@@ -185,7 +185,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Dow (DIA): 490.21  ▼ -1.37 (-0.28%)"
+     "text": "Dow (DIA): 490.51  ▲ +0.30 (+0.06%)"
     }
    ]
   },
@@ -201,7 +201,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "AAPL: 338.65  ▼ -2.78 (-0.81%)"
+     "text": "AAPL: 337.11  ▼ -1.54 (-0.45%)"
     }
    ]
   },
@@ -209,7 +209,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "VOO: 648.43  ▲ +1.70 (+0.26%)"
+     "text": "VOO: 651.04  ▲ +2.61 (+0.40%)"
     }
    ]
   },
@@ -217,7 +217,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "NVDA: 127.53  ▲ +1.96 (+1.56%)"
+     "text": "NVDA: 127.90  ▲ +0.37 (+0.29%)"
     }
    ]
   },
@@ -236,7 +236,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1570: The Treaty of Stettin ends the Northern Seven Years' War and stipulates among other things a peace treaty between Denmark and Sweden. This results in over forty years of peace in Scandinavia, the longest period in the two centuries following the end of the Kalmar Union."
+     "text": "1482: The treaty of Münsingen reunites the county of Württemberg after forty years of division."
     }
    ]
   },
@@ -244,7 +244,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1643: English Civil War: The Battle of Alton takes place in Hampshire."
+     "text": "1939: Winter War: The Soviet Union is expelled from the League of Nations for invading Finland."
     }
    ]
   },
@@ -252,7 +252,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1994: Flagship Airlines Flight 3379 crashes in Morrisville, North Carolina, near Raleigh–Durham International Airport, killing 15."
+     "text": "1948: Thomas T. Goldsmith Jr. and Estle Ray Mann are granted a patent for their cathode-ray tube amusement device, the earliest known interactive electronic game."
     }
    ]
   },
@@ -290,29 +290,14 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Ones and Tooze: "
+     "text": "Doomscroll: "
     },
     {
-     "text": "Russia's War on Ukraine's Energy Infrastructure",
-     "url": "https://mgln.ai/e/211/traffic.megaphone.fm/FGP1020036840.mp3"
+     "text": "DS 61: Josh Kline",
+     "url": "https://www.patreon.com/joshuacitarella/posts/ds-61-josh-kline-177692156"
     },
     {
-     "text": "  (Fri Dec 11, 55 min)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Pablo Torre Finds Out: "
-    },
-    {
-     "text": "Casino Culture: How the Fight Game Sold Out, with Luke Thomas",
-     "url": "https://shows.acast.com/pablo-torre-finds-out/episodes/casino-culture-how-the-fight-game-sold-out-with-luke-thomas"
-    },
-    {
-     "text": "  (Fri Dec 11, 44 min)"
+     "text": "  (Mon Dec 14, 53 min)"
     }
    ]
   },
@@ -328,14 +313,14 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Chapo Trap House: "
+     "text": "TrueAnon: "
     },
     {
-     "text": "1096 - Female Trouble feat. Katherine Krueger (12/10/26)",
-     "url": "https://www.patreon.com/chapotraphouse/posts/1096-female-feat-177900395"
+     "text": "Episode 598: Long-Time Men",
+     "url": "https://www.patreon.com/TrueAnonPod/posts/episode-598-long-178226842"
     },
     {
-     "text": "  (Fri Dec 11, 74 min)"
+     "text": "  (Mon Dec 14, 136 min)"
     }
    ]
   },
@@ -347,6 +332,51 @@
    "parts": [
     {
      "text": "New newsletter posts"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Zach Lowe: "
+    },
+    {
+     "text": "My Read on the Unusual MPJ Trade",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261214132805.3.5e049040c1377174%40mg-d0.substack.com%3E"
+    },
+    {
+     "text": "  (Mon Dec 14) - View this post on the web at A few leftover notes on a somewhat strange trade between the Brooklyn Nets and New Orleans Pelicans built around Michael Porter Jr...."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Substack: "
+    },
+    {
+     "text": "Séamus Malekafzali and Sam Kriss posted new notes",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261214130419.3.d8f1e520294a9169.ayfropig%40mg-d1.substack.com%3E"
+    },
+    {
+     "text": "  (Mon Dec 14) - Yair Lapid, the new Israeli foreign minister, who said that Israel should destroy Yemen’s electricity and water infrastructure and that the IDF should “scrape a..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Ettingermentum from Ettingermentum Newsletter: "
+    },
+    {
+     "text": "The Official AOC Replacement Power Rankings",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261214013035.3.3ab7e2d5edbd14c4%40mg2.substack.com%3E"
+    },
+    {
+     "text": "  (Sun Dec 13) - View this post on the web at You’ve all heard the news already, so I’ll try not to belabor the point. Almost one month to the day after the Democratic Party’s g..."
     }
    ]
   },
@@ -396,36 +426,6 @@
    ]
   },
   {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Derek Thompson: "
-    },
-    {
-     "text": "The Regret Economy",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261211110209.3.e71f1cc09280f488%40mg2.substack.com%3E"
-    },
-    {
-     "text": "  (Fri Dec 11) - View this post on the web at 1. The Merchants of Regret Several months ago, an executive at Spotify told me something I couldn’t shake out of my head. In a surv..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Chasing Sundays: "
-    },
-    {
-     "text": "Chasing Fridays: Alex G covers comp, cute, Rockie Rode Q&A, more",
-     "url": "https://www.elienis.com/r/e0fde97e?m=fdad0dc7-4c46-4aae-b5a2-b321e4ccfdb9"
-    },
-    {
-     "text": "  (Fri Dec 11) - Chasing Sundays [ Chasing Fridays: Alex G covers comp, cute, Rockie Rode Q&A, more [ By Eli Enis • 11 Dec 2026 View in browser [ View in browser [ Rockie Rode (..."
-    }
-   ]
-  },
-  {
    "type": "divider"
   },
   {
@@ -440,7 +440,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Because you're reading The Shame Of The Cities by Lincoln Steffens:"
+     "text": "Because you're reading Telluria by Vladimir Sorokin:"
     }
    ]
   },
@@ -456,8 +456,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "MUCKRAKER'S PROGRESS",
-     "url": "https://www.jstor.org/stable/26441450"
+     "text": "FREEDOM AND CAPTIVITY IN THE WORKS OF ...",
+     "url": "https://www.jstor.org/stable/10.5699/modelangrevi.109.3.0749"
     }
    ]
   },
@@ -465,7 +465,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "jstor.org - corruption were superficial and without validity. \"It is not a ... his best columns into the volume, \"Lincoln Steffens Speaks,\" his heart suddenly stopped."
+     "text": "jstor.org - Martin Doerry and Matthias Schepp, 'SPIEGEL Interview with Author Vladimir Sorokin: Russia is Slipping Back into an Authoritarian Empire', Der Spiegel ..."
     }
    ]
   },
@@ -481,8 +481,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "The Shame of the Cities",
-     "url": "https://en.wikipedia.org/wiki/The_Shame_of_the_Cities"
+     "text": "Telluria review: Political dystopia from a bravura Russian ...",
+     "url": "https://www.newscientist.com/article/2347170-telluria-review-political-dystopia-from-a-bravura-russian-writer/"
     }
    ]
   },
@@ -490,7 +490,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "en.wikipedia.org - Though Steffens' reporting did expose the broader public to examples of corruption in some major American cities, Steffens points out in The Shame of the Cities ..."
+     "text": "newscientist.com - In Telluria, written in 2013 and set later this century, the patchwork of states that emerged from the empire are ruled, steampunk-style, by ..."
     }
    ]
   },
@@ -521,11 +521,11 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "The University as Giant App | Los Angeles Review of Books",
-     "url": "https://lareviewofbooks.org/article/rule-world-education-power-stanford-tech-theo-baker/?fbclid=IwY2xjawSmwJ9leHRuA2FlbQIxMQBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEednxIvaw0ikdys7g5Y4G0VndetEJvcraYiO-rrrBFsXtj12-rwrpoBh1H3M0_aem_eF_gMo1oJLrEQM7cfBz38Q"
+     "text": "The Internet Broke Our Taste. Will A.I. Destroy It for Good?",
+     "url": "https://www.nytimes.com/2026/11/20/magazine/ai-slop-taste-aesthetic-silicon-valley.html?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=the-far-right-kids-aren-t-alright&_bhlid=043550090d41027cd3d527a7faa816e8cbdbe9da"
     },
     {
-     "text": "  (lareviewofbooks.org)"
+     "text": "  (nytimes.com)"
     }
    ]
   },
@@ -545,11 +545,11 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Client Challenge",
-     "url": "https://www.jstor.org/stable/2930378"
+     "text": "Please Let the Internet Die",
+     "url": "https://www.wired.com/story/let-the-internet-die/?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=i-went-to-a-zyn-exclusive-concert-in-nashville&_bhlid=61b32d2f2b789ef479ed2e2cbe29b74cbdab33f1"
     },
     {
-     "text": "  (jstor.org)"
+     "text": "  (wired.com)"
     }
    ]
   },
@@ -557,11 +557,11 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Just a moment...",
-     "url": "https://journals.sagepub.com/doi/epub/10.1177/13675494211055733"
+     "text": "Opinion | I Spent a Year Talking to Anthropic Employees. Here’s What They Believe.",
+     "url": "https://www.nytimes.com/2026/11/18/opinion/anthropic-ai-openai.html?unlocked_article_code=1.RVE.AUKz.AkiqfoAGG5ph&smid=url-share"
     },
     {
-     "text": "  (journals.sagepub.com)"
+     "text": "  (nytimes.com)"
     }
    ]
   },
@@ -580,7 +580,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Spinach matsoni"
+     "text": "Potée Lorraine"
     }
    ]
   },
@@ -588,7 +588,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Spinach matsoni (Georgian: ისპანახი მაწვნით, romanized: isp'anakhi mats'vnit) is a Georgian salad dish composed of cooked and minced spinach mixed with matsoni yoghurt. Garlic, salt and cilantro are added as flavouring to the dish while preparing."
+     "text": "A potée is a savoury dish cooked in an earthenware pot. Potées are found all around France, but among the best-known is the potée Lorraine, a speciality of Lorraine, in north-eastern France. Its main ingredient is pork or ham, slowly cooked in water with haricot beans and seasonal vegetables. The cooking liquid may be served as a soup, followed by the meat and vegetables as the main course."
     }
    ]
   },
@@ -596,7 +596,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "https://en.wikipedia.org/wiki/Spinach_matsoni  (Wikipedia, CC BY-SA)"
+     "text": "https://en.wikipedia.org/wiki/Pot%C3%A9e_Lorraine  (Wikipedia, CC BY-SA)"
     }
    ]
   }
