@@ -100,9 +100,9 @@ NEW_MUSIC_MAX_NAME_LOOKUPS = 60  # cap on slow by-name artist lookups (1 per ~se
 # Book you're currently reading -> used to find a related scholarly article.
 # Update these when you start a new book. extra_keywords are optional topics.
 CURRENT_BOOK = {
-    "title": "The Shame Of The Cities",
-    "author": "Lincoln Steffens",
-    "extra_keywords": "muckraking journalism corruption",
+    "title": "Telluria",
+    "author": "Vladimir Sorokin",
+    "extra_keywords": "Russia dystopia",
 }
 
 # Random links from an Are.na channel (public channels need no token).
