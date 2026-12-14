@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T11:00:22-05:00",
+ "generated": "2026-12-14T15:02:57-05:00",
  "blocks": [
   {
    "type": "paragraph",
@@ -43,7 +43,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Now: 44F (feels 38F), Heavy drizzle"
+     "text": "Now: 47F (feels 44F), Overcast"
     }
    ]
   },
@@ -51,7 +51,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Today: Rain, high 48F / low 38F, 100% chance of precipitation, wind up to 15 mph"
+     "text": "Today: Light rain, high 48F / low 39F, 100% chance of precipitation, wind up to 15 mph"
     }
    ]
   },
@@ -169,7 +169,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "S&P 500 (SPY): 708.22  ▲ +2.93 (+0.42%)"
+     "text": "S&P 500 (SPY): 701.97  ▼ -3.32 (-0.47%)"
     }
    ]
   },
@@ -177,7 +177,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Nasdaq 100 (QQQ): 645.43  ▲ +4.86 (+0.76%)"
+     "text": "Nasdaq 100 (QQQ): 637.37  ▼ -3.20 (-0.50%)"
     }
    ]
   },
@@ -185,7 +185,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Dow (DIA): 490.51  ▲ +0.30 (+0.06%)"
+     "text": "Dow (DIA): 487.61  ▼ -2.60 (-0.53%)"
     }
    ]
   },
@@ -201,7 +201,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "AAPL: 337.11  ▼ -1.54 (-0.45%)"
+     "text": "AAPL: 332.11  ▼ -6.54 (-1.93%)"
     }
    ]
   },
@@ -209,7 +209,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "VOO: 651.04  ▲ +2.61 (+0.40%)"
+     "text": "VOO: 645.20  ▼ -3.23 (-0.50%)"
     }
    ]
   },
@@ -217,7 +217,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "NVDA: 127.90  ▲ +0.37 (+0.29%)"
+     "text": "NVDA: 126.24  ▼ -1.29 (-1.01%)"
     }
    ]
   },
@@ -236,7 +236,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1482: The treaty of Münsingen reunites the county of Württemberg after forty years of division."
+     "text": "835: Sweet Dew Incident: Emperor Wenzong of the Tang dynasty conspires to kill the powerful eunuchs of the Tang court, but the plot is foiled."
     }
    ]
   },
@@ -244,7 +244,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1939: Winter War: The Soviet Union is expelled from the League of Nations for invading Finland."
+     "text": "1782: The Montgolfier brothers first test fly an unmanned hot air balloon in France; it floats nearly 2.5 km (1.6 mi)."
     }
    ]
   },
@@ -252,7 +252,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1948: Thomas T. Goldsmith Jr. and Estle Ray Mann are granted a patent for their cathode-ray tube amusement device, the earliest known interactive electronic game."
+     "text": "1819: Alabama becomes the 22nd U.S. state."
     }
    ]
   },
@@ -283,6 +283,21 @@
    "parts": [
     {
      "text": "New podcast episodes"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "The Zach Lowe Show: "
+    },
+    {
+     "text": "Headline Monday! Which Three Teams Are Rising, and Which Are Falling? Plus, Fake Donovan Mitchell Trades.",
+     "url": "https://pdst.fm/e/traffic.megaphone.fm/GLT6696810935.mp3"
+    },
+    {
+     "text": "  (Mon Dec 14, 89 min)"
     }
    ]
   },
@@ -481,8 +496,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Telluria review: Political dystopia from a bravura Russian ...",
-     "url": "https://www.newscientist.com/article/2347170-telluria-review-political-dystopia-from-a-bravura-russian-writer/"
+     "text": "On Vladimir Sorokin “Their Four Hearts” and “Telluria”",
+     "url": "https://lareviewofbooks.org/article/russias-finest-metaphysician-on-vladimir-sorokin-their-four-hearts-and-telluria/"
     }
    ]
   },
@@ -490,7 +505,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "newscientist.com - In Telluria, written in 2013 and set later this century, the patchwork of states that emerged from the empire are ruled, steampunk-style, by ..."
+     "text": "lareviewofbooks.org - Russia's Finest Metaphysician: On Vladimir Sorokin “Their Four Hearts” and “Telluria”. Ben Hooyman reviews two new translations of novels by ..."
     }
    ]
   },
@@ -509,35 +524,11 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Opinion | Editorial Observer; ‘The Shame’ That Lincoln Steffens Found Has Not Left Our Country (Published 2004)",
-     "url": "https://www.nytimes.com/2004/04/11/opinion/editorial-observer-shame-that-lincoln-steffens-found-has-not-left-our-country.html"
-    },
-    {
-     "text": "  (nytimes.com)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "The Internet Broke Our Taste. Will A.I. Destroy It for Good?",
-     "url": "https://www.nytimes.com/2026/11/20/magazine/ai-slop-taste-aesthetic-silicon-valley.html?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=the-far-right-kids-aren-t-alright&_bhlid=043550090d41027cd3d527a7faa816e8cbdbe9da"
-    },
-    {
-     "text": "  (nytimes.com)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
      "text": "Just a moment...",
-     "url": "https://www.researchgate.net/publication/356569424_'Good_food'_in_an_Instagram_age_Rethinking_hierarchies_of_culture_criticism_and_taste"
+     "url": "https://journals.sagepub.com/doi/epub/10.1177/13675494211055733"
     },
     {
-     "text": "  (researchgate.net)"
+     "text": "  (journals.sagepub.com)"
     }
    ]
   },
@@ -545,11 +536,11 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Please Let the Internet Die",
-     "url": "https://www.wired.com/story/let-the-internet-die/?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=i-went-to-a-zyn-exclusive-concert-in-nashville&_bhlid=61b32d2f2b789ef479ed2e2cbe29b74cbdab33f1"
+     "text": "A Heart So White by Javier Marías",
+     "url": "https://www.honest-broker.com/p/a-heart-so-white-by-javier-marias"
     },
     {
-     "text": "  (wired.com)"
+     "text": "  (honest-broker.com)"
     }
    ]
   },
@@ -557,11 +548,35 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Opinion | I Spent a Year Talking to Anthropic Employees. Here’s What They Believe.",
-     "url": "https://www.nytimes.com/2026/11/18/opinion/anthropic-ai-openai.html?unlocked_article_code=1.RVE.AUKz.AkiqfoAGG5ph&smid=url-share"
+     "text": "How to Survive the Death of the Internet",
+     "url": "https://www.youtube.com/live/B-ul3b0lz-o"
     },
     {
-     "text": "  (nytimes.com)"
+     "text": "  (youtube.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Why Cookbooks Are the Next Frontier for Narrative Writing",
+     "url": "https://www.culturedmag.com/article/2026/03/25/food-writing-cookbooks-recipes-ella-quittner/"
+    },
+    {
+     "text": "  (culturedmag.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Food/media: eating, cooking, and provisioning in a digital world",
+     "url": "https://www.tandfonline.com/doi/epdf/10.1080/22041451.2018.1482075?needAccess=true"
+    },
+    {
+     "text": "  (tandfonline.com)"
     }
    ]
   },
@@ -577,10 +592,14 @@
    ]
   },
   {
+   "type": "image",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Moroccan_Beef_Spleen_Stuffed_with_Kefta.jpg/960px-Moroccan_Beef_Spleen_Stuffed_with_Kefta.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Potée Lorraine"
+     "text": "Tehane"
     }
    ]
   },
@@ -588,7 +607,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "A potée is a savoury dish cooked in an earthenware pot. Potées are found all around France, but among the best-known is the potée Lorraine, a speciality of Lorraine, in north-eastern France. Its main ingredient is pork or ham, slowly cooked in water with haricot beans and seasonal vegetables. The cooking liquid may be served as a soup, followed by the meat and vegetables as the main course."
+     "text": "Tehane (Moroccan Arabic, also tihane, lit. 'spleen' — synecdoche; Arabic: الطحال, tihal or tehal; French: rate farcie à la viande hachée) or stuffed spleen is a delicacy of Morocco, made from a baked spleen stuffed with kefta and other ingredients. Dromedary camel spleen is traditionally used, but cow spleen is also used. Stuffed spleen is a popular street food in souks in Fez and Marrakesh, like Fes el Bali and Jemaa el-Fnaa."
     }
    ]
   },
@@ -596,7 +615,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "https://en.wikipedia.org/wiki/Pot%C3%A9e_Lorraine  (Wikipedia, CC BY-SA)"
+     "text": "https://en.wikipedia.org/wiki/Tehane  (Wikipedia, CC BY-SA)"
     }
    ]
   }
