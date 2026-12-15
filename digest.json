@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-14T15:02:57-05:00",
+ "generated": "2026-12-15T18:52:01-05:00",
  "blocks": [
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Daily digest for Monday, December 14, 2026"
+     "text": "Daily digest for Tuesday, December 15, 2026"
     }
    ]
   },
@@ -24,7 +24,7 @@
    "type": "todo",
    "parts": [
     {
-     "text": "Set Fantasy Basketball Lineup"
+     "text": "Fantasy Football Waivers Day"
     }
    ]
   },
@@ -43,7 +43,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Now: 47F (feels 44F), Overcast"
+     "text": "Now: 34F (feels 27F), Overcast"
     }
    ]
   },
@@ -51,7 +51,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Today: Light rain, high 48F / low 39F, 100% chance of precipitation, wind up to 15 mph"
+     "text": "Today: Snow, high 38F / low 32F, 55% chance of precipitation, wind up to 11 mph"
     }
    ]
   },
@@ -70,15 +70,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "[NBA] New Orleans Pelicans 122 @ Sacramento Kings 110  (Final)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NFL] Los Angeles Rams 12 @ San Francisco 49ers 27  (Final)"
+     "text": "[NHL] Vancouver Canucks 2 @ San Jose Sharks 5  (Final)"
     }
    ]
   },
@@ -87,14 +79,6 @@
    "parts": [
     {
      "text": "Coming up"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NHL] Vancouver Canucks at San Jose Sharks  - Mon Dec 14, 10:00 PM"
     }
    ]
   },
@@ -155,6 +139,14 @@
    ]
   },
   {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NHL] San Jose Sharks at Seattle Kraken  - Tue Dec 22, 09:40 PM"
+    }
+   ]
+  },
+  {
    "type": "divider"
   },
   {
@@ -169,7 +161,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "S&P 500 (SPY): 701.97  ▼ -3.32 (-0.47%)"
+     "text": "S&P 500 (SPY): 688.57  ▼ -8.86 (-1.27%)"
     }
    ]
   },
@@ -177,7 +169,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Nasdaq 100 (QQQ): 637.37  ▼ -3.20 (-0.50%)"
+     "text": "Nasdaq 100 (QQQ): 626.53  ▼ -5.27 (-0.83%)"
     }
    ]
   },
@@ -185,7 +177,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Dow (DIA): 487.61  ▼ -2.60 (-0.53%)"
+     "text": "Dow (DIA): 477.56  ▼ -7.75 (-1.60%)"
     }
    ]
   },
@@ -201,7 +193,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "AAPL: 332.11  ▼ -6.54 (-1.93%)"
+     "text": "AAPL: 327.68  ▼ -4.99 (-1.50%)"
     }
    ]
   },
@@ -209,7 +201,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "VOO: 645.20  ▼ -3.23 (-0.50%)"
+     "text": "VOO: 633.02  ▼ -8.00 (-1.25%)"
     }
    ]
   },
@@ -217,7 +209,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "NVDA: 126.24  ▼ -1.29 (-1.01%)"
+     "text": "NVDA: 119.22  ▼ -4.40 (-3.56%)"
     }
    ]
   },
@@ -236,7 +228,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "835: Sweet Dew Incident: Emperor Wenzong of the Tang dynasty conspires to kill the powerful eunuchs of the Tang court, but the plot is foiled."
+     "text": "1256: Mongol forces under Hulagu enter and dismantle the Nizari Ismaili (Assassin) stronghold at Alamut Castle (in present-day Iran) as part of their offensive on Islamic southwest Asia."
     }
    ]
   },
@@ -244,7 +236,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1782: The Montgolfier brothers first test fly an unmanned hot air balloon in France; it floats nearly 2.5 km (1.6 mi)."
+     "text": "1933: Anarchist insurrection suppressed in Zaragoza, Spain."
     }
    ]
   },
@@ -252,7 +244,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1819: Alabama becomes the 22nd U.S. state."
+     "text": "2001: The Leaning Tower of Pisa reopens after 11 years and $27,000,000 spent to stabilize it, without fixing its famous lean."
     }
    ]
   },
@@ -283,6 +275,21 @@
    "parts": [
     {
      "text": "New podcast episodes"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Pablo Torre Finds Out: "
+    },
+    {
+     "text": "David Letterman Turns the Tables on Pablo",
+     "url": "https://shows.acast.com/pablo-torre-finds-out/episodes/david-letterman-turns-the-tables-on-pablo"
+    },
+    {
+     "text": "  (Tue Dec 15, 49 min)"
     }
    ]
   },
@@ -328,6 +335,21 @@
    "type": "bullet",
    "parts": [
     {
+     "text": "Chapo Trap House: "
+    },
+    {
+     "text": "1097 - HD Pics of Gene Simmons Hair feat. Ike Barinholtz (12/14/26)",
+     "url": "https://www.patreon.com/chapotraphouse/posts/1097-hd-pics-of-178292370"
+    },
+    {
+     "text": "  (Mon Dec 14, 68 min)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
      "text": "TrueAnon: "
     },
     {
@@ -347,6 +369,126 @@
    "parts": [
     {
      "text": "New newsletter posts"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Today in Tabs: "
+    },
+    {
+     "text": "What is Everyone Doing",
+     "url": "https://link.mail.beehiiv.com/ss/c/u001.ZEAz7Uq2KesQq-soVMJjwzXtjBiMQP01nnF30shLE-7j8_4GPPBTZ9q_czYLhCMp9M0rxdxO4tcd3Cih2CZULg0LSdrQU50I--agXtkFrMu0vClJ6ZJm5FdoTMwETvarM7wXx_5ddPMJH0umWFO-X18rdm5iScUafBVrLDIzGnvwG-xZc3Cv3jjPBm49qw2I3ocPIunX0Br756U1B6ePMvApyb2uQ_p4Q2UHqFMqrp9sJs5p2AoKbJXwvGgNqH7_ZWNY2xWeCA6YU8xcACREDDiZqhb4K00cQMMB7EjutDADx0ysBR7lX3urGTZpZ8Ktc3-KDNIy3Oas0-hHBGUc03GJ5UkDMCI56PsYLvdnA715USV_6Ylf5V9tqFtzNfx1fl6yA6AXCen4GsA4brE7lAVHP9G9DBnQ7CHvrdVNthK-OCoAyQrLnuzS6NLUKmHSScAdbBgTMaOfeLMFvTIpjab8hn9ZQWyVCKvx5Gmz0GxC3AqYe6DgZeBTW5w2cTOkU4xzIJ_7R2Lkj-emR5DSp4CW8R3PsviuUt9xY0Kk7O2UX61In3x0coDtLpz_dzedHrrveXEeS21e3GICGCMk9JrMaNioTYZddbsi5B2F09g82rG3oEtIwuuS9ZivUsbc/4wl/tR150dg8SM6F7KyDk_ztpA/h0/h001.aK6697yVEZ-avnEEpo9CXonzNGH-vn-rLnO5NbIqTyM"
+    },
+    {
+     "text": "  (Tue Dec 15) - The developer of tiling Apple window manager Spaceman is [keeping everything just where he put it]( Watch the demo video, detective—you look like someone with a..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Séamus Malekafzali: "
+    },
+    {
+     "text": "💬 New thread from Séamus Malekafzali",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261215191201.3.c8166cee80534ebd.n400l1au%40mg1.substack.com%3E"
+    },
+    {
+     "text": "  (Tue Dec 15) - Séamus Malekafzali subscriber chat Séamus Malekafzali just started a thread Join the chat for Séamus Malekafzali now in the Substack app or web reader . From Sé..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "cc: helmet girl: "
+    },
+    {
+     "text": "The Filmmakers Behind The Best Undistributed Films Of 2026",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261215172132.3.0d53940ecc6c3cd5%40mg2.substack.com%3E"
+    },
+    {
+     "text": "  (Tue Dec 15) - View this post on the web at Hello and welcome to cc: helmet girl’s Best of 2026 Coverage! What soft launched last week is now in full-force; still to come this..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Sam Kriss from Numb at the Lodge: "
+    },
+    {
+     "text": "Numb in Central Asia, part 4: Every eye is his",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261215163152.3.a11b92a4d0f453f9%40mg-d1.substack.com%3E"
+    },
+    {
+     "text": "  (Tue Dec 15) - View this post on the web at Once again, Numb at the Lodge is on holiday. Paid subscribers can join us in a brain-melting tourist odyssey across the past and fu..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Discordia Review: "
+    },
+    {
+     "text": "“MFA style” vs. the “larger than life author”",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261215120609.3.e27f4f89162f7d0a%40mg2.substack.com%3E"
+    },
+    {
+     "text": "  (Tue Dec 15) - View this post on the web at By DJ Sandler I have spent the past month poring over Emily St. John Mandel’s later works—Station Eleven, The Glass Hotel, Sea of T..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Chasing Sundays: "
+    },
+    {
+     "text": "The 20 Best Songs of 2026",
+     "url": "https://www.elienis.com/r/f628b5af?m=fdad0dc7-4c46-4aae-b5a2-b321e4ccfdb9"
+    },
+    {
+     "text": "  (Tue Dec 15) - Chasing Sundays [ The 20 Best Songs of 2026 [ By Eli Enis • 15 Dec 2026 View in browser [ View in browser [ This is always the hardest year-end list for me to c..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Chris Arnade Walks the World: "
+    },
+    {
+     "text": "Japan is Simply the Best",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261215105409.3.407c9ce7c6b30ab8%40mg-d0.substack.com%3E"
+    },
+    {
+     "text": "  (Tue Dec 15) - View this post on the web at After being home for so long I found myself unexpectedly jittery and blasé about travel, doctors’ warnings and months of comfortabl..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Garbage Day: "
+    },
+    {
+     "text": "The Milwaukee shooter got sent to meme hell",
+     "url": "https://elink835.www.garbageday.email/ss/c/u001.Qr6Ovh5taOidqUa5P-dRpe1McpL1EdNErS546cDbqU2M9bxMXKvPDyE4OrymkgmSbYPD4XOmEtf6ghKwDEAUiIMWvdl14P-nDHg-0N2Lx-JCFWvUkrKCWhEI5_dSOYS4nO1oOSshnBWd06kISlUuHW0-zt3cmu4K1w-svjC_GL5RUg8mGlIkPe4qrFvbM4grpp3rbhCXSJux2DfnzubD7gLirm26Zh8xdDw8xtvb75-fgEjfCfq9VmtgsCC4JDWF7pyuEr-KB6V1Y9NZhAJ-d8p8NGsp3Fw4uLeiBkFBaXJnbGVVhielY1fXBowQu7EyjcsvVv-Dc8DfzR6o2y2rneFirkilomtC5ediqumCs7xZOqkimEf0SiY_EJX4ufdKuPzK48LUnYudExjg9b8brSc7dEdLH7T3AgMGT-VtwMc63Vz06YYRQf0aXvvfOch36y7kQZoBlGtlwhfGbI6ZBFpuqPj3TSV32Kqyr2H5Rd_vcb1kvZvx19kcZflec-usIwZz5hzNuqvSFEtC_kaRWQnUcz4NzGIb03pQ37oSHHVTipreosDffyIBo_VWOiDCAUonR1Lxi92iy-Yuj4x0jMGmEOFTkG2Uh_PhgPOsrN9nCp9c1IGYOa3l24usEBtdigfkFPMpGU-wm1azAG0BEojZqVgdry5uJHo9FlvgSGaXPTCoGrCGuEFBp87WuacJH4IvItBjMirJiJM-9VJ2CML70EewvJnTyKKqWyz9kERgBEIJw7zaIrnz6pRR1-YjUoxlqYGSAGGuHij21trQu86x929AxR8U7_PH2_9KOto/4wk/pnQGM0s2RwGC_KZskvMLKA/h0/h001.SkA1QeL565Ruf9It3HDqoejuVn96FJQaSkNPZZr3eO8"
+    },
+    {
+     "text": "  (Mon Dec 14) - ### grNew Charlie Kirk Dropped (In The Sense That We Have A New Right-Wing Chud Whose Soul Is Now Trapped Forever In The Digital Realm) On Friday, a 19-year-old..."
     }
    ]
   },
@@ -396,51 +538,6 @@
    ]
   },
   {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Andrew Sacher's Unhappy Place: "
-    },
-    {
-     "text": "My favorite music of the week across punk, emo, indie & more",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261212132314.3.3f13cdefb21ba5e0%40mg2.substack.com%3E"
-    },
-    {
-     "text": "  (Sat Dec 12) - View this post on the web at We’re in the home stretch of 2026, which means there’s still great music coming out but much less than there was in the first 11 mo..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Esther Rosenfield from Rodent Reflections: "
-    },
-    {
-     "text": "‘The Further Mis-Adventures of Cliff Booth’ Review",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261211212738.3.91ad14eeca13d24e%40mg-d0.substack.com%3E"
-    },
-    {
-     "text": "  (Fri Dec 11) - View this post on the web at We are greeted, after the Nicole Kidman promo and the dancing Coke drinkers and the IMAX countdown, with an unusual sight. The Netf..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Garbage Day: "
-    },
-    {
-     "text": "Making sense of Kai Cenat's new Amazon deal",
-     "url": "https://elink835.www.garbageday.email/ss/c/u001.Qr6Ovh5taOidqUa5P-dRpe1McpL1EdNErS546cDbqU23bdnJ-AXtUgxdwY-9a5VXJD2H54iSWJj3Vrv5AJWiBGuf5lBlLQP6BMg5tGaDwUbMbR72IZRzJTuoh9Y3bDPkcJfA_Gvp95MlTkiweyWYzH0BWx6dFkOxU1HphzES3Vv15JXdcYHu51exxqRecgqlPy-ps6WP4mXt2fw3NqMIy4fBD6qz9qUdNRWUGkxfpx40W3Vkl8kyaLdoZocpPwVnYpQwPpZe-f7e4Du3x8pQ9r-2U6kP7dNfM3Zh6TrGEb9x4D9-9HYPttlY162I8TveaBuKYYiRD_nXYjqf6YsqaLF84kesnMlLQO13HwrJzHqWoU7Mi73h2e5e-jEOrwHBfNP6kOr6fBflz6KiGMTwzP5NAlsqZLp3InnoTRXaOU3x1IeuKhAE7wxNF6o5Sfgec_2MGjJkG_yTzvjh8n3VniNKEvVa6lT4ut6jA-NzTjKpcgS3uZZqrMROzVkB5PEOul9V1i9fgN8-Od5TuRZciA9j3MNVQlwmheX_Ev30GC_jSIg7rVcMpyBVxZNz7cnBUdxVscy8HQZzNx58xa4nsngMlwpL2vsuaSMU5VYL0klqUFmuPiGHzSu9tUTh9xqRaIyU5ouVjm6jtfPTuGmlqJPHwTJddDVAzGiHahTaDdHg4JbG0FexwrRadLAtrm_1RH4IR-hgMX5yoyZmP310P-xtxUIozwzsbquPaF47Z5xsPBKNOawaK8d6LtlITFl8i18KASpPNK8Phfirq9TBcGdUHSX6h3VU79ewMvqDkWQ/4wh/zOp2QWkmTWGkeiS3V8sVvg/h0/h001.vlijEZpLfvK6GDsWEq59IgMMtfqiGm69Q0XmAe9W0ms"
-    },
-    {
-     "text": "  (Fri Dec 11) - ---------- View image: ( Caption: -------------------- Our **30-day free trial** is ending today! You’ve got until the end of today to grab a free 30 days of pr..."
-    }
-   ]
-  },
-  {
    "type": "divider"
   },
   {
@@ -471,8 +568,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "FREEDOM AND CAPTIVITY IN THE WORKS OF ...",
-     "url": "https://www.jstor.org/stable/10.5699/modelangrevi.109.3.0749"
+     "text": "Vladimir Sorokin's Discourses: A Companion",
+     "url": "https://www.jstor.org/stable/j.ctv1zjg8sv"
     }
    ]
   },
@@ -480,7 +577,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "jstor.org - Martin Doerry and Matthias Schepp, 'SPIEGEL Interview with Author Vladimir Sorokin: Russia is Slipping Back into an Authoritarian Empire', Der Spiegel ..."
+     "text": "jstor.org - After his five-year long immersion in the Ice Trilogy, between 2000 and 2005, Vladimir Sorokin suddenly changed the main thematic vector of his fictional plots."
     }
    ]
   },
@@ -496,8 +593,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "On Vladimir Sorokin “Their Four Hearts” and “Telluria”",
-     "url": "https://lareviewofbooks.org/article/russias-finest-metaphysician-on-vladimir-sorokin-their-four-hearts-and-telluria/"
+     "text": "Vladimir Sorokin's “Telluria”: A Linguistic Battle Royale for ...",
+     "url": "https://wordswithoutborders.org/book-reviews/vladimir-sorokins-telluria-a-linguistic-battle-royale-for-the-new-middle-ages/"
     }
    ]
   },
@@ -505,7 +602,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "lareviewofbooks.org - Russia's Finest Metaphysician: On Vladimir Sorokin “Their Four Hearts” and “Telluria”. Ben Hooyman reviews two new translations of novels by ..."
+     "text": "wordswithoutborders.org - Only the total dissolution of the Russian State will silence its roar, says Sorokin. Thus Telluria, in which Russia is fractured into many ..."
     }
    ]
   },
@@ -524,11 +621,11 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Just a moment...",
-     "url": "https://journals.sagepub.com/doi/epub/10.1177/13675494211055733"
+     "text": "Opinion | Editorial Observer; ‘The Shame’ That Lincoln Steffens Found Has Not Left Our Country (Published 2004)",
+     "url": "https://www.nytimes.com/2004/04/11/opinion/editorial-observer-shame-that-lincoln-steffens-found-has-not-left-our-country.html"
     },
     {
-     "text": "  (journals.sagepub.com)"
+     "text": "  (nytimes.com)"
     }
    ]
   },
@@ -536,11 +633,11 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "A Heart So White by Javier Marías",
-     "url": "https://www.honest-broker.com/p/a-heart-so-white-by-javier-marias"
+     "text": "The Internet Broke Our Taste. Will A.I. Destroy It for Good?",
+     "url": "https://www.nytimes.com/2026/11/20/magazine/ai-slop-taste-aesthetic-silicon-valley.html?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=the-far-right-kids-aren-t-alright&_bhlid=043550090d41027cd3d527a7faa816e8cbdbe9da"
     },
     {
-     "text": "  (honest-broker.com)"
+     "text": "  (nytimes.com)"
     }
    ]
   },
@@ -548,23 +645,11 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "How to Survive the Death of the Internet",
-     "url": "https://www.youtube.com/live/B-ul3b0lz-o"
+     "text": "The University as Giant App | Los Angeles Review of Books",
+     "url": "https://lareviewofbooks.org/article/rule-world-education-power-stanford-tech-theo-baker/?fbclid=IwY2xjawSmwJ9leHRuA2FlbQIxMQBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEednxIvaw0ikdys7g5Y4G0VndetEJvcraYiO-rrrBFsXtj12-rwrpoBh1H3M0_aem_eF_gMo1oJLrEQM7cfBz38Q"
     },
     {
-     "text": "  (youtube.com)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Why Cookbooks Are the Next Frontier for Narrative Writing",
-     "url": "https://www.culturedmag.com/article/2026/03/25/food-writing-cookbooks-recipes-ella-quittner/"
-    },
-    {
-     "text": "  (culturedmag.com)"
+     "text": "  (lareviewofbooks.org)"
     }
    ]
   },
@@ -581,6 +666,18 @@
    ]
   },
   {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Just a moment...",
+     "url": "https://www.researchgate.net/publication/356569424_'Good_food'_in_an_Instagram_age_Rethinking_hierarchies_of_culture_criticism_and_taste"
+    },
+    {
+     "text": "  (researchgate.net)"
+    }
+   ]
+  },
+  {
    "type": "divider"
   },
   {
@@ -593,13 +690,13 @@
   },
   {
    "type": "image",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Moroccan_Beef_Spleen_Stuffed_with_Kefta.jpg/960px-Moroccan_Beef_Spleen_Stuffed_with_Kefta.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/2010.05.13.141849_Kac-iq_Fonda_Calle_Real_Antigua_Guatemala.jpg/960px-2010.05.13.141849_Kac-iq_Fonda_Calle_Real_Antigua_Guatemala.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Tehane"
+     "text": "Kak'ik"
     }
    ]
   },
@@ -607,7 +704,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Tehane (Moroccan Arabic, also tihane, lit. 'spleen' — synecdoche; Arabic: الطحال, tihal or tehal; French: rate farcie à la viande hachée) or stuffed spleen is a delicacy of Morocco, made from a baked spleen stuffed with kefta and other ingredients. Dromedary camel spleen is traditionally used, but cow spleen is also used. Stuffed spleen is a popular street food in souks in Fez and Marrakesh, like Fes el Bali and Jemaa el-Fnaa."
+     "text": "Kak'ik is a soup made from a type of turkey called \"chompipe\" and is typical of Guatemalan cuisine. It is a pre-Hispanic food, and the name is of Mayan origin: it derives from the Q'eqchi' words kak (red) and ik (hot or very spicy). In 2007, it was declared part of the \"Intangible Cultural Heritage of the Nation\".\nAlthough there are regional variations, the traditional recipe of the Las Verapaces region includes chompipe, garlic, onion, peppermint, coriander and Eryngium foetidum  (zamat) leaves."
     }
    ]
   },
@@ -615,7 +712,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "https://en.wikipedia.org/wiki/Tehane  (Wikipedia, CC BY-SA)"
+     "text": "https://en.wikipedia.org/wiki/Kak%27ik  (Wikipedia, CC BY-SA)"
     }
    ]
   }
