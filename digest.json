@@ -1,30 +1,11 @@
 {
- "generated": "2026-12-15T18:52:01-05:00",
+ "generated": "2026-12-16T09:53:46-05:00",
  "blocks": [
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Daily digest for Tuesday, December 15, 2026"
-    }
-   ]
-  },
-  {
-   "type": "divider"
-  },
-  {
-   "type": "heading",
-   "parts": [
-    {
-     "text": "Today's reminders"
-    }
-   ]
-  },
-  {
-   "type": "todo",
-   "parts": [
-    {
-     "text": "Fantasy Football Waivers Day"
+     "text": "Daily digest for Wednesday, December 16, 2026"
     }
    ]
   },
@@ -43,7 +24,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Now: 34F (feels 27F), Overcast"
+     "text": "Now: 34F (feels 25F), Overcast"
     }
    ]
   },
@@ -51,7 +32,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Today: Snow, high 38F / low 32F, 55% chance of precipitation, wind up to 11 mph"
+     "text": "Today: Overcast, high 34F / low 30F, 14% chance of precipitation, wind up to 12 mph"
     }
    ]
   },
@@ -67,10 +48,10 @@
    ]
   },
   {
-   "type": "bullet",
+   "type": "paragraph",
    "parts": [
     {
-     "text": "[NHL] Vancouver Canucks 2 @ San Jose Sharks 5  (Final)"
+     "text": "No games for your teams last night."
     }
    ]
   },
@@ -147,6 +128,14 @@
    ]
   },
   {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NBA] Dallas Mavericks at Sacramento Kings  - Wed Dec 23, 10:00 PM"
+    }
+   ]
+  },
+  {
    "type": "divider"
   },
   {
@@ -161,7 +150,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "S&P 500 (SPY): 688.57  ▼ -8.86 (-1.27%)"
+     "text": "S&P 500 (SPY): 688.76  ▲ +0.19 (+0.03%)"
     }
    ]
   },
@@ -169,7 +158,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Nasdaq 100 (QQQ): 626.53  ▼ -5.27 (-0.83%)"
+     "text": "Nasdaq 100 (QQQ): 631.00  ▲ +4.47 (+0.71%)"
     }
    ]
   },
@@ -177,7 +166,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Dow (DIA): 477.56  ▼ -7.75 (-1.60%)"
+     "text": "Dow (DIA): 475.83  ▼ -1.73 (-0.36%)"
     }
    ]
   },
@@ -193,7 +182,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "AAPL: 327.68  ▼ -4.99 (-1.50%)"
+     "text": "AAPL: 324.80  ▼ -2.88 (-0.88%)"
     }
    ]
   },
@@ -201,7 +190,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "VOO: 633.02  ▼ -8.00 (-1.25%)"
+     "text": "VOO: 633.04  ▲ +0.02 (+0.00%)"
     }
    ]
   },
@@ -209,7 +198,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "NVDA: 119.22  ▼ -4.40 (-3.56%)"
+     "text": "NVDA: 121.69  ▲ +2.47 (+2.07%)"
     }
    ]
   },
@@ -228,7 +217,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1256: Mongol forces under Hulagu enter and dismantle the Nizari Ismaili (Assassin) stronghold at Alamut Castle (in present-day Iran) as part of their offensive on Islamic southwest Asia."
+     "text": "533: The Digest, the great collection of all Roman jurists' law, is issued together with a new official law textbook for legal schools, The Institutes."
     }
    ]
   },
@@ -236,7 +225,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1933: Anarchist insurrection suppressed in Zaragoza, Spain."
+     "text": "1782: British East India Company: Muharram Rebellion: Hada and Mada Miah lead the first anti-British uprising in the subcontinent against Robert Lindsay and his contingents in Sylhet Shahi Eidgah."
     }
    ]
   },
@@ -244,7 +233,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "2001: The Leaning Tower of Pisa reopens after 11 years and $27,000,000 spent to stabilize it, without fixing its famous lean."
+     "text": "1920: The Haiyuan earthquake of 8.5Mw rocks the Gansu province in China, killing an estimated 200,000."
     }
    ]
   },
@@ -369,6 +358,21 @@
    "parts": [
     {
      "text": "New newsletter posts"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Derek Thompson: "
+    },
+    {
+     "text": "Who Killed the AI Trade?",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261216110202.3.554dff6f62fe21db%40mg-d0.substack.com%3E"
+    },
+    {
+     "text": "  (Wed Dec 16) - View this post on the web at For years, spending on artificial intelligence seemed to defy the laws of gravity. Faith in the technology’s future was so immense ..."
     }
    ]
   },
@@ -568,8 +572,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Vladimir Sorokin's Discourses: A Companion",
-     "url": "https://www.jstor.org/stable/j.ctv1zjg8sv"
+     "text": "pyotr krasnov's behind the thistle and vladimir sorokin's day ...",
+     "url": "https://www.jstor.org/stable/40651115"
     }
    ]
   },
@@ -577,7 +581,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "jstor.org - After his five-year long immersion in the Ice Trilogy, between 2000 and 2005, Vladimir Sorokin suddenly changed the main thematic vector of his fictional plots."
+     "text": "jstor.org - \"Finally Vladimir Sorokin has written a very good book. It will show everyone how we should treat the enemies of Russia\" (Sokolov). At the center of the ..."
     }
    ]
   },
@@ -593,8 +597,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Vladimir Sorokin's “Telluria”: A Linguistic Battle Royale for ...",
-     "url": "https://wordswithoutborders.org/book-reviews/vladimir-sorokins-telluria-a-linguistic-battle-royale-for-the-new-middle-ages/"
+     "text": "Vladimir Sorokin's Telluria Is a Dystopian Novel for Our ...",
+     "url": "https://jacobin.com/2022/08/vladimir-sorokin-telluria-dystopian-novel-book-review"
     }
    ]
   },
@@ -602,7 +606,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "wordswithoutborders.org - Only the total dissolution of the Russian State will silence its roar, says Sorokin. Thus Telluria, in which Russia is fractured into many ..."
+     "text": "jacobin.com - In Russian novelist Vladimir Sorokin's Telluria, inhabitants of a war-ravaged Europe can find solace only by hammering nails made of a ..."
     }
    ]
   },
@@ -621,11 +625,47 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Opinion | Editorial Observer; ‘The Shame’ That Lincoln Steffens Found Has Not Left Our Country (Published 2004)",
-     "url": "https://www.nytimes.com/2004/04/11/opinion/editorial-observer-shame-that-lincoln-steffens-found-has-not-left-our-country.html"
+     "text": "Please Let the Internet Die",
+     "url": "https://www.wired.com/story/let-the-internet-die/?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=i-went-to-a-zyn-exclusive-concert-in-nashville&_bhlid=61b32d2f2b789ef479ed2e2cbe29b74cbdab33f1"
     },
     {
-     "text": "  (nytimes.com)"
+     "text": "  (wired.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Why does everything feel so joyless? Welcome to the age of decadence without pleasure | Michèle Mendelssohn and Charlie Tyson",
+     "url": "https://www.theguardian.com/us-news/ng-interactive/2026/jul/26/age-of-decadence-pleasure-ai?fbclid=IwY2xjawTTTiRleHRuA2FlbQIxMQBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEeNZJ1-ExeKyH9MsWplKb7d43z-b7_8r3oVVpxE4OcJQVl9_S5hvsqcoYJAs8_aem_NQXrKnUrnIqv0Qq9jvLQUQ"
+    },
+    {
+     "text": "  (theguardian.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Just a moment...",
+     "url": "https://utppublishing.com/doi/10.3138/9781487523718.006"
+    },
+    {
+     "text": "  (utppublishing.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Client Challenge",
+     "url": "https://www.jstor.org/stable/10.5406/amerlitereal.48.3.0251"
+    },
+    {
+     "text": "  (jstor.org)"
     }
    ]
   },
@@ -642,42 +682,6 @@
    ]
   },
   {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "The University as Giant App | Los Angeles Review of Books",
-     "url": "https://lareviewofbooks.org/article/rule-world-education-power-stanford-tech-theo-baker/?fbclid=IwY2xjawSmwJ9leHRuA2FlbQIxMQBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEednxIvaw0ikdys7g5Y4G0VndetEJvcraYiO-rrrBFsXtj12-rwrpoBh1H3M0_aem_eF_gMo1oJLrEQM7cfBz38Q"
-    },
-    {
-     "text": "  (lareviewofbooks.org)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Food/media: eating, cooking, and provisioning in a digital world",
-     "url": "https://www.tandfonline.com/doi/epdf/10.1080/22041451.2018.1482075?needAccess=true"
-    },
-    {
-     "text": "  (tandfonline.com)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Just a moment...",
-     "url": "https://www.researchgate.net/publication/356569424_'Good_food'_in_an_Instagram_age_Rethinking_hierarchies_of_culture_criticism_and_taste"
-    },
-    {
-     "text": "  (researchgate.net)"
-    }
-   ]
-  },
-  {
    "type": "divider"
   },
   {
@@ -690,13 +694,13 @@
   },
   {
    "type": "image",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/2010.05.13.141849_Kac-iq_Fonda_Calle_Real_Antigua_Guatemala.jpg/960px-2010.05.13.141849_Kac-iq_Fonda_Calle_Real_Antigua_Guatemala.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Ham_Salad_Sandwich_%2839117585832%29.jpg/960px-Ham_Salad_Sandwich_%2839117585832%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Kak'ik"
+     "text": "Ham salad"
     }
    ]
   },
@@ -704,7 +708,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Kak'ik is a soup made from a type of turkey called \"chompipe\" and is typical of Guatemalan cuisine. It is a pre-Hispanic food, and the name is of Mayan origin: it derives from the Q'eqchi' words kak (red) and ik (hot or very spicy). In 2007, it was declared part of the \"Intangible Cultural Heritage of the Nation\".\nAlthough there are regional variations, the traditional recipe of the Las Verapaces region includes chompipe, garlic, onion, peppermint, coriander and Eryngium foetidum  (zamat) leaves."
+     "text": "Ham salad is a traditional Anglo-American salad. Ham salad resembles chicken salad, egg salad, and tuna salad (as well as starch-based salads, like potato salad, macaroni salad, and pea salad): the primary ingredient, ham, is mixed with smaller amounts of chopped vegetables or relishes, and the whole is bound with liberal amounts of a mayonnaise, salad cream, or other similar style of salad dressing, such as Miracle Whip."
     }
    ]
   },
@@ -712,7 +716,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "https://en.wikipedia.org/wiki/Kak%27ik  (Wikipedia, CC BY-SA)"
+     "text": "https://en.wikipedia.org/wiki/Ham_salad  (Wikipedia, CC BY-SA)"
     }
    ]
   }
