@@ -1,11 +1,38 @@
 {
- "generated": "2026-12-16T09:53:46-05:00",
+ "generated": "2026-12-17T05:35:59-05:00",
  "blocks": [
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Daily digest for Wednesday, December 16, 2026"
+     "text": "Daily digest for Thursday, December 17, 2026"
+    }
+   ]
+  },
+  {
+   "type": "divider"
+  },
+  {
+   "type": "heading",
+   "parts": [
+    {
+     "text": "Today's reminders"
+    }
+   ]
+  },
+  {
+   "type": "todo",
+   "parts": [
+    {
+     "text": "Set Fantasy Football Lineup"
+    }
+   ]
+  },
+  {
+   "type": "todo",
+   "parts": [
+    {
+     "text": "Rec League Basketball"
     }
    ]
   },
@@ -24,7 +51,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Now: 34F (feels 25F), Overcast"
+     "text": "Now: 24F (feels 15F), Clear"
     }
    ]
   },
@@ -32,7 +59,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Today: Overcast, high 34F / low 30F, 14% chance of precipitation, wind up to 12 mph"
+     "text": "Today: Snow, high 35F / low 23F, 15% chance of precipitation, wind up to 15 mph"
     }
    ]
   },
@@ -48,10 +75,18 @@
    ]
   },
   {
-   "type": "paragraph",
+   "type": "bullet",
    "parts": [
     {
-     "text": "No games for your teams last night."
+     "text": "[NBA] Sacramento Kings 102 @ Oklahoma City Thunder 113  (Final)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NHL] San Jose Sharks 4 @ Vegas Golden Knights 3  (Final/SO)"
     }
    ]
   },
@@ -60,22 +95,6 @@
    "parts": [
     {
      "text": "Coming up"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NBA] Sacramento Kings at Oklahoma City Thunder  - Wed Dec 16, 08:00 PM"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NHL] San Jose Sharks at Vegas Golden Knights  - Wed Dec 16, 10:00 PM"
     }
    ]
   },
@@ -150,7 +169,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "S&P 500 (SPY): 688.76  ▲ +0.19 (+0.03%)"
+     "text": "S&P 500 (SPY): 696.15  ▲ +7.58 (+1.10%)"
     }
    ]
   },
@@ -158,7 +177,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Nasdaq 100 (QQQ): 631.00  ▲ +4.47 (+0.71%)"
+     "text": "Nasdaq 100 (QQQ): 638.94  ▲ +12.41 (+1.98%)"
     }
    ]
   },
@@ -166,7 +185,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Dow (DIA): 475.83  ▼ -1.73 (-0.36%)"
+     "text": "Dow (DIA): 479.43  ▲ +1.87 (+0.39%)"
     }
    ]
   },
@@ -182,7 +201,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "AAPL: 324.80  ▼ -2.88 (-0.88%)"
+     "text": "AAPL: 326.57  ▼ -1.11 (-0.34%)"
     }
    ]
   },
@@ -190,7 +209,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "VOO: 633.04  ▲ +0.02 (+0.00%)"
+     "text": "VOO: 639.83  ▲ +6.81 (+1.08%)"
     }
    ]
   },
@@ -198,7 +217,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "NVDA: 121.69  ▲ +2.47 (+2.07%)"
+     "text": "NVDA: 123.28  ▲ +4.06 (+3.41%)"
     }
    ]
   },
@@ -217,7 +236,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "533: The Digest, the great collection of all Roman jurists' law, is issued together with a new official law textbook for legal schools, The Institutes."
+     "text": "1837: A fire in the Winter Palace of Saint Petersburg kills 30 guards."
     }
    ]
   },
@@ -225,7 +244,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1782: British East India Company: Muharram Rebellion: Hada and Mada Miah lead the first anti-British uprising in the subcontinent against Robert Lindsay and his contingents in Sylhet Shahi Eidgah."
+     "text": "1927: Indian revolutionary Rajendra Lahiri is hanged in Gonda jail, Uttar Pradesh, India, two days before the scheduled date."
     }
    ]
   },
@@ -233,7 +252,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1920: The Haiyuan earthquake of 8.5Mw rocks the Gansu province in China, killing an estimated 200,000."
+     "text": "1960: Munich C-131 crash: Twenty passengers and crew on board as well as 32 people on the ground are killed."
     }
    ]
   },
@@ -274,11 +293,11 @@
      "text": "Pablo Torre Finds Out: "
     },
     {
-     "text": "David Letterman Turns the Tables on Pablo",
-     "url": "https://shows.acast.com/pablo-torre-finds-out/episodes/david-letterman-turns-the-tables-on-pablo"
+     "text": "Abdul El-Sayed on Billionaire Owners, Sports Gambling and \"a Crisis Among Young Men\"",
+     "url": "https://shows.acast.com/pablo-torre-finds-out/episodes/abdul-el-sayed-on-billionaire-owners-sports-gambling-and-a-c"
     },
     {
-     "text": "  (Tue Dec 15, 49 min)"
+     "text": "  (Thu Dec 17, 43 min)"
     }
    ]
   },
@@ -358,6 +377,21 @@
    "parts": [
     {
      "text": "New newsletter posts"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Garbage Day: "
+    },
+    {
+     "text": "OpenAI wants to move your mouse for you",
+     "url": "https://elink835.www.garbageday.email/ss/c/u001.Qr6Ovh5taOidqUa5P-dRpe1McpL1EdNErS546cDbqU37ftsM8JDIuGiBqIZ4iPJDQRQtKCaiaOKHvAkICHdz_hKd2VjOU8T4i62fPuU6-f-YWzoUGElQgubIwcQVfEWCD222M9hedqoQ15_TfCAqYayk3ezNDVIOMvA-c6m0FyzTvXSWaro5jAtEUrHrw3a8iaQZtAYL_Ak_kE09OvZNfFlzLOsbSlpbJFlJfosdkCws1XbVxOKJaQe5IUMP9ghM0YNorbnBhVt5jCe6QsFKceKo5JAfAI37_YHu4Ip9sIn7PtjrJpuFzKHtGFqMJtjnGuL64x8i6TzfzmVNfxGQy6WfWDu1Q4TZvrppp4-XP8LcMnavyNdgC5RaNgYXG1_YiSclqm-jqlWcbYchbvWxIf-Teakp9zJvgFdaz65QQGQVMgYiQ0dMYQQUkbY2FesQeA12YkVBMVvFwtUFjZdEJLEFuHw1e9G4KMNVs9HhG4W7b9FK4zb5izyu-ZqJR8323JwUvAl8YDPawqTwSAVgpiQuD2SoRu3wGhypRQEpchIgiYYCCnJDzh0i9aa9MYiWfd-guVK4O3xVzgMcjfLpEhc6nWp_X9KERbdFN0V0tj4HriRp8J7_6Ddz5CyQc0uiLnO_f6ASFZ3XUGzg6qAsQgbUuh5deQVIOjHkEXCNYVI5hfX3bmHDcluzUP6ETVMZtnCBRf2297ykup_FPpETeUMAE1jC-8jVEd6vtQuWbPdpLGIRaQV9kLp_tXld11JPfgMxoufKVGyfDVkp3T_rZgzLWNAq1O1IV9xcPyP_Zto/4wm/osZONDfeRHqKT3EdbM2L2Q/h1/h001.uwRw7KVYyhKyap7uvWX8whSfPbPbQm-EGw4KIToCOlI"
+    },
+    {
+     "text": "  (Wed Dec 16) - View image: ( Caption: ---------- Our friends over at the _Search Engine_ podcast do quarterly check-ins with their community and we’ve been talking forever abo..."
     }
    ]
   },
@@ -527,21 +561,6 @@
    ]
   },
   {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Ettingermentum from Ettingermentum Newsletter: "
-    },
-    {
-     "text": "The Official AOC Replacement Power Rankings",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261214013035.3.3ab7e2d5edbd14c4%40mg2.substack.com%3E"
-    },
-    {
-     "text": "  (Sun Dec 13) - View this post on the web at You’ve all heard the news already, so I’ll try not to belabor the point. Almost one month to the day after the Democratic Party’s g..."
-    }
-   ]
-  },
-  {
    "type": "divider"
   },
   {
@@ -572,8 +591,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "pyotr krasnov's behind the thistle and vladimir sorokin's day ...",
-     "url": "https://www.jstor.org/stable/40651115"
+     "text": "Contemporary Conservative - Dystopias",
+     "url": "https://www.jstor.org/stable/43919637"
     }
    ]
   },
@@ -581,7 +600,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "jstor.org - \"Finally Vladimir Sorokin has written a very good book. It will show everyone how we should treat the enemies of Russia\" (Sokolov). At the center of the ..."
+     "text": "jstor.org - 9Tatiana Filimonova, \"Chinese Russia: Imperial Consciousness in Vladimir Sorokin's Writing,\" Re ... Now, however, this utopia will be achieved in the new Russia."
     }
    ]
   },
@@ -597,8 +616,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Vladimir Sorokin's Telluria Is a Dystopian Novel for Our ...",
-     "url": "https://jacobin.com/2022/08/vladimir-sorokin-telluria-dystopian-novel-book-review"
+     "text": "Telluria by Vladimir Sorokin book review | The TLS",
+     "url": "https://www.the-tls.com/literature/fiction/telluria-vladimir-sorokin-book-review-victoria-nelson"
     }
    ]
   },
@@ -606,7 +625,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "jacobin.com - In Russian novelist Vladimir Sorokin's Telluria, inhabitants of a war-ravaged Europe can find solace only by hammering nails made of a ..."
+     "text": "the-tls.com - Day of the Oprichnik juxtaposes the salacious morale-building group sex of the tsar's palace guard with vivid accounts of rape and murder. Telluria also has its ..."
     }
    ]
   },
@@ -618,6 +637,18 @@
    "parts": [
     {
      "text": "From your Are.na"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Just a moment...",
+     "url": "https://journals.sagepub.com/doi/epub/10.1177/13675494211055733"
+    },
+    {
+     "text": "  (journals.sagepub.com)"
     }
    ]
   },
@@ -637,47 +668,35 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Why does everything feel so joyless? Welcome to the age of decadence without pleasure | Michèle Mendelssohn and Charlie Tyson",
-     "url": "https://www.theguardian.com/us-news/ng-interactive/2026/jul/26/age-of-decadence-pleasure-ai?fbclid=IwY2xjawTTTiRleHRuA2FlbQIxMQBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEeNZJ1-ExeKyH9MsWplKb7d43z-b7_8r3oVVpxE4OcJQVl9_S5hvsqcoYJAs8_aem_NQXrKnUrnIqv0Qq9jvLQUQ"
-    },
-    {
-     "text": "  (theguardian.com)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Just a moment...",
-     "url": "https://utppublishing.com/doi/10.3138/9781487523718.006"
-    },
-    {
-     "text": "  (utppublishing.com)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Client Challenge",
-     "url": "https://www.jstor.org/stable/10.5406/amerlitereal.48.3.0251"
-    },
-    {
-     "text": "  (jstor.org)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "The Internet Broke Our Taste. Will A.I. Destroy It for Good?",
-     "url": "https://www.nytimes.com/2026/11/20/magazine/ai-slop-taste-aesthetic-silicon-valley.html?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=the-far-right-kids-aren-t-alright&_bhlid=043550090d41027cd3d527a7faa816e8cbdbe9da"
+     "text": "Opinion | Editorial Observer; ‘The Shame’ That Lincoln Steffens Found Has Not Left Our Country (Published 2004)",
+     "url": "https://www.nytimes.com/2004/04/11/opinion/editorial-observer-shame-that-lincoln-steffens-found-has-not-left-our-country.html"
     },
     {
      "text": "  (nytimes.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Marías: A Heart So White | The Modern Novel",
+     "url": "https://www.themodernnovel.org/europe/w-europe/spain/marias/corazon/"
+    },
+    {
+     "text": "  (themodernnovel.org)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "The University as Giant App | Los Angeles Review of Books",
+     "url": "https://lareviewofbooks.org/article/rule-world-education-power-stanford-tech-theo-baker/?fbclid=IwY2xjawSmwJ9leHRuA2FlbQIxMQBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEednxIvaw0ikdys7g5Y4G0VndetEJvcraYiO-rrrBFsXtj12-rwrpoBh1H3M0_aem_eF_gMo1oJLrEQM7cfBz38Q"
+    },
+    {
+     "text": "  (lareviewofbooks.org)"
     }
    ]
   },
@@ -694,13 +713,13 @@
   },
   {
    "type": "image",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Ham_Salad_Sandwich_%2839117585832%29.jpg/960px-Ham_Salad_Sandwich_%2839117585832%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Grilled_cheese_sandwich_with_tomato_soup.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Ham salad"
+     "text": "Soup and sandwich"
     }
    ]
   },
@@ -708,7 +727,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Ham salad is a traditional Anglo-American salad. Ham salad resembles chicken salad, egg salad, and tuna salad (as well as starch-based salads, like potato salad, macaroni salad, and pea salad): the primary ingredient, ham, is mixed with smaller amounts of chopped vegetables or relishes, and the whole is bound with liberal amounts of a mayonnaise, salad cream, or other similar style of salad dressing, such as Miracle Whip."
+     "text": "The soup and sandwich combination meal consists of a soup accompanied by a sandwich. It has been a popular meal in the United States since the 1920s. Some U.S. restaurant chains specialize in the meal, and it has been mass-produced as a prepared frozen meal."
     }
    ]
   },
@@ -716,7 +735,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "https://en.wikipedia.org/wiki/Ham_salad  (Wikipedia, CC BY-SA)"
+     "text": "https://en.wikipedia.org/wiki/Soup_and_sandwich  (Wikipedia, CC BY-SA)"
     }
    ]
   }
