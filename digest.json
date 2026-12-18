@@ -1,38 +1,11 @@
 {
- "generated": "2026-12-17T05:35:59-05:00",
+ "generated": "2026-12-18T05:04:55-05:00",
  "blocks": [
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Daily digest for Thursday, December 17, 2026"
-    }
-   ]
-  },
-  {
-   "type": "divider"
-  },
-  {
-   "type": "heading",
-   "parts": [
-    {
-     "text": "Today's reminders"
-    }
-   ]
-  },
-  {
-   "type": "todo",
-   "parts": [
-    {
-     "text": "Set Fantasy Football Lineup"
-    }
-   ]
-  },
-  {
-   "type": "todo",
-   "parts": [
-    {
-     "text": "Rec League Basketball"
+     "text": "Daily digest for Friday, December 18, 2026"
     }
    ]
   },
@@ -51,7 +24,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Now: 24F (feels 15F), Clear"
+     "text": "Now: 34F (feels 26F), Fog"
     }
    ]
   },
@@ -59,7 +32,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Today: Snow, high 35F / low 23F, 15% chance of precipitation, wind up to 15 mph"
+     "text": "Today: Light snow, high 36F / low 29F, 22% chance of precipitation, wind up to 12 mph"
     }
    ]
   },
@@ -78,15 +51,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "[NBA] Sacramento Kings 102 @ Oklahoma City Thunder 113  (Final)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NHL] San Jose Sharks 4 @ Vegas Golden Knights 3  (Final/SO)"
+     "text": "[NFL] San Francisco 49ers 31 @ Los Angeles Chargers 21  (Final)"
     }
    ]
   },
@@ -95,14 +60,6 @@
    "parts": [
     {
      "text": "Coming up"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NFL] San Francisco 49ers at Los Angeles Chargers  - Thu Dec 17, 08:15 PM"
     }
    ]
   },
@@ -169,7 +126,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "S&P 500 (SPY): 696.15  ▲ +7.58 (+1.10%)"
+     "text": "S&P 500 (SPY): 719.14  ▲ +22.99 (+3.30%)"
     }
    ]
   },
@@ -177,7 +134,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Nasdaq 100 (QQQ): 638.94  ▲ +12.41 (+1.98%)"
+     "text": "Nasdaq 100 (QQQ): 667.39  ▲ +28.45 (+4.45%)"
     }
    ]
   },
@@ -185,7 +142,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Dow (DIA): 479.43  ▲ +1.87 (+0.39%)"
+     "text": "Dow (DIA): 490.23  ▲ +10.80 (+2.25%)"
     }
    ]
   },
@@ -201,7 +158,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "AAPL: 326.57  ▼ -1.11 (-0.34%)"
+     "text": "AAPL: 328.73  ▲ +2.16 (+0.66%)"
     }
    ]
   },
@@ -209,7 +166,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "VOO: 639.83  ▲ +6.81 (+1.08%)"
+     "text": "VOO: 660.95  ▲ +21.12 (+3.30%)"
     }
    ]
   },
@@ -217,7 +174,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "NVDA: 123.28  ▲ +4.06 (+3.41%)"
+     "text": "NVDA: 137.77  ▲ +14.49 (+11.75%)"
     }
    ]
   },
@@ -236,7 +193,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1837: A fire in the Winter Palace of Saint Petersburg kills 30 guards."
+     "text": "1865: US Secretary of State William Seward proclaims the adoption of the Thirteenth Amendment, prohibiting slavery throughout the United States."
     }
    ]
   },
@@ -244,7 +201,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1927: Indian revolutionary Rajendra Lahiri is hanged in Gonda jail, Uttar Pradesh, India, two days before the scheduled date."
+     "text": "1958: Project SCORE, the world's first communications satellite, is launched."
     }
    ]
   },
@@ -252,7 +209,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1960: Munich C-131 crash: Twenty passengers and crew on board as well as 32 people on the ground are killed."
+     "text": "1981: First flight of the Russian heavy strategic bomber Tu-160, the world's largest combat aircraft, largest supersonic aircraft and largest variable-sweep wing aircraft built."
     }
    ]
   },
@@ -293,11 +250,11 @@
      "text": "Pablo Torre Finds Out: "
     },
     {
-     "text": "Abdul El-Sayed on Billionaire Owners, Sports Gambling and \"a Crisis Among Young Men\"",
-     "url": "https://shows.acast.com/pablo-torre-finds-out/episodes/abdul-el-sayed-on-billionaire-owners-sports-gambling-and-a-c"
+     "text": "Share & Tell, College-Football \"Open Secrets\" Edition, with David Covucci and Jessica Smetana",
+     "url": "https://pablo.show"
     },
     {
-     "text": "  (Thu Dec 17, 43 min)"
+     "text": "  (Fri Dec 18, 38 min)"
     }
    ]
   },
@@ -308,26 +265,11 @@
      "text": "The Zach Lowe Show: "
     },
     {
-     "text": "Headline Monday! Which Three Teams Are Rising, and Which Are Falling? Plus, Fake Donovan Mitchell Trades.",
-     "url": "https://pdst.fm/e/traffic.megaphone.fm/GLT6696810935.mp3"
+     "text": "TRADE! Gordon to the Clippers. Could Denver Trade Murray, Too? Plus, AD or Embiid: Who’s a Better Fit With the 76ers?",
+     "url": "https://pdst.fm/e/traffic.megaphone.fm/GLT7609198006.mp3"
     },
     {
-     "text": "  (Mon Dec 14, 89 min)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Doomscroll: "
-    },
-    {
-     "text": "DS 61: Josh Kline",
-     "url": "https://www.patreon.com/joshuacitarella/posts/ds-61-josh-kline-177692156"
-    },
-    {
-     "text": "  (Mon Dec 14, 53 min)"
+     "text": "  (Thu Dec 17, 97 min)"
     }
    ]
   },
@@ -346,11 +288,11 @@
      "text": "Chapo Trap House: "
     },
     {
-     "text": "1097 - HD Pics of Gene Simmons Hair feat. Ike Barinholtz (12/14/26)",
-     "url": "https://www.patreon.com/chapotraphouse/posts/1097-hd-pics-of-178292370"
+     "text": "1098 - Doomoid (12/17/26)",
+     "url": "https://www.patreon.com/chapotraphouse/posts/1098-doomoid-12-178606608"
     },
     {
-     "text": "  (Mon Dec 14, 68 min)"
+     "text": "  (Thu Dec 17, 72 min)"
     }
    ]
   },
@@ -361,11 +303,11 @@
      "text": "TrueAnon: "
     },
     {
-     "text": "Episode 598: Long-Time Men",
-     "url": "https://www.patreon.com/TrueAnonPod/posts/episode-598-long-178226842"
+     "text": "Episode 599: How About Some Good News?",
+     "url": "https://www.patreon.com/TrueAnonPod/posts/episode-599-how-178545869"
     },
     {
-     "text": "  (Mon Dec 14, 136 min)"
+     "text": "  (Thu Dec 17, 106 min)"
     }
    ]
   },
@@ -377,6 +319,36 @@
    "parts": [
     {
      "text": "New newsletter posts"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "cc: helmet girl: "
+    },
+    {
+     "text": "The Best Movies of 2026",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261217180229.3.e9d994fd7a04eef0%40mg-d0.substack.com%3E"
+    },
+    {
+     "text": "  (Thu Dec 17) - View this post on the web at 2026 was the best year for cinema in a decade. Honestly, it’s probably the best since 2006, but ten years ago I was a high school s..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Discordia Review: "
+    },
+    {
+     "text": "BREAKING: Ironclad proof CBC/Radio-Canada literary contest was fooled by AI\r\n submission",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261217120208.3.0365986778c2e079%40mg-d1.substack.com%3E"
+    },
+    {
+     "text": "  (Thu Dec 17) - View this post on the web at Editor’s Note: On Monday evening we received an email from “Gab Bacon-Volant,” recently shortlisted for the Radio-Canada Poetry Pri..."
     }
    ]
   },
@@ -516,51 +488,6 @@
    ]
   },
   {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Garbage Day: "
-    },
-    {
-     "text": "The Milwaukee shooter got sent to meme hell",
-     "url": "https://elink835.www.garbageday.email/ss/c/u001.Qr6Ovh5taOidqUa5P-dRpe1McpL1EdNErS546cDbqU2M9bxMXKvPDyE4OrymkgmSbYPD4XOmEtf6ghKwDEAUiIMWvdl14P-nDHg-0N2Lx-JCFWvUkrKCWhEI5_dSOYS4nO1oOSshnBWd06kISlUuHW0-zt3cmu4K1w-svjC_GL5RUg8mGlIkPe4qrFvbM4grpp3rbhCXSJux2DfnzubD7gLirm26Zh8xdDw8xtvb75-fgEjfCfq9VmtgsCC4JDWF7pyuEr-KB6V1Y9NZhAJ-d8p8NGsp3Fw4uLeiBkFBaXJnbGVVhielY1fXBowQu7EyjcsvVv-Dc8DfzR6o2y2rneFirkilomtC5ediqumCs7xZOqkimEf0SiY_EJX4ufdKuPzK48LUnYudExjg9b8brSc7dEdLH7T3AgMGT-VtwMc63Vz06YYRQf0aXvvfOch36y7kQZoBlGtlwhfGbI6ZBFpuqPj3TSV32Kqyr2H5Rd_vcb1kvZvx19kcZflec-usIwZz5hzNuqvSFEtC_kaRWQnUcz4NzGIb03pQ37oSHHVTipreosDffyIBo_VWOiDCAUonR1Lxi92iy-Yuj4x0jMGmEOFTkG2Uh_PhgPOsrN9nCp9c1IGYOa3l24usEBtdigfkFPMpGU-wm1azAG0BEojZqVgdry5uJHo9FlvgSGaXPTCoGrCGuEFBp87WuacJH4IvItBjMirJiJM-9VJ2CML70EewvJnTyKKqWyz9kERgBEIJw7zaIrnz6pRR1-YjUoxlqYGSAGGuHij21trQu86x929AxR8U7_PH2_9KOto/4wk/pnQGM0s2RwGC_KZskvMLKA/h0/h001.SkA1QeL565Ruf9It3HDqoejuVn96FJQaSkNPZZr3eO8"
-    },
-    {
-     "text": "  (Mon Dec 14) - ### grNew Charlie Kirk Dropped (In The Sense That We Have A New Right-Wing Chud Whose Soul Is Now Trapped Forever In The Digital Realm) On Friday, a 19-year-old..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Zach Lowe: "
-    },
-    {
-     "text": "My Read on the Unusual MPJ Trade",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261214132805.3.5e049040c1377174%40mg-d0.substack.com%3E"
-    },
-    {
-     "text": "  (Mon Dec 14) - View this post on the web at A few leftover notes on a somewhat strange trade between the Brooklyn Nets and New Orleans Pelicans built around Michael Porter Jr...."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Substack: "
-    },
-    {
-     "text": "Séamus Malekafzali and Sam Kriss posted new notes",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261214130419.3.d8f1e520294a9169.ayfropig%40mg-d1.substack.com%3E"
-    },
-    {
-     "text": "  (Mon Dec 14) - Yair Lapid, the new Israeli foreign minister, who said that Israel should destroy Yemen’s electricity and water infrastructure and that the IDF should “scrape a..."
-    }
-   ]
-  },
-  {
    "type": "divider"
   },
   {
@@ -591,8 +518,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Contemporary Conservative - Dystopias",
-     "url": "https://www.jstor.org/stable/43919637"
+     "text": "Imperial Consciousness in Vladimir Sorokin's Writing",
+     "url": "https://www.jstor.org/stable/43737543"
     }
    ]
   },
@@ -600,7 +527,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "jstor.org - 9Tatiana Filimonova, \"Chinese Russia: Imperial Consciousness in Vladimir Sorokin's Writing,\" Re ... Now, however, this utopia will be achieved in the new Russia."
+     "text": "jstor.org - China plays a crucial role in the contemporary fiction of Vladimir Sorokin. Sorokin's fascination with the country parallels a heightened geo-political."
     }
    ]
   },
@@ -616,8 +543,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Telluria by Vladimir Sorokin book review | The TLS",
-     "url": "https://www.the-tls.com/literature/fiction/telluria-vladimir-sorokin-book-review-victoria-nelson"
+     "text": "Vladimir Sorokin's “Telluria”: A Linguistic Battle Royale for ...",
+     "url": "https://wordswithoutborders.org/book-reviews/vladimir-sorokins-telluria-a-linguistic-battle-royale-for-the-new-middle-ages/"
     }
    ]
   },
@@ -625,7 +552,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "the-tls.com - Day of the Oprichnik juxtaposes the salacious morale-building group sex of the tsar's palace guard with vivid accounts of rape and murder. Telluria also has its ..."
+     "text": "wordswithoutborders.org - Only the total dissolution of the Russian State will silence its roar, says Sorokin. Thus Telluria, in which Russia is fractured into many ..."
     }
    ]
   },
@@ -645,10 +572,10 @@
    "parts": [
     {
      "text": "Just a moment...",
-     "url": "https://journals.sagepub.com/doi/epub/10.1177/13675494211055733"
+     "url": "https://utppublishing.com/doi/10.3138/9781487523718.006"
     },
     {
-     "text": "  (journals.sagepub.com)"
+     "text": "  (utppublishing.com)"
     }
    ]
   },
@@ -656,11 +583,11 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Please Let the Internet Die",
-     "url": "https://www.wired.com/story/let-the-internet-die/?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=i-went-to-a-zyn-exclusive-concert-in-nashville&_bhlid=61b32d2f2b789ef479ed2e2cbe29b74cbdab33f1"
+     "text": "How to Survive the Death of the Internet",
+     "url": "https://www.youtube.com/live/B-ul3b0lz-o"
     },
     {
-     "text": "  (wired.com)"
+     "text": "  (youtube.com)"
     }
    ]
   },
@@ -692,11 +619,11 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "The University as Giant App | Los Angeles Review of Books",
-     "url": "https://lareviewofbooks.org/article/rule-world-education-power-stanford-tech-theo-baker/?fbclid=IwY2xjawSmwJ9leHRuA2FlbQIxMQBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEednxIvaw0ikdys7g5Y4G0VndetEJvcraYiO-rrrBFsXtj12-rwrpoBh1H3M0_aem_eF_gMo1oJLrEQM7cfBz38Q"
+     "text": "Why Cookbooks Are the Next Frontier for Narrative Writing",
+     "url": "https://www.culturedmag.com/article/2026/03/25/food-writing-cookbooks-recipes-ella-quittner/"
     },
     {
-     "text": "  (lareviewofbooks.org)"
+     "text": "  (culturedmag.com)"
     }
    ]
   },
@@ -713,13 +640,13 @@
   },
   {
    "type": "image",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Grilled_cheese_sandwich_with_tomato_soup.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Shabu-shabu-01.jpg/960px-Shabu-shabu-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Soup and sandwich"
+     "text": "Shabu-shabu"
     }
    ]
   },
@@ -727,7 +654,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "The soup and sandwich combination meal consists of a soup accompanied by a sandwich. It has been a popular meal in the United States since the 1920s. Some U.S. restaurant chains specialize in the meal, and it has been mass-produced as a prepared frozen meal."
+     "text": "Shabu-shabu (Japanese: しゃぶしゃぶ, romanized: shabushabu) is a Japanese nabemono hotpot dish of thinly sliced meat and vegetables boiled in water and served with dipping sauces. The term is onomatopoeic, derived from the sound – \"swish swish\" – emitted when the ingredients are stirred in the cooking pot. The food is cooked piece by piece by the diner at the table.  Shabu-shabu is generally more savory and less sweet than sukiyaki, another hot pot dish."
     }
    ]
   },
@@ -735,7 +662,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "https://en.wikipedia.org/wiki/Soup_and_sandwich  (Wikipedia, CC BY-SA)"
+     "text": "https://en.wikipedia.org/wiki/Shabu-shabu  (Wikipedia, CC BY-SA)"
     }
    ]
   }
