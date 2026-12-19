@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-18T05:04:55-05:00",
+ "generated": "2026-12-19T04:39:37-05:00",
  "blocks": [
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Daily digest for Friday, December 18, 2026"
+     "text": "Daily digest for Saturday, December 19, 2026"
     }
    ]
   },
@@ -24,7 +24,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Now: 34F (feels 26F), Fog"
+     "text": "Now: 28F (feels 22F), Overcast"
     }
    ]
   },
@@ -32,7 +32,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Today: Light snow, high 36F / low 29F, 22% chance of precipitation, wind up to 12 mph"
+     "text": "Today: Overcast, high 33F / low 28F, 20% chance of precipitation, wind up to 14 mph"
     }
    ]
   },
@@ -51,7 +51,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "[NFL] San Francisco 49ers 31 @ Los Angeles Chargers 21  (Final)"
+     "text": "[NBA] Sacramento Kings 123 @ New Orleans Pelicans 112  (Final)"
     }
    ]
   },
@@ -60,14 +60,6 @@
    "parts": [
     {
      "text": "Coming up"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NBA] Sacramento Kings at New Orleans Pelicans  - Fri Dec 18, 08:00 PM"
     }
    ]
   },
@@ -112,6 +104,14 @@
    ]
   },
   {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NHL] Vegas Golden Knights at San Jose Sharks  - Sat Dec 26, 10:00 PM"
+    }
+   ]
+  },
+  {
    "type": "divider"
   },
   {
@@ -126,7 +126,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "S&P 500 (SPY): 719.14  ▲ +22.99 (+3.30%)"
+     "text": "S&P 500 (SPY): 727.39  ▲ +8.25 (+1.15%)"
     }
    ]
   },
@@ -134,7 +134,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Nasdaq 100 (QQQ): 667.39  ▲ +28.45 (+4.45%)"
+     "text": "Nasdaq 100 (QQQ): 677.90  ▲ +10.51 (+1.57%)"
     }
    ]
   },
@@ -142,7 +142,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Dow (DIA): 490.23  ▲ +10.80 (+2.25%)"
+     "text": "Dow (DIA): 495.34  ▲ +5.11 (+1.04%)"
     }
    ]
   },
@@ -158,7 +158,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "AAPL: 328.73  ▲ +2.16 (+0.66%)"
+     "text": "AAPL: 337.76  ▲ +9.03 (+2.75%)"
     }
    ]
   },
@@ -166,7 +166,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "VOO: 660.95  ▲ +21.12 (+3.30%)"
+     "text": "VOO: 670.70  ▲ +9.75 (+1.48%)"
     }
    ]
   },
@@ -174,7 +174,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "NVDA: 137.77  ▲ +14.49 (+11.75%)"
+     "text": "NVDA: 141.22  ▲ +3.45 (+2.50%)"
     }
    ]
   },
@@ -193,7 +193,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1865: US Secretary of State William Seward proclaims the adoption of the Thirteenth Amendment, prohibiting slavery throughout the United States."
+     "text": "1932: BBC World Service begins broadcasting as the BBC Empire Service."
     }
    ]
   },
@@ -201,7 +201,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1958: Project SCORE, the world's first communications satellite, is launched."
+     "text": "1940: Risto Ryti, the Prime Minister of Finland,  is elected President of the Republic of Finland in a presidential election, which is exceptionally held by the 1937 electoral college."
     }
    ]
   },
@@ -209,7 +209,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1981: First flight of the Russian heavy strategic bomber Tu-160, the world's largest combat aircraft, largest supersonic aircraft and largest variable-sweep wing aircraft built."
+     "text": "1961: India annexes Daman and Diu, part of Portuguese India."
     }
    ]
   },
@@ -240,6 +240,21 @@
    "parts": [
     {
      "text": "New podcast episodes"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Ones and Tooze: "
+    },
+    {
+     "text": "Max Weber in Silicon Valley?",
+     "url": "https://mgln.ai/e/211/traffic.megaphone.fm/FGP6778381471.mp3"
+    },
+    {
+     "text": "  (Fri Dec 18, 52 min)"
     }
    ]
   },
@@ -326,6 +341,81 @@
    "type": "bullet",
    "parts": [
     {
+     "text": "Today in Tabs: "
+    },
+    {
+     "text": "Brand New Shrew",
+     "url": "https://link.mail.beehiiv.com/ss/c/u001.ZEAz7Uq2KesQq-soVMJjwzXtjBiMQP01nnF30shLE-62pyH5IC7i4lTTWD7JUHw9-9Il9TcH5a9fYbmqVKlQdtRhjZpMc2xsYRE-_yCYbYEdseqxGJQonZxio6_x8yGgmf3m9noU807QkoaN5ockytbK25B5FlIc0zdJyBRL2crGDw8_zSgfo9guls-wuvjAZh-bLxk0q7BCxvhSd0N1JLCLcgQPIQO8Y5qZ1zm-RyiWhr8GyUTpcBX3TTWRKjGj7cPWQAOrTXyqAMwA52cYjg-fQ5lX8gss2zgqZTdUs-hKGh__qs1MkHjRMyU0pegaXNgRY07lkAfYvyQjxMwBRL48OQn_dh1_U-_8wn2LSy02Ty2Qr2hA-rhf6Oel0s7GRlbvaWEGryHtVRUwUBG3W6nKlUhvW13Mqck9WrMEFKe-hom_ksOTl16uIF0AkylF2ZeQhn5R_CJeJDLhDs92Ypwb1sz1N0s6vPYEmnecOclS6qBBHZ0sjU0G1tX8o7kxtguOv1xUgYGQD-sRoeyqaGq0GIwdraT9VMl5F7ThAb9EV0k7lbWw5ZiGwItM9XfEfgnhgAwgVDL2kvo5H2W3cqEs_XX1KyxlrjXpxM8whepxW5DKL9-fqx_C9x1QLgtq/4wo/fHlSsvMWQoeZSjCUnLtT3Q/h0/h001.Se0jJ291Ltyyyf6w0Z08kMRbjhXTnftOWP6SUULfMAM"
+    },
+    {
+     "text": "  (Fri Dec 18) - It’s safe to say we’ve all found ourselves thinking the same thing lately. “_I’m an American under eighty years old,” _we’re thinking, “_but I simply cannot rec..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Andrew Sacher's Unhappy Place: "
+    },
+    {
+     "text": "My favorite music of the week across punk, emo, indie & more",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261218172109.3.2666d0cf01e18d10%40mg-d0.substack.com%3E"
+    },
+    {
+     "text": "  (Fri Dec 18) - View this post on the web at It’s the last week before Christmas, and that means there wasn’t a ton of music that came out this week but there were still some h..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Discordia Review: "
+    },
+    {
+     "text": "The purpose of description",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261218150324.3.303735d9a6f93bb6%40mg-d1.substack.com%3E"
+    },
+    {
+     "text": "  (Fri Dec 18) - View this post on the web at So Brandon Taylor posted this one last month: And I was going to respond in a Note but I’ve instead opted to do this as a short blo..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Zach Lowe: "
+    },
+    {
+     "text": "Giannis and the Heat Are Meshing in Fascinating Ways",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261218140905.3.80b2a8f3dcd080ae%40mg2.substack.com%3E"
+    },
+    {
+     "text": "  (Fri Dec 18) - View this post on the web at For the second time this season, Doc Rivers went on The Bill Simmons Podcast and praised Giannis Antetokounmpo for screening and ro..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Chasing Sundays: "
+    },
+    {
+     "text": "Chasing Fridays: Cute Door, cratre, Deer park Q&A, more",
+     "url": "https://www.elienis.com/r/c69dfef5?m=fdad0dc7-4c46-4aae-b5a2-b321e4ccfdb9"
+    },
+    {
+     "text": "  (Fri Dec 18) - Chasing Sundays [ Chasing Fridays: Cute Door, cratre, Deer park Q&A, more [ By Eli Enis • 18 Dec 2026 View in browser [ View in browser [ Deer park (center) by ..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
      "text": "cc: helmet girl: "
     },
     {
@@ -383,111 +473,6 @@
    ]
   },
   {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Today in Tabs: "
-    },
-    {
-     "text": "What is Everyone Doing",
-     "url": "https://link.mail.beehiiv.com/ss/c/u001.ZEAz7Uq2KesQq-soVMJjwzXtjBiMQP01nnF30shLE-7j8_4GPPBTZ9q_czYLhCMp9M0rxdxO4tcd3Cih2CZULg0LSdrQU50I--agXtkFrMu0vClJ6ZJm5FdoTMwETvarM7wXx_5ddPMJH0umWFO-X18rdm5iScUafBVrLDIzGnvwG-xZc3Cv3jjPBm49qw2I3ocPIunX0Br756U1B6ePMvApyb2uQ_p4Q2UHqFMqrp9sJs5p2AoKbJXwvGgNqH7_ZWNY2xWeCA6YU8xcACREDDiZqhb4K00cQMMB7EjutDADx0ysBR7lX3urGTZpZ8Ktc3-KDNIy3Oas0-hHBGUc03GJ5UkDMCI56PsYLvdnA715USV_6Ylf5V9tqFtzNfx1fl6yA6AXCen4GsA4brE7lAVHP9G9DBnQ7CHvrdVNthK-OCoAyQrLnuzS6NLUKmHSScAdbBgTMaOfeLMFvTIpjab8hn9ZQWyVCKvx5Gmz0GxC3AqYe6DgZeBTW5w2cTOkU4xzIJ_7R2Lkj-emR5DSp4CW8R3PsviuUt9xY0Kk7O2UX61In3x0coDtLpz_dzedHrrveXEeS21e3GICGCMk9JrMaNioTYZddbsi5B2F09g82rG3oEtIwuuS9ZivUsbc/4wl/tR150dg8SM6F7KyDk_ztpA/h0/h001.aK6697yVEZ-avnEEpo9CXonzNGH-vn-rLnO5NbIqTyM"
-    },
-    {
-     "text": "  (Tue Dec 15) - The developer of tiling Apple window manager Spaceman is [keeping everything just where he put it]( Watch the demo video, detective—you look like someone with a..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Séamus Malekafzali: "
-    },
-    {
-     "text": "💬 New thread from Séamus Malekafzali",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261215191201.3.c8166cee80534ebd.n400l1au%40mg1.substack.com%3E"
-    },
-    {
-     "text": "  (Tue Dec 15) - Séamus Malekafzali subscriber chat Séamus Malekafzali just started a thread Join the chat for Séamus Malekafzali now in the Substack app or web reader . From Sé..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "cc: helmet girl: "
-    },
-    {
-     "text": "The Filmmakers Behind The Best Undistributed Films Of 2026",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261215172132.3.0d53940ecc6c3cd5%40mg2.substack.com%3E"
-    },
-    {
-     "text": "  (Tue Dec 15) - View this post on the web at Hello and welcome to cc: helmet girl’s Best of 2026 Coverage! What soft launched last week is now in full-force; still to come this..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Sam Kriss from Numb at the Lodge: "
-    },
-    {
-     "text": "Numb in Central Asia, part 4: Every eye is his",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261215163152.3.a11b92a4d0f453f9%40mg-d1.substack.com%3E"
-    },
-    {
-     "text": "  (Tue Dec 15) - View this post on the web at Once again, Numb at the Lodge is on holiday. Paid subscribers can join us in a brain-melting tourist odyssey across the past and fu..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Discordia Review: "
-    },
-    {
-     "text": "“MFA style” vs. the “larger than life author”",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261215120609.3.e27f4f89162f7d0a%40mg2.substack.com%3E"
-    },
-    {
-     "text": "  (Tue Dec 15) - View this post on the web at By DJ Sandler I have spent the past month poring over Emily St. John Mandel’s later works—Station Eleven, The Glass Hotel, Sea of T..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Chasing Sundays: "
-    },
-    {
-     "text": "The 20 Best Songs of 2026",
-     "url": "https://www.elienis.com/r/f628b5af?m=fdad0dc7-4c46-4aae-b5a2-b321e4ccfdb9"
-    },
-    {
-     "text": "  (Tue Dec 15) - Chasing Sundays [ The 20 Best Songs of 2026 [ By Eli Enis • 15 Dec 2026 View in browser [ View in browser [ This is always the hardest year-end list for me to c..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Chris Arnade Walks the World: "
-    },
-    {
-     "text": "Japan is Simply the Best",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261215105409.3.407c9ce7c6b30ab8%40mg-d0.substack.com%3E"
-    },
-    {
-     "text": "  (Tue Dec 15) - View this post on the web at After being home for so long I found myself unexpectedly jittery and blasé about travel, doctors’ warnings and months of comfortabl..."
-    }
-   ]
-  },
-  {
    "type": "divider"
   },
   {
@@ -518,8 +503,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Imperial Consciousness in Vladimir Sorokin's Writing",
-     "url": "https://www.jstor.org/stable/43737543"
+     "text": "pyotr krasnov's behind the thistle and vladimir sorokin's day ...",
+     "url": "https://www.jstor.org/stable/40651115"
     }
    ]
   },
@@ -527,7 +512,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "jstor.org - China plays a crucial role in the contemporary fiction of Vladimir Sorokin. Sorokin's fascination with the country parallels a heightened geo-political."
+     "text": "jstor.org - \"Finally Vladimir Sorokin has written a very good book. It will show everyone how we should treat the enemies of Russia\" (Sokolov). At the center of the ..."
     }
    ]
   },
@@ -543,8 +528,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Vladimir Sorokin's “Telluria”: A Linguistic Battle Royale for ...",
-     "url": "https://wordswithoutborders.org/book-reviews/vladimir-sorokins-telluria-a-linguistic-battle-royale-for-the-new-middle-ages/"
+     "text": "Telluria review: Political dystopia from a bravura Russian ...",
+     "url": "https://www.newscientist.com/article/2347170-telluria-review-political-dystopia-from-a-bravura-russian-writer/"
     }
    ]
   },
@@ -552,7 +537,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "wordswithoutborders.org - Only the total dissolution of the Russian State will silence its roar, says Sorokin. Thus Telluria, in which Russia is fractured into many ..."
+     "text": "newscientist.com - In Telluria, written in 2013 and set later this century, the patchwork of states that emerged from the empire are ruled, steampunk-style, by ..."
     }
    ]
   },
@@ -571,11 +556,11 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Just a moment...",
-     "url": "https://utppublishing.com/doi/10.3138/9781487523718.006"
+     "text": "A Heart So White by Javier Marías",
+     "url": "https://www.honest-broker.com/p/a-heart-so-white-by-javier-marias"
     },
     {
-     "text": "  (utppublishing.com)"
+     "text": "  (honest-broker.com)"
     }
    ]
   },
@@ -583,11 +568,11 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "How to Survive the Death of the Internet",
-     "url": "https://www.youtube.com/live/B-ul3b0lz-o"
+     "text": "The University as Giant App | Los Angeles Review of Books",
+     "url": "https://lareviewofbooks.org/article/rule-world-education-power-stanford-tech-theo-baker/?fbclid=IwY2xjawSmwJ9leHRuA2FlbQIxMQBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEednxIvaw0ikdys7g5Y4G0VndetEJvcraYiO-rrrBFsXtj12-rwrpoBh1H3M0_aem_eF_gMo1oJLrEQM7cfBz38Q"
     },
     {
-     "text": "  (youtube.com)"
+     "text": "  (lareviewofbooks.org)"
     }
    ]
   },
@@ -595,8 +580,8 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Opinion | Editorial Observer; ‘The Shame’ That Lincoln Steffens Found Has Not Left Our Country (Published 2004)",
-     "url": "https://www.nytimes.com/2004/04/11/opinion/editorial-observer-shame-that-lincoln-steffens-found-has-not-left-our-country.html"
+     "text": "Opinion | I Spent a Year Talking to Anthropic Employees. Here’s What They Believe.",
+     "url": "https://www.nytimes.com/2026/11/18/opinion/anthropic-ai-openai.html?unlocked_article_code=1.RVE.AUKz.AkiqfoAGG5ph&smid=url-share"
     },
     {
      "text": "  (nytimes.com)"
@@ -619,11 +604,11 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Why Cookbooks Are the Next Frontier for Narrative Writing",
-     "url": "https://www.culturedmag.com/article/2026/03/25/food-writing-cookbooks-recipes-ella-quittner/"
+     "text": "Food/media: eating, cooking, and provisioning in a digital world",
+     "url": "https://www.tandfonline.com/doi/epdf/10.1080/22041451.2018.1482075?needAccess=true"
     },
     {
-     "text": "  (culturedmag.com)"
+     "text": "  (tandfonline.com)"
     }
    ]
   },
@@ -640,13 +625,13 @@
   },
   {
    "type": "image",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Shabu-shabu-01.jpg/960px-Shabu-shabu-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Cacio_e_pepe.jpg/960px-Cacio_e_pepe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Shabu-shabu"
+     "text": "Cacio e pepe"
     }
    ]
   },
@@ -654,7 +639,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Shabu-shabu (Japanese: しゃぶしゃぶ, romanized: shabushabu) is a Japanese nabemono hotpot dish of thinly sliced meat and vegetables boiled in water and served with dipping sauces. The term is onomatopoeic, derived from the sound – \"swish swish\" – emitted when the ingredients are stirred in the cooking pot. The food is cooked piece by piece by the diner at the table.  Shabu-shabu is generally more savory and less sweet than sukiyaki, another hot pot dish."
+     "text": "Cacio e pepe (Italian: [ˈkaːtʃo e‿pˈpeːpe]) is a pasta dish typical of Lazio, Italy. It contains grated pecorino romano and black pepper with tonnarelli or spaghetti. Achieving a smooth and creamy texture during preparation requires special attention, as the cheese is prone to becoming lumpy."
     }
    ]
   },
@@ -662,7 +647,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "https://en.wikipedia.org/wiki/Shabu-shabu  (Wikipedia, CC BY-SA)"
+     "text": "https://en.wikipedia.org/wiki/Cacio_e_pepe  (Wikipedia, CC BY-SA)"
     }
    ]
   }
