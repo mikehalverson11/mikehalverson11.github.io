@@ -1,11 +1,30 @@
 {
- "generated": "2026-12-19T04:39:37-05:00",
+ "generated": "2026-12-20T04:45:33-05:00",
  "blocks": [
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Daily digest for Saturday, December 19, 2026"
+     "text": "Daily digest for Sunday, December 20, 2026"
+    }
+   ]
+  },
+  {
+   "type": "divider"
+  },
+  {
+   "type": "heading",
+   "parts": [
+    {
+     "text": "Today's reminders"
+    }
+   ]
+  },
+  {
+   "type": "todo",
+   "parts": [
+    {
+     "text": "Set Fantasy Football Lineup"
     }
    ]
   },
@@ -24,7 +43,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Now: 28F (feels 22F), Overcast"
+     "text": "Now: 33F (feels 24F), Overcast"
     }
    ]
   },
@@ -32,7 +51,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Today: Overcast, high 33F / low 28F, 20% chance of precipitation, wind up to 14 mph"
+     "text": "Today: Light drizzle, high 42F / low 32F, 16% chance of precipitation, wind up to 16 mph"
     }
    ]
   },
@@ -51,7 +70,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "[NBA] Sacramento Kings 123 @ New Orleans Pelicans 112  (Final)"
+     "text": "[NHL] San Jose Sharks 2 @ Vancouver Canucks 1  (Final)"
     }
    ]
   },
@@ -60,14 +79,6 @@
    "parts": [
     {
      "text": "Coming up"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NHL] San Jose Sharks at Vancouver Canucks  - Sat Dec 19, 10:00 PM"
     }
    ]
   },
@@ -108,6 +119,22 @@
    "parts": [
     {
      "text": "[NHL] Vegas Golden Knights at San Jose Sharks  - Sat Dec 26, 10:00 PM"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NFL] San Francisco 49ers at Kansas City Chiefs  - Sun Dec 27, 04:25 PM"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NBA] Utah Jazz at Sacramento Kings  - Sun Dec 27, 06:00 PM"
     }
    ]
   },
@@ -193,7 +220,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1932: BBC World Service begins broadcasting as the BBC Empire Service."
+     "text": "1984: The Summit Tunnel fire, one of the largest transportation tunnel fires in history, burns after a freight train carrying over one million liters of gasoline derails near the town of Todmorden, England, in the Pennines."
     }
    ]
   },
@@ -201,7 +228,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1940: Risto Ryti, the Prime Minister of Finland,  is elected President of the Republic of Finland in a presidential election, which is exceptionally held by the 1937 electoral college."
+     "text": "1995: American Airlines Flight 965, a Boeing 757, crashes into a mountain 50 km north of Cali, Colombia, killing 159 of the 163 people on board."
     }
    ]
   },
@@ -209,7 +236,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1961: India annexes Daman and Diu, part of Portuguese India."
+     "text": "2007: Elizabeth II becomes the oldest monarch in the history of the United Kingdom, surpassing Queen Victoria, who lived for 81 years and 243 days."
     }
    ]
   },
@@ -303,11 +330,11 @@
      "text": "Chapo Trap House: "
     },
     {
-     "text": "1098 - Doomoid (12/17/26)",
-     "url": "https://www.patreon.com/chapotraphouse/posts/1098-doomoid-12-178606608"
+     "text": "MM55 - Sports!",
+     "url": "https://www.patreon.com/chapotraphouse/posts/mm55-sports-178773287"
     },
     {
-     "text": "  (Thu Dec 17, 72 min)"
+     "text": "  (Sat Dec 19, 105 min)"
     }
    ]
   },
@@ -334,6 +361,36 @@
    "parts": [
     {
      "text": "New newsletter posts"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Zach Lowe: "
+    },
+    {
+     "text": "The Most Depressing Game of the NBA Season",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261219214053.3.6043a6e00d05570f%40mg-d1.substack.com%3E"
+    },
+    {
+     "text": "  (Sat Dec 19) - View this post on the web at Some people spend their Saturday mornings eating brunch or doing the laundry. Me? I wake up, brew coffee, and dive into the fourth ..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Esther Rosenfield from Rodent Reflections: "
+    },
+    {
+     "text": "“With Prose, Everything Can Be Slippery”: Perry Ruhland on ‘Invisible Graves’",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261219182743.3.fb302e2b37781db7%40mg-d1.substack.com%3E"
+    },
+    {
+     "text": "  (Sat Dec 19) - View this post on the web at Writer and filmmaker Perry Ruhland garnered attention at the beginning of the decade for his outstanding short film Sungazer, which..."
     }
    ]
   },
@@ -443,36 +500,6 @@
    ]
   },
   {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Garbage Day: "
-    },
-    {
-     "text": "OpenAI wants to move your mouse for you",
-     "url": "https://elink835.www.garbageday.email/ss/c/u001.Qr6Ovh5taOidqUa5P-dRpe1McpL1EdNErS546cDbqU37ftsM8JDIuGiBqIZ4iPJDQRQtKCaiaOKHvAkICHdz_hKd2VjOU8T4i62fPuU6-f-YWzoUGElQgubIwcQVfEWCD222M9hedqoQ15_TfCAqYayk3ezNDVIOMvA-c6m0FyzTvXSWaro5jAtEUrHrw3a8iaQZtAYL_Ak_kE09OvZNfFlzLOsbSlpbJFlJfosdkCws1XbVxOKJaQe5IUMP9ghM0YNorbnBhVt5jCe6QsFKceKo5JAfAI37_YHu4Ip9sIn7PtjrJpuFzKHtGFqMJtjnGuL64x8i6TzfzmVNfxGQy6WfWDu1Q4TZvrppp4-XP8LcMnavyNdgC5RaNgYXG1_YiSclqm-jqlWcbYchbvWxIf-Teakp9zJvgFdaz65QQGQVMgYiQ0dMYQQUkbY2FesQeA12YkVBMVvFwtUFjZdEJLEFuHw1e9G4KMNVs9HhG4W7b9FK4zb5izyu-ZqJR8323JwUvAl8YDPawqTwSAVgpiQuD2SoRu3wGhypRQEpchIgiYYCCnJDzh0i9aa9MYiWfd-guVK4O3xVzgMcjfLpEhc6nWp_X9KERbdFN0V0tj4HriRp8J7_6Ddz5CyQc0uiLnO_f6ASFZ3XUGzg6qAsQgbUuh5deQVIOjHkEXCNYVI5hfX3bmHDcluzUP6ETVMZtnCBRf2297ykup_FPpETeUMAE1jC-8jVEd6vtQuWbPdpLGIRaQV9kLp_tXld11JPfgMxoufKVGyfDVkp3T_rZgzLWNAq1O1IV9xcPyP_Zto/4wm/osZONDfeRHqKT3EdbM2L2Q/h1/h001.uwRw7KVYyhKyap7uvWX8whSfPbPbQm-EGw4KIToCOlI"
-    },
-    {
-     "text": "  (Wed Dec 16) - View image: ( Caption: ---------- Our friends over at the _Search Engine_ podcast do quarterly check-ins with their community and we’ve been talking forever abo..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Derek Thompson: "
-    },
-    {
-     "text": "Who Killed the AI Trade?",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261216110202.3.554dff6f62fe21db%40mg-d0.substack.com%3E"
-    },
-    {
-     "text": "  (Wed Dec 16) - View this post on the web at For years, spending on artificial intelligence seemed to defy the laws of gravity. Faith in the technology’s future was so immense ..."
-    }
-   ]
-  },
-  {
    "type": "divider"
   },
   {
@@ -503,8 +530,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "pyotr krasnov's behind the thistle and vladimir sorokin's day ...",
-     "url": "https://www.jstor.org/stable/40651115"
+     "text": "Vladimir Sorokin's Discourses: A Companion",
+     "url": "https://www.jstor.org/stable/j.ctv1zjg8sv"
     }
    ]
   },
@@ -512,7 +539,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "jstor.org - \"Finally Vladimir Sorokin has written a very good book. It will show everyone how we should treat the enemies of Russia\" (Sokolov). At the center of the ..."
+     "text": "jstor.org - After his five-year long immersion in the Ice Trilogy, between 2000 and 2005, Vladimir Sorokin suddenly changed the main thematic vector of his fictional plots."
     }
    ]
   },
@@ -528,8 +555,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Telluria review: Political dystopia from a bravura Russian ...",
-     "url": "https://www.newscientist.com/article/2347170-telluria-review-political-dystopia-from-a-bravura-russian-writer/"
+     "text": "Vladimir Sorokin's Telluria Is a Dystopian Novel for Our ...",
+     "url": "https://jacobin.com/2022/08/vladimir-sorokin-telluria-dystopian-novel-book-review"
     }
    ]
   },
@@ -537,7 +564,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "newscientist.com - In Telluria, written in 2013 and set later this century, the patchwork of states that emerged from the empire are ruled, steampunk-style, by ..."
+     "text": "jacobin.com - In Russian novelist Vladimir Sorokin's Telluria, inhabitants of a war-ravaged Europe can find solace only by hammering nails made of a ..."
     }
    ]
   },
@@ -556,11 +583,11 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "A Heart So White by Javier Marías",
-     "url": "https://www.honest-broker.com/p/a-heart-so-white-by-javier-marias"
+     "text": "Jarvis Cocker: how Tom Wolfe’s The Electric Kool‑Aid Acid Test changed my life",
+     "url": "https://www.theguardian.com/books/2018/may/17/road-trip-how-tom-wolfes-acid-test-changed-the-way-we-see-the-world"
     },
     {
-     "text": "  (honest-broker.com)"
+     "text": "  (theguardian.com)"
     }
    ]
   },
@@ -568,23 +595,11 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "The University as Giant App | Los Angeles Review of Books",
-     "url": "https://lareviewofbooks.org/article/rule-world-education-power-stanford-tech-theo-baker/?fbclid=IwY2xjawSmwJ9leHRuA2FlbQIxMQBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEednxIvaw0ikdys7g5Y4G0VndetEJvcraYiO-rrrBFsXtj12-rwrpoBh1H3M0_aem_eF_gMo1oJLrEQM7cfBz38Q"
+     "text": "Please Let the Internet Die",
+     "url": "https://www.wired.com/story/let-the-internet-die/?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=i-went-to-a-zyn-exclusive-concert-in-nashville&_bhlid=61b32d2f2b789ef479ed2e2cbe29b74cbdab33f1"
     },
     {
-     "text": "  (lareviewofbooks.org)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Opinion | I Spent a Year Talking to Anthropic Employees. Here’s What They Believe.",
-     "url": "https://www.nytimes.com/2026/11/18/opinion/anthropic-ai-openai.html?unlocked_article_code=1.RVE.AUKz.AkiqfoAGG5ph&smid=url-share"
-    },
-    {
-     "text": "  (nytimes.com)"
+     "text": "  (wired.com)"
     }
    ]
   },
@@ -604,11 +619,23 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Food/media: eating, cooking, and provisioning in a digital world",
-     "url": "https://www.tandfonline.com/doi/epdf/10.1080/22041451.2018.1482075?needAccess=true"
+     "text": "Opinion | Editorial Observer; ‘The Shame’ That Lincoln Steffens Found Has Not Left Our Country (Published 2004)",
+     "url": "https://www.nytimes.com/2004/04/11/opinion/editorial-observer-shame-that-lincoln-steffens-found-has-not-left-our-country.html"
     },
     {
-     "text": "  (tandfonline.com)"
+     "text": "  (nytimes.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "The University as Giant App | Los Angeles Review of Books",
+     "url": "https://lareviewofbooks.org/article/rule-world-education-power-stanford-tech-theo-baker/?fbclid=IwY2xjawSmwJ9leHRuA2FlbQIxMQBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEednxIvaw0ikdys7g5Y4G0VndetEJvcraYiO-rrrBFsXtj12-rwrpoBh1H3M0_aem_eF_gMo1oJLrEQM7cfBz38Q"
+    },
+    {
+     "text": "  (lareviewofbooks.org)"
     }
    ]
   },
@@ -625,13 +652,13 @@
   },
   {
    "type": "image",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Cacio_e_pepe.jpg/960px-Cacio_e_pepe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Kugel-Yerushalmi03.jpg/960px-Kugel-Yerushalmi03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Cacio e pepe"
+     "text": "Yerushalmi Kugel"
     }
    ]
   },
@@ -639,7 +666,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Cacio e pepe (Italian: [ˈkaːtʃo e‿pˈpeːpe]) is a pasta dish typical of Lazio, Italy. It contains grated pecorino romano and black pepper with tonnarelli or spaghetti. Achieving a smooth and creamy texture during preparation requires special attention, as the cheese is prone to becoming lumpy."
+     "text": "Yerushalmi Kugel (Hebrew: קוגל ירושלמי, romanized: kūgel yerūshálmi), also known as Jerusalem kugel, is an Israeli kugel originating from the local Jewish community of Jerusalem in the 18th century. The dish is served on Shabbat and on Jewish holidays."
     }
    ]
   },
@@ -647,7 +674,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "https://en.wikipedia.org/wiki/Cacio_e_pepe  (Wikipedia, CC BY-SA)"
+     "text": "https://en.wikipedia.org/wiki/Yerushalmi_Kugel  (Wikipedia, CC BY-SA)"
     }
    ]
   }
