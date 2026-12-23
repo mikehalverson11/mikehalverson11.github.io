@@ -1,30 +1,11 @@
 {
- "generated": "2026-12-22T05:49:18-05:00",
+ "generated": "2026-12-23T05:57:02-05:00",
  "blocks": [
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Daily digest for Tuesday, December 22, 2026"
-    }
-   ]
-  },
-  {
-   "type": "divider"
-  },
-  {
-   "type": "heading",
-   "parts": [
-    {
-     "text": "Today's reminders"
-    }
-   ]
-  },
-  {
-   "type": "todo",
-   "parts": [
-    {
-     "text": "Fantasy Football Waivers Day"
+     "text": "Daily digest for Wednesday, December 23, 2026"
     }
    ]
   },
@@ -43,7 +24,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Now: 34F (feels 22F), Clear"
+     "text": "Now: 51F (feels 40F), Overcast"
     }
    ]
   },
@@ -51,7 +32,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Today: Overcast, high 51F / low 32F, 1% chance of precipitation, wind up to 17 mph"
+     "text": "Today: Heavy rain, high 58F / low 50F, 97% chance of precipitation, wind up to 23 mph"
     }
    ]
   },
@@ -70,7 +51,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "[NBA] Sacramento Kings 103 @ Orlando Magic 136  (Final)"
+     "text": "[NHL] San Jose Sharks 5 @ Seattle Kraken 2  (Final)"
     }
    ]
   },
@@ -79,14 +60,6 @@
    "parts": [
     {
      "text": "Coming up"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NHL] San Jose Sharks at Seattle Kraken  - Tue Dec 22, 09:40 PM"
     }
    ]
   },
@@ -161,7 +134,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "S&P 500 (SPY): 731.48  ▲ +4.09 (+0.56%)"
+     "text": "S&P 500 (SPY): 728.70  ▼ -2.78 (-0.38%)"
     }
    ]
   },
@@ -169,7 +142,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Nasdaq 100 (QQQ): 677.99  ▲ +0.09 (+0.01%)"
+     "text": "Nasdaq 100 (QQQ): 669.19  ▼ -8.80 (-1.30%)"
     }
    ]
   },
@@ -177,7 +150,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Dow (DIA): 497.38  ▲ +2.04 (+0.41%)"
+     "text": "Dow (DIA): 497.12  ▼ -0.26 (-0.05%)"
     }
    ]
   },
@@ -193,7 +166,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "AAPL: 342.01  ▲ +4.25 (+1.26%)"
+     "text": "AAPL: 341.54  ▼ -0.47 (-0.14%)"
     }
    ]
   },
@@ -201,7 +174,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "VOO: 672.50  ▲ +1.80 (+0.27%)"
+     "text": "VOO: 669.94  ▼ -2.56 (-0.38%)"
     }
    ]
   },
@@ -209,7 +182,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "NVDA: 141.44  ▲ +0.22 (+0.16%)"
+     "text": "NVDA: 134.93  ▼ -6.51 (-4.60%)"
     }
    ]
   },
@@ -228,7 +201,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1851: India's first freight train is operated in Roorkee, to transport material for the construction of the Ganges Canal."
+     "text": "1598: Arauco War: Governor of Chile Martín García Óñez de Loyola is killed in the Battle of Curalaba by Mapuches led by Pelantaru."
     }
    ]
   },
@@ -236,7 +209,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1937: The Lincoln Tunnel opens to traffic in New York City."
+     "text": "1913: The Federal Reserve Act is signed into law by President Woodrow Wilson, creating the Federal Reserve System."
     }
    ]
   },
@@ -244,7 +217,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "2012: Bashir Ahmad Bilour of Awami National Party and eight others are killed in a Pakistan Taliban bomber suicide attack in Dhaki Nalbandi area near Qissa Khwani Bazaar."
+     "text": "2003: An explosion at the PetroChina Chuandongbei natural gas field in Kai County, Chongqing, China, kills at least 234."
     }
    ]
   },
@@ -335,6 +308,21 @@
    "type": "bullet",
    "parts": [
     {
+     "text": "Chapo Trap House: "
+    },
+    {
+     "text": "1099 - The MAGAs Are Due on Murray Street feat. Andrew Hudson (12/22/26)",
+     "url": "https://www.patreon.com/chapotraphouse/posts/1099-magas-are-179073591"
+    },
+    {
+     "text": "  (Tue Dec 22, 75 min)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
      "text": "TrueAnon: "
     },
     {
@@ -343,21 +331,6 @@
     },
     {
      "text": "  (Mon Dec 21, 125 min)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Chapo Trap House: "
-    },
-    {
-     "text": "MM55 - Sports!",
-     "url": "https://www.patreon.com/chapotraphouse/posts/mm55-sports-178773287"
-    },
-    {
-     "text": "  (Sat Dec 19, 105 min)"
     }
    ]
   },
@@ -376,6 +349,51 @@
    "type": "bullet",
    "parts": [
     {
+     "text": "Neo-Passéism from ☆Neo-Passéism☆: "
+    },
+    {
+     "text": "♡THE WAYBACK MACHINE♡ by Daniel Falatko",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261222111811.3.9dcc1c91cc834dd8%40mg-d0.substack.com%3E"
+    },
+    {
+     "text": "  (Tue Dec 22) - View this post on the web at By Ryan Pitchford ALONE WE STAND, TOGETHER WE FALL APART “There is a huge difference between lazy writers who use amorality to pose..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Derek Thompson: "
+    },
+    {
+     "text": "The Greatest Story on Earth Is Missing a First Chapter",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261222110215.3.3c324a5825daee5b%40mg2.substack.com%3E"
+    },
+    {
+     "text": "  (Tue Dec 22) - View this post on the web at Hello, and thank you for reading! If you’ve been waiting to subscribe to this Substack, or if you’re looking to buy a gift for a fr..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Chasing Sundays: "
+    },
+    {
+     "text": "The 100 Best Albums of 2026",
+     "url": "https://www.elienis.com/r/8ee534c7?m=fdad0dc7-4c46-4aae-b5a2-b321e4ccfdb9"
+    },
+    {
+     "text": "  (Tue Dec 22) - Chasing Sundays [ The 100 Best Albums of 2026 [ By Eli Enis • 22 Dec 2026 View in browser [ View in browser [ Pretty self-explanatory, right? Thanks for subscri..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
      "text": "Discordia Review: "
     },
     {
@@ -384,36 +402,6 @@
     },
     {
      "text": "  (Mon Dec 21) - View this post on the web at Discordia does not, it turns out, hate everything. Every other week, we share work from an artist who has earned our respect and af..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Zach Lowe: "
-    },
-    {
-     "text": "The Most Depressing Game of the NBA Season",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261219214053.3.6043a6e00d05570f%40mg-d1.substack.com%3E"
-    },
-    {
-     "text": "  (Sat Dec 19) - View this post on the web at Some people spend their Saturday mornings eating brunch or doing the laundry. Me? I wake up, brew coffee, and dive into the fourth ..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Esther Rosenfield from Rodent Reflections: "
-    },
-    {
-     "text": "“With Prose, Everything Can Be Slippery”: Perry Ruhland on ‘Invisible Graves’",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261219182743.3.fb302e2b37781db7%40mg-d1.substack.com%3E"
-    },
-    {
-     "text": "  (Sat Dec 19) - View this post on the web at Writer and filmmaker Perry Ruhland garnered attention at the beginning of the decade for his outstanding short film Sungazer, which..."
     }
    ]
   },
@@ -473,8 +461,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Reviews - Telluria by Vladimir Sorokin",
-     "url": "https://app.thestorygraph.com/book_reviews/f5c60719-164c-4309-8615-670ac94aa913?page=2"
+     "text": "Vladimir Sorokin's “Telluria”: A Linguistic Battle Royale for ...",
+     "url": "https://wordswithoutborders.org/book-reviews/vladimir-sorokins-telluria-a-linguistic-battle-royale-for-the-new-middle-ages/"
     }
    ]
   },
@@ -482,7 +470,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "app.thestorygraph.com - Telluria is a fascinating, grotesque, dystopian look into a hypothetical Russian society after a shattering into multiple feudal states, each with their own ..."
+     "text": "wordswithoutborders.org - Only the total dissolution of the Russian State will silence its roar, says Sorokin. Thus Telluria, in which Russia is fractured into many ..."
     }
    ]
   },
@@ -501,23 +489,11 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Opinion | I Spent a Year Talking to Anthropic Employees. Here’s What They Believe.",
-     "url": "https://www.nytimes.com/2026/11/18/opinion/anthropic-ai-openai.html?unlocked_article_code=1.RVE.AUKz.AkiqfoAGG5ph&smid=url-share"
+     "text": "Food/media: eating, cooking, and provisioning in a digital world",
+     "url": "https://www.tandfonline.com/doi/epdf/10.1080/22041451.2018.1482075?needAccess=true"
     },
     {
-     "text": "  (nytimes.com)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Client Challenge",
-     "url": "https://www.jstor.org/stable/10.5406/amerlitereal.48.3.0251"
-    },
-    {
-     "text": "  (jstor.org)"
+     "text": "  (tandfonline.com)"
     }
    ]
   },
@@ -537,11 +513,11 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Why does everything feel so joyless? Welcome to the age of decadence without pleasure | Michèle Mendelssohn and Charlie Tyson",
-     "url": "https://www.theguardian.com/us-news/ng-interactive/2026/jul/26/age-of-decadence-pleasure-ai?fbclid=IwY2xjawTTTiRleHRuA2FlbQIxMQBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEeNZJ1-ExeKyH9MsWplKb7d43z-b7_8r3oVVpxE4OcJQVl9_S5hvsqcoYJAs8_aem_NQXrKnUrnIqv0Qq9jvLQUQ"
+     "text": "Client Challenge",
+     "url": "https://www.jstor.org/stable/2930378"
     },
     {
-     "text": "  (theguardian.com)"
+     "text": "  (jstor.org)"
     }
    ]
   },
@@ -549,11 +525,23 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Just a moment...",
-     "url": "https://journals.sagepub.com/doi/epub/10.1177/13675494211055733"
+     "text": "How to Survive the Death of the Internet",
+     "url": "https://www.youtube.com/live/B-ul3b0lz-o"
     },
     {
-     "text": "  (journals.sagepub.com)"
+     "text": "  (youtube.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Opinion | I Spent a Year Talking to Anthropic Employees. Here’s What They Believe.",
+     "url": "https://www.nytimes.com/2026/11/18/opinion/anthropic-ai-openai.html?unlocked_article_code=1.RVE.AUKz.AkiqfoAGG5ph&smid=url-share"
+    },
+    {
+     "text": "  (nytimes.com)"
     }
    ]
   },
@@ -570,13 +558,13 @@
   },
   {
    "type": "image",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Cookingsukiyaki.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Mote_Fak_Htope.jpg/960px-Mote_Fak_Htope.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Nabemono"
+     "text": "Mont phet htok"
     }
    ]
   },
@@ -584,7 +572,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Nabemono (鍋物, なべ物, nabe \"cooking pot\" + mono \"thing\"), or simply nabe, is a variety of Japanese hot pot dishes, also known as one-pot dishes and sometimes translated as \"things in a pot\"."
+     "text": "Mont phet htok (Burmese: မုန့်ဖက်ထုပ်; pronounced [mo̰ʊɴ pʰɛʔ tʰoʊʔ]), also known as htapana htok (Burmese: ဌာပနာထုပ်) in Upper Myanmar), is a traditional Burmese snack or mont.\nThe dish is a pyramidal rice dumpling filled with coconut meat, which is cooked in sugar or jaggery, and then steamed in banana leaves."
     }
    ]
   },
@@ -592,7 +580,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "https://en.wikipedia.org/wiki/Nabemono  (Wikipedia, CC BY-SA)"
+     "text": "https://en.wikipedia.org/wiki/Mont_phet_htok  (Wikipedia, CC BY-SA)"
     }
    ]
   }
