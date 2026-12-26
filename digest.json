@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-25T06:07:53-05:00",
+ "generated": "2026-12-26T05:38:44-05:00",
  "blocks": [
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Daily digest for Friday, December 25, 2026"
+     "text": "Daily digest for Saturday, December 26, 2026"
     }
    ]
   },
@@ -24,7 +24,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Now: 28F (feels 14F), Overcast"
+     "text": "Now: 32F (feels 21F), Clear"
     }
    ]
   },
@@ -32,7 +32,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Today: Overcast, high 32F / low 25F, 9% chance of precipitation, wind up to 21 mph"
+     "text": "Today: Overcast, high 48F / low 31F, 11% chance of precipitation, wind up to 16 mph"
     }
    ]
   },
@@ -128,6 +128,22 @@
    ]
   },
   {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NHL] Toronto Maple Leafs at San Jose Sharks  - Sat Jan 02, 07:00 PM"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NBA] Sacramento Kings at Phoenix Suns  - Sat Jan 02, 09:00 PM"
+    }
+   ]
+  },
+  {
    "type": "divider"
   },
   {
@@ -209,7 +225,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "36: Forces of Emperor Guangwu of the Eastern Han, under the command of Wu Han, conquer the separatist Chengjia empire, reuniting China."
+     "text": "1806: Battles of Pultusk and Golymin: Russian forces hold French forces under Napoleon."
     }
    ]
   },
@@ -217,7 +233,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1914: World War I: A series of unofficial truces occur across the Western Front to celebrate Christmas."
+     "text": "1968: Pan Am Flight 799 crashes during takeoff from Elmendorf Air Force Base, killing three."
     }
    ]
   },
@@ -225,7 +241,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "2019: Twenty people are killed and thousands are left homeless by Typhoon Phanfone in the Philippines."
+     "text": "2013: An Irkut-Avia Antonov An-12 crashes on approach to Irkutsk Northwest Airport, killing all nine people on board."
     }
    ]
   },
@@ -335,6 +351,21 @@
    "parts": [
     {
      "text": "New newsletter posts"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Chris Arnade Walks the World: "
+    },
+    {
+     "text": "Various Thoughts from a Christmas Eve McDonald’s",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261225203843.3.b3ffe2b36d28b42c%40mg-d0.substack.com%3E"
+    },
+    {
+     "text": "  (Fri Dec 25) - View this post on the web at (This post is three unrelated essays because I couldn’t make up my mind what to write about. Enjoy, and have a wonderful holiday!) ..."
     }
    ]
   },
@@ -459,21 +490,6 @@
    ]
   },
   {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Neo-Passéism from ☆Neo-Passéism☆: "
-    },
-    {
-     "text": "♡THE WAYBACK MACHINE♡ by Daniel Falatko",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261222111811.3.9dcc1c91cc834dd8%40mg-d0.substack.com%3E"
-    },
-    {
-     "text": "  (Tue Dec 22) - View this post on the web at By Ryan Pitchford ALONE WE STAND, TOGETHER WE FALL APART “There is a huge difference between lazy writers who use amorality to pose..."
-    }
-   ]
-  },
-  {
    "type": "divider"
   },
   {
@@ -529,8 +545,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Vladimir Sorokin's Telluria Is a Dystopian Novel for Our ...",
-     "url": "https://jacobin.com/2022/08/vladimir-sorokin-telluria-dystopian-novel-book-review"
+     "text": "Telluria review: Political dystopia from a bravura Russian ...",
+     "url": "https://www.newscientist.com/article/2347170-telluria-review-political-dystopia-from-a-bravura-russian-writer/"
     }
    ]
   },
@@ -538,7 +554,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "jacobin.com - In Russian novelist Vladimir Sorokin's Telluria, inhabitants of a war-ravaged Europe can find solace only by hammering nails made of a ..."
+     "text": "newscientist.com - In Telluria, written in 2013 and set later this century, the patchwork of states that emerged from the empire are ruled, steampunk-style, by ..."
     }
    ]
   },
@@ -557,11 +573,47 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Just a moment...",
-     "url": "https://utppublishing.com/doi/10.3138/9781487523718.006"
+     "text": "Opinion | I Spent a Year Talking to Anthropic Employees. Here’s What They Believe.",
+     "url": "https://www.nytimes.com/2026/11/18/opinion/anthropic-ai-openai.html?unlocked_article_code=1.RVE.AUKz.AkiqfoAGG5ph&smid=url-share"
     },
     {
-     "text": "  (utppublishing.com)"
+     "text": "  (nytimes.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "The Internet Broke Our Taste. Will A.I. Destroy It for Good?",
+     "url": "https://www.nytimes.com/2026/11/20/magazine/ai-slop-taste-aesthetic-silicon-valley.html?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=the-far-right-kids-aren-t-alright&_bhlid=043550090d41027cd3d527a7faa816e8cbdbe9da"
+    },
+    {
+     "text": "  (nytimes.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Please Let the Internet Die",
+     "url": "https://www.wired.com/story/let-the-internet-die/?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=i-went-to-a-zyn-exclusive-concert-in-nashville&_bhlid=61b32d2f2b789ef479ed2e2cbe29b74cbdab33f1"
+    },
+    {
+     "text": "  (wired.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Jarvis Cocker: how Tom Wolfe’s The Electric Kool‑Aid Acid Test changed my life",
+     "url": "https://www.theguardian.com/books/2018/may/17/road-trip-how-tom-wolfes-acid-test-changed-the-way-we-see-the-world"
+    },
+    {
+     "text": "  (theguardian.com)"
     }
    ]
   },
@@ -578,42 +630,6 @@
    ]
   },
   {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Food/media: eating, cooking, and provisioning in a digital world",
-     "url": "https://www.tandfonline.com/doi/epdf/10.1080/22041451.2018.1482075?needAccess=true"
-    },
-    {
-     "text": "  (tandfonline.com)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "A Heart So White by Javier Marías",
-     "url": "https://www.honest-broker.com/p/a-heart-so-white-by-javier-marias"
-    },
-    {
-     "text": "  (honest-broker.com)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Opinion | I Spent a Year Talking to Anthropic Employees. Here’s What They Believe.",
-     "url": "https://www.nytimes.com/2026/11/18/opinion/anthropic-ai-openai.html?unlocked_article_code=1.RVE.AUKz.AkiqfoAGG5ph&smid=url-share"
-    },
-    {
-     "text": "  (nytimes.com)"
-    }
-   ]
-  },
-  {
    "type": "divider"
   },
   {
@@ -626,13 +642,13 @@
   },
   {
    "type": "image",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Ukadiche_Modak_%28Rice%29.jpg/960px-Ukadiche_Modak_%28Rice%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Crossing_the_Bridge_Rice_Noodles_full_ingredients_in_Mengzi_%2820200126132053%29.jpg/960px-Crossing_the_Bridge_Rice_Noodles_full_ingredients_in_Mengzi_%2820200126132053%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Modak"
+     "text": "Crossing-the-bridge noodles"
     }
    ]
   },
@@ -640,7 +656,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Modak (Marathi: मोदक), modakam (Sanskrit: मोदकम्), kolukattai or modaka (Kannada: ಮೋದಕ), also referred to as jilledukayalu in Telugu (జిల్లేడుకాయలు) is an Indian sweet dish popular in many Indian states and cultures. According to Hindu and Buddhist beliefs, it is one of the favourite dishes of Ganesha and the Buddha and is therefore used in prayers. The sweet filling inside a modak consists of freshly grated coconut and jaggery, while the outer soft shell is made from rice flour or wheat flour mixed with khowa or maida flour.\nThere are two distinct varieties of Modak, fried and steamed."
+     "text": "Crossing-the-bridge noodles is a rice noodle soup that originates from Yunnan province of China. It is one of the best-known dishes in Yunnan cuisine."
     }
    ]
   },
@@ -648,7 +664,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "https://en.wikipedia.org/wiki/Modak  (Wikipedia, CC BY-SA)"
+     "text": "https://en.wikipedia.org/wiki/Crossing-the-bridge_noodles  (Wikipedia, CC BY-SA)"
     }
    ]
   }
