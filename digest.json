@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-27T05:44:04-05:00",
+ "generated": "2026-12-28T07:30:17-05:00",
  "blocks": [
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Daily digest for Sunday, December 27, 2026"
+     "text": "Daily digest for Monday, December 28, 2026"
     }
    ]
   },
@@ -24,7 +24,7 @@
    "type": "todo",
    "parts": [
     {
-     "text": "Set Fantasy Football Lineup"
+     "text": "Set Fantasy Basketball Lineup"
     }
    ]
   },
@@ -43,7 +43,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Now: 33F (feels 25F), Overcast"
+     "text": "Now: 38F (feels 31F), Overcast"
     }
    ]
   },
@@ -51,7 +51,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Today: Overcast, high 46F / low 33F, 18% chance of precipitation, wind up to 10 mph"
+     "text": "Today: Fog, high 40F / low 32F, 8% chance of precipitation, wind up to 14 mph"
     }
    ]
   },
@@ -70,7 +70,15 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "[NHL] Vegas Golden Knights 3 @ San Jose Sharks 4  (Final/SO)"
+     "text": "[NBA] Utah Jazz 122 @ Sacramento Kings 117  (Final)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NFL] San Francisco 49ers 9 @ Kansas City Chiefs 20  (Final)"
     }
    ]
   },
@@ -79,22 +87,6 @@
    "parts": [
     {
      "text": "Coming up"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NFL] San Francisco 49ers at Kansas City Chiefs  - Sun Dec 27, 04:25 PM"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NBA] Utah Jazz at Sacramento Kings  - Sun Dec 27, 06:00 PM"
     }
    ]
   },
@@ -167,6 +159,14 @@
    "parts": [
     {
      "text": "[NBA] Sacramento Kings at Oklahoma City Thunder  - Sun Jan 03, 08:00 PM"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NHL] New Jersey Devils at San Jose Sharks  - Mon Jan 04, 10:00 PM"
     }
    ]
   },
@@ -252,7 +252,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1814: War of 1812: The destruction of the schooner USS Carolina brings to an end Commodore Daniel Patterson's makeshift fleet, which fought a series of delaying actions that contributed to Andrew Jackson's victory at the Battle of New Orleans."
+     "text": "1065: Edward the Confessor's Romanesque monastic church at Westminster Abbey is consecrated."
     }
    ]
   },
@@ -260,7 +260,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1991: Scandinavian Airlines System Flight 751 crashes in Gottröra in the Norrtälje Municipality in Sweden, injuring 92."
+     "text": "1308: The reign of Emperor Hanazono of Japan begins."
     }
    ]
   },
@@ -268,7 +268,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "2007: Former Pakistani prime minister Benazir Bhutto is assassinated in a shooting incident."
+     "text": "2017: The 2017–2018 Iranian protests begin in Mashhad over economic grievances before spreading across Iran."
     }
    ]
   },
@@ -306,52 +306,14 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Pablo Torre Finds Out: "
+     "text": "Doomscroll: "
     },
     {
-     "text": "We Blind Smell-Tested the Best (and Worst) Celebrity and Athlete Fragrances (PTFO Vault)",
-     "url": "https://shows.acast.com/pablo-torre-finds-out/episodes/we-blind-smell-tested-the-best-and-worst-celebrity-and-athle"
+     "text": "DS 62: Ryan Grim",
+     "url": "https://www.patreon.com/joshuacitarella/posts/ds-62-ryan-grim-179109163"
     },
     {
-     "text": "  (Fri Dec 25, 50 min)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Ones and Tooze: "
-    },
-    {
-     "text": "The Economics of Christmas",
-     "url": "https://mgln.ai/e/211/traffic.megaphone.fm/FGP8545646647.mp3"
-    },
-    {
-     "text": "  (Thu Dec 24, 30 min)"
-    }
-   ]
-  },
-  {
-   "type": "paragraph",
-   "parts": [
-    {
-     "text": "Members-only (Patreon / private feeds)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Chapo Trap House: "
-    },
-    {
-     "text": "1100 - Jocko Homo feat. Bryan Quinby (12/24/26)",
-     "url": "https://www.patreon.com/chapotraphouse/posts/1100-jocko-homo-178994640"
-    },
-    {
-     "text": "  (Thu Dec 24, 97 min)"
+     "text": "  (Mon Dec 28, 80 min)"
     }
    ]
   },
@@ -378,66 +340,6 @@
     },
     {
      "text": "  (Fri Dec 25) - View this post on the web at (This post is three unrelated essays because I couldn’t make up my mind what to write about. Enjoy, and have a wonderful holiday!) ..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Ettingermentum from Ettingermentum Newsletter: "
-    },
-    {
-     "text": "The Art of Losing: Cindy Hyde-Smith",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261225030709.3.4a0ffb04af492978%40mg-d0.substack.com%3E"
-    },
-    {
-     "text": "  (Thu Dec 24) - View this post on the web at Have you ever heard of the phrase “Portillo moment”? Unless you’re a politically engaged Briton over the age of 40, you very likely..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Andrew Sacher's Unhappy Place: "
-    },
-    {
-     "text": "25 best Christmas “rock” songs",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261224193911.3.eb6a1b1d0c3ab481%40mg2.substack.com%3E"
-    },
-    {
-     "text": "  (Thu Dec 24) - View this post on the web at Merry Christmas! I don’t know about you, but I love Christmas music. I have a Christmas playlist that I look forward to listening a..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Esther Rosenfield from Rodent Reflections: "
-    },
-    {
-     "text": "“Dune Part Three” Review",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261224190557.3.ec79244bd5792bbc%40mg-d1.substack.com%3E"
-    },
-    {
-     "text": "  (Thu Dec 24) - View this post on the web at Frank Herbert’s Dune is what you’d call—in praise or otherwise—a Rich Text. The novel and its immediate sequel-epilogue Dune Messia..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Sam Kriss from Numb at the Lodge: "
-    },
-    {
-     "text": "Numb in Central Asia, part 5: To signify the slaughter of the gods",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261224124903.3.1a28894eccccd2ac%40mg-d1.substack.com%3E"
-    },
-    {
-     "text": "  (Thu Dec 24) - View this post on the web at Once again, Numb at the Lodge is on holiday. Paid subscribers can join us in a brain-melting tourist odyssey across the past and fu..."
     }
    ]
   },
@@ -472,8 +374,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "pyotr krasnov's behind the thistle and vladimir sorokin's day ...",
-     "url": "https://www.jstor.org/stable/40651115"
+     "text": "Contemporary Conservative - Dystopias",
+     "url": "https://www.jstor.org/stable/43919637"
     }
    ]
   },
@@ -481,7 +383,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "jstor.org - \"Finally Vladimir Sorokin has written a very good book. It will show everyone how we should treat the enemies of Russia\" (Sokolov). At the center of the ..."
+     "text": "jstor.org - 9Tatiana Filimonova, \"Chinese Russia: Imperial Consciousness in Vladimir Sorokin's Writing,\" Re ... Now, however, this utopia will be achieved in the new Russia."
     }
    ]
   },
@@ -497,8 +399,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Telluria by Vladimir Sorokin book review | The TLS",
-     "url": "https://www.the-tls.com/literature/fiction/telluria-vladimir-sorokin-book-review-victoria-nelson"
+     "text": "Vladimir Sorokin's 'Telluria' Is a Dystopian Novel for Our ...",
+     "url": "https://livewire.thewire.in/livewire/vladimir-sorokins-telluria-is-a-dystopian-novel-for-our-dangerous-times/"
     }
    ]
   },
@@ -506,7 +408,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "the-tls.com - Day of the Oprichnik juxtaposes the salacious morale-building group sex of the tsar's palace guard with vivid accounts of rape and murder. Telluria also has its ..."
+     "text": "livewire.thewire.in - Moving from Sorokin's usual focus of Russia (Soviet and post-Soviet), Telluria turns its attention to Europe, Asia, and the Middle East. The ..."
     }
    ]
   },
@@ -525,35 +427,11 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Just a moment...",
-     "url": "https://utppublishing.com/doi/10.3138/9781487523718.006"
+     "text": "Food/media: eating, cooking, and provisioning in a digital world",
+     "url": "https://www.tandfonline.com/doi/epdf/10.1080/22041451.2018.1482075?needAccess=true"
     },
     {
-     "text": "  (utppublishing.com)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Jarvis Cocker: how Tom Wolfe’s The Electric Kool‑Aid Acid Test changed my life",
-     "url": "https://www.theguardian.com/books/2018/may/17/road-trip-how-tom-wolfes-acid-test-changed-the-way-we-see-the-world"
-    },
-    {
-     "text": "  (theguardian.com)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "The Internet Broke Our Taste. Will A.I. Destroy It for Good?",
-     "url": "https://www.nytimes.com/2026/11/20/magazine/ai-slop-taste-aesthetic-silicon-valley.html?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=the-far-right-kids-aren-t-alright&_bhlid=043550090d41027cd3d527a7faa816e8cbdbe9da"
-    },
-    {
-     "text": "  (nytimes.com)"
+     "text": "  (tandfonline.com)"
     }
    ]
   },
@@ -573,11 +451,35 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "How to Survive the Death of the Internet",
-     "url": "https://www.youtube.com/live/B-ul3b0lz-o"
+     "text": "The University as Giant App | Los Angeles Review of Books",
+     "url": "https://lareviewofbooks.org/article/rule-world-education-power-stanford-tech-theo-baker/?fbclid=IwY2xjawSmwJ9leHRuA2FlbQIxMQBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEednxIvaw0ikdys7g5Y4G0VndetEJvcraYiO-rrrBFsXtj12-rwrpoBh1H3M0_aem_eF_gMo1oJLrEQM7cfBz38Q"
     },
     {
-     "text": "  (youtube.com)"
+     "text": "  (lareviewofbooks.org)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Jarvis Cocker: how Tom Wolfe’s The Electric Kool‑Aid Acid Test changed my life",
+     "url": "https://www.theguardian.com/books/2018/may/17/road-trip-how-tom-wolfes-acid-test-changed-the-way-we-see-the-world"
+    },
+    {
+     "text": "  (theguardian.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Just a moment...",
+     "url": "https://journals.sagepub.com/doi/epub/10.1177/13675494211055733"
+    },
+    {
+     "text": "  (journals.sagepub.com)"
     }
    ]
   },
@@ -594,13 +496,13 @@
   },
   {
    "type": "image",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Chicken_Noodle_Soup.jpg/960px-Chicken_Noodle_Soup.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Spaghetti_and_meatballs_1.jpg/960px-Spaghetti_and_meatballs_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Chicken soup"
+     "text": "Spaghetti and meatballs"
     }
    ]
   },
@@ -608,7 +510,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Chicken soup is a soup made from chicken, simmered in water, usually with various other ingredients. The classic chicken soup consists of a clear chicken broth, often with pieces of chicken or vegetables; common additions are pasta, noodles, dumplings, carrots, potatoes, or grains such as rice and barley. Chicken soup is commonly considered a comfort food."
+     "text": "Spaghetti and meatballs is an Italian-American pasta dish made with spaghetti, tomato sauce and meatballs, often topped with grated parmesan cheese and ground black pepper. Inspired by similar dishes from southern Italy, the modern version was developed by Italian immigrants in New York City. It grew in popularity during the first half of the 20th century and is today considered a classic in Italian-American cuisine."
     }
    ]
   },
@@ -616,7 +518,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "https://en.wikipedia.org/wiki/Chicken_soup  (Wikipedia, CC BY-SA)"
+     "text": "https://en.wikipedia.org/wiki/Spaghetti_and_meatballs  (Wikipedia, CC BY-SA)"
     }
    ]
   }
