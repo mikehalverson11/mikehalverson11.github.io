@@ -1,30 +1,11 @@
 {
- "generated": "2026-12-29T06:42:49-05:00",
+ "generated": "2026-12-30T06:17:05-05:00",
  "blocks": [
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Daily digest for Tuesday, December 29, 2026"
-    }
-   ]
-  },
-  {
-   "type": "divider"
-  },
-  {
-   "type": "heading",
-   "parts": [
-    {
-     "text": "Today's reminders"
-    }
-   ]
-  },
-  {
-   "type": "todo",
-   "parts": [
-    {
-     "text": "Fantasy Football Waivers Day"
+     "text": "Daily digest for Wednesday, December 30, 2026"
     }
    ]
   },
@@ -43,7 +24,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Now: 32F (feels 24F), Partly cloudy"
+     "text": "Now: 31F (feels 24F), Clear"
     }
    ]
   },
@@ -51,7 +32,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Today: Overcast, high 39F / low 31F, 1% chance of precipitation, wind up to 12 mph"
+     "text": "Today: Overcast, high 37F / low 29F, 1% chance of precipitation, wind up to 10 mph"
     }
    ]
   },
@@ -70,7 +51,15 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "[NHL] San Jose Sharks 5 @ Winnipeg Jets 0  (Final)"
+     "text": "[NBA] Philadelphia 76ers 128 @ Sacramento Kings 85  (Final)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NHL] San Jose Sharks 1 @ Calgary Flames 5  (Final)"
     }
    ]
   },
@@ -79,22 +68,6 @@
    "parts": [
     {
      "text": "Coming up"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NHL] San Jose Sharks at Calgary Flames  - Tue Dec 29, 08:00 PM"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NBA] Philadelphia 76ers at Sacramento Kings  - Tue Dec 29, 10:00 PM"
     }
    ]
   },
@@ -163,6 +136,14 @@
    ]
   },
   {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NHL] Dallas Stars at San Jose Sharks  - Wed Jan 06, 10:00 PM"
+    }
+   ]
+  },
+  {
    "type": "divider"
   },
   {
@@ -177,7 +158,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "S&P 500 (SPY): 738.58  ▼ -1.65 (-0.22%)"
+     "text": "S&P 500 (SPY): 736.27  ▼ -2.31 (-0.31%)"
     }
    ]
   },
@@ -185,7 +166,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Nasdaq 100 (QQQ): 678.67  ▼ -2.17 (-0.32%)"
+     "text": "Nasdaq 100 (QQQ): 674.72  ▼ -3.95 (-0.58%)"
     }
    ]
   },
@@ -193,7 +174,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Dow (DIA): 504.08  ▼ -0.45 (-0.09%)"
+     "text": "Dow (DIA): 503.80  ▼ -0.28 (-0.06%)"
     }
    ]
   },
@@ -209,7 +190,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "AAPL: 343.76  ▼ -1.91 (-0.55%)"
+     "text": "AAPL: 343.40  ▼ -0.36 (-0.10%)"
     }
    ]
   },
@@ -217,7 +198,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "VOO: 679.22  ▼ -1.46 (-0.21%)"
+     "text": "VOO: 676.87  ▼ -2.35 (-0.35%)"
     }
    ]
   },
@@ -225,7 +206,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "NVDA: 141.85  ▲ +0.02 (+0.01%)"
+     "text": "NVDA: 140.11  ▼ -1.74 (-1.23%)"
     }
    ]
   },
@@ -244,7 +225,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1835: The Treaty of New Echota is signed, ceding all the lands of the Cherokee east of the Mississippi River to the United States."
+     "text": "1943: Subhas Chandra Bose raises the flag of Indian independence at Port Blair."
     }
    ]
   },
@@ -252,7 +233,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1913: Cecil B. DeMille starts filming Hollywood's first feature film, The Squaw Man."
+     "text": "2006: Former president of Iraq Saddam Hussein is executed."
     }
    ]
   },
@@ -260,7 +241,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1934: Japan renounces the Washington Naval Treaty of 1922 and the London Naval Treaty of 1930."
+     "text": "2009: A segment of the Lanzhou–Zhengzhou–Changsha pipeline ruptures in Shaanxi, China, and approximately 150,000 L (40,000 US gal) of diesel oil flows down the Wei River before finally reaching the Yellow River."
     }
    ]
   },
@@ -298,6 +279,21 @@
    "type": "bullet",
    "parts": [
     {
+     "text": "The Zach Lowe Show: "
+    },
+    {
+     "text": "Emergency Pod! Anthony Davis Traded to Golden State, Draymond to the Wizards!",
+     "url": "https://pdst.fm/e/traffic.megaphone.fm/GLT9529454762.mp3"
+    },
+    {
+     "text": "  (Tue Dec 29, 40 min)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
      "text": "Pablo Torre Finds Out: "
     },
     {
@@ -306,21 +302,6 @@
     },
     {
      "text": "  (Tue Dec 29, 39 min)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "The Zach Lowe Show: "
-    },
-    {
-     "text": "Knicks Extend KAT. Nuggets Finding Their Spark and Unsung Heroes/Villains  of the NBA.",
-     "url": "https://pdst.fm/e/traffic.megaphone.fm/GLT9162129874.mp3"
-    },
-    {
-     "text": "  (Mon Dec 28, 89 min)"
     }
    ]
   },
@@ -347,6 +328,36 @@
    "parts": [
     {
      "text": "New newsletter posts"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Discordia Review: "
+    },
+    {
+     "text": "Our favourite small press releases of 2026",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261229122232.3.79f49314d2cd3f68%40mg-d0.substack.com%3E"
+    },
+    {
+     "text": "  (Tue Dec 29) - View this post on the web at What Discordia presently “is” can mostly be attributed to a vision I had after huffing 2C-B out of a nasal spray canister at a DIY ..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Derek Thompson: "
+    },
+    {
+     "text": "Your Brain Is Hiding Something From You",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261229110224.3.07965c2089dc2b7e%40mg-d1.substack.com%3E"
+    },
+    {
+     "text": "  (Tue Dec 29) - View this post on the web at Hello, and thank you for reading! If you’ve been waiting to subscribe to this Substack, or if you’re looking to buy a gift for a fr..."
     }
    ]
   },
@@ -411,8 +422,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Contemporary Conservative - Dystopias",
-     "url": "https://www.jstor.org/stable/43919637"
+     "text": "Vladimir Sorokin's Discourses: A Companion",
+     "url": "https://www.jstor.org/stable/j.ctv1zjg8sv"
     }
    ]
   },
@@ -420,7 +431,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "jstor.org - 9Tatiana Filimonova, \"Chinese Russia: Imperial Consciousness in Vladimir Sorokin's Writing,\" Re ... Now, however, this utopia will be achieved in the new Russia."
+     "text": "jstor.org - After his five-year long immersion in the Ice Trilogy, between 2000 and 2005, Vladimir Sorokin suddenly changed the main thematic vector of his fictional plots."
     }
    ]
   },
@@ -436,8 +447,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Vladimir Sorokin's Telluria Is a Dystopian Novel for Our ...",
-     "url": "https://jacobin.com/2022/08/vladimir-sorokin-telluria-dystopian-novel-book-review"
+     "text": "Vladimir Sorokin's 'Telluria' Is a Dystopian Novel for Our ...",
+     "url": "https://livewire.thewire.in/livewire/vladimir-sorokins-telluria-is-a-dystopian-novel-for-our-dangerous-times/"
     }
    ]
   },
@@ -445,7 +456,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "jacobin.com - In Russian novelist Vladimir Sorokin's Telluria, inhabitants of a war-ravaged Europe can find solace only by hammering nails made of a ..."
+     "text": "livewire.thewire.in - Moving from Sorokin's usual focus of Russia (Soviet and post-Soviet), Telluria turns its attention to Europe, Asia, and the Middle East. The ..."
     }
    ]
   },
@@ -457,6 +468,18 @@
    "parts": [
     {
      "text": "From your Are.na"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Client Challenge",
+     "url": "https://www.jstor.org/stable/2930378"
+    },
+    {
+     "text": "  (jstor.org)"
     }
    ]
   },
@@ -476,47 +499,35 @@
    "type": "bullet",
    "parts": [
     {
+     "text": "Food/media: eating, cooking, and provisioning in a digital world",
+     "url": "https://www.tandfonline.com/doi/epdf/10.1080/22041451.2018.1482075?needAccess=true"
+    },
+    {
+     "text": "  (tandfonline.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Please Let the Internet Die",
+     "url": "https://www.wired.com/story/let-the-internet-die/?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=i-went-to-a-zyn-exclusive-concert-in-nashville&_bhlid=61b32d2f2b789ef479ed2e2cbe29b74cbdab33f1"
+    },
+    {
+     "text": "  (wired.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
      "text": "Just a moment...",
-     "url": "https://journals.sagepub.com/doi/epub/10.1177/13675494211055733"
+     "url": "https://utppublishing.com/doi/10.3138/9781487523718.006"
     },
     {
-     "text": "  (journals.sagepub.com)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Opinion | I Spent a Year Talking to Anthropic Employees. Here’s What They Believe.",
-     "url": "https://www.nytimes.com/2026/11/18/opinion/anthropic-ai-openai.html?unlocked_article_code=1.RVE.AUKz.AkiqfoAGG5ph&smid=url-share"
-    },
-    {
-     "text": "  (nytimes.com)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Just a moment...",
-     "url": "https://www.researchgate.net/publication/356569424_'Good_food'_in_an_Instagram_age_Rethinking_hierarchies_of_culture_criticism_and_taste"
-    },
-    {
-     "text": "  (researchgate.net)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "The Internet Broke Our Taste. Will A.I. Destroy It for Good?",
-     "url": "https://www.nytimes.com/2026/11/20/magazine/ai-slop-taste-aesthetic-silicon-valley.html?utm_source=www.garbageday.email&utm_medium=newsletter&utm_campaign=the-far-right-kids-aren-t-alright&_bhlid=043550090d41027cd3d527a7faa816e8cbdbe9da"
-    },
-    {
-     "text": "  (nytimes.com)"
+     "text": "  (utppublishing.com)"
     }
    ]
   },
@@ -533,13 +544,13 @@
   },
   {
    "type": "image",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Pleah.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/The_Only_Original_Alfredo_Sauce_with_Butter_and_Parmesano-Reggiano_Cheese.png/960px-The_Only_Original_Alfredo_Sauce_with_Butter_and_Parmesano-Reggiano_Cheese.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Pleah sach ko"
+     "text": "Pastasciutta antifascista"
     }
    ]
   },
@@ -547,7 +558,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Pleah sach ko (Khmer: ភ្លាសាច់គោ) is a Cambodian ceviche consisting of thinly sliced raw beef cured in lime juice flavoured with palm sugar, lemongrass and garlic, mixed with shallots, bean sprouts, mint and Asian basil leaves in a dressing made out of prahok, fish sauce, lime juice, palm sugar, garlic and bird's eye chilli, and garnished with roasted peanuts.\nA salad, where the beef is marinated for a shorter time and seared is called nhoam sach ko."
+     "text": "Pastasciutta antifascista is a pasta dish seasoned with butter and parmesan consumed collectively in Italy to celebrate the fall of fascism in 1943."
     }
    ]
   },
@@ -555,7 +566,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "https://en.wikipedia.org/wiki/Pleah_sach_ko  (Wikipedia, CC BY-SA)"
+     "text": "https://en.wikipedia.org/wiki/Pastasciutta_antifascista  (Wikipedia, CC BY-SA)"
     }
    ]
   }
