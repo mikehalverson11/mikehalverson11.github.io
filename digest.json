@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-31T06:37:17-05:00",
+ "generated": "2027-01-01T06:52:34-05:00",
  "blocks": [
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Daily digest for Thursday, December 31, 2026"
+     "text": "Daily digest for Friday, January 01, 2027"
     }
    ]
   },
@@ -24,15 +24,7 @@
    "type": "todo",
    "parts": [
     {
-     "text": "Set Fantasy Football Lineup"
-    }
-   ]
-  },
-  {
-   "type": "todo",
-   "parts": [
-    {
-     "text": "Rec League Basketball"
+     "text": "Pay Rent"
     }
    ]
   },
@@ -51,7 +43,15 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Weather unavailable (429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=41.52&longitude=-81.56&current=temperature_2m%2Capparent_temperature%2Cweather_code&daily=weather_code%2Ctemperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_probability_max%2Cwind_speed_10m_max&temperature_unit=fahrenheit&wind_speed_unit=mph&timezone=America%2FNew_York&forecast_days=1)"
+     "text": "Now: 29F (feels 19F), Clear"
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "parts": [
+    {
+     "text": "Today: Light drizzle, high 40F / low 29F, 5% chance of precipitation, wind up to 12 mph"
     }
    ]
   },
@@ -67,10 +67,10 @@
    ]
   },
   {
-   "type": "paragraph",
+   "type": "bullet",
    "parts": [
     {
-     "text": "No games for your teams last night."
+     "text": "[NBA] Brooklyn Nets 129 @ Sacramento Kings 105  (Final)"
     }
    ]
   },
@@ -79,14 +79,6 @@
    "parts": [
     {
      "text": "Coming up"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NBA] Brooklyn Nets at Sacramento Kings  - Thu Dec 31, 06:00 PM"
     }
    ]
   },
@@ -163,6 +155,22 @@
    ]
   },
   {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NBA] New York Knicks at Sacramento Kings  - Fri Jan 08, 10:00 PM"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NHL] Washington Capitals at San Jose Sharks  - Fri Jan 08, 10:00 PM"
+    }
+   ]
+  },
+  {
    "type": "divider"
   },
   {
@@ -177,7 +185,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "S&P 500 (SPY): 729.61  ▼ -6.66 (-0.90%)"
+     "text": "S&P 500 (SPY): 723.41  ▼ -6.20 (-0.85%)"
     }
    ]
   },
@@ -185,7 +193,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Nasdaq 100 (QQQ): 669.63  ▼ -5.09 (-0.75%)"
+     "text": "Nasdaq 100 (QQQ): 662.52  ▼ -7.11 (-1.06%)"
     }
    ]
   },
@@ -193,7 +201,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Dow (DIA): 498.80  ▼ -5.00 (-0.99%)"
+     "text": "Dow (DIA): 494.26  ▼ -4.54 (-0.91%)"
     }
    ]
   },
@@ -209,7 +217,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "AAPL: 339.98  ▼ -3.42 (-1.00%)"
+     "text": "AAPL: 337.33  ▼ -2.65 (-0.78%)"
     }
    ]
   },
@@ -217,7 +225,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "VOO: 670.86  ▼ -6.01 (-0.89%)"
+     "text": "VOO: 665.01  ▼ -5.85 (-0.87%)"
     }
    ]
   },
@@ -225,7 +233,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "NVDA: 136.67  ▼ -3.44 (-2.46%)"
+     "text": "NVDA: 134.85  ▼ -1.82 (-1.33%)"
     }
    ]
   },
@@ -244,7 +252,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1994: The First Chechen War: The Russian Ground Forces begin a New Year's storming of Grozny."
+     "text": "1932: The United States Post Office Department issues a set of 12 stamps commemorating the 200th anniversary of George Washington's birth."
     }
    ]
   },
@@ -252,7 +260,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "2009: Both a blue moon and a lunar eclipse occur."
+     "text": "1959: Cuban Revolution: Fulgencio Batista, dictator of Cuba, is overthrown by Fidel Castro's forces."
     }
    ]
   },
@@ -260,7 +268,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "2018: Thirty-nine people are killed after a ten-story building collapses in the industrial city of Magnitogorsk, Russia."
+     "text": "1998: Argentinian physicist Juan Maldacena publishes a landmark paper initiating the study of AdS/CFT correspondence, which links string theory and quantum gravity."
     }
    ]
   },
@@ -301,11 +309,11 @@
      "text": "Pablo Torre Finds Out: "
     },
     {
-     "text": "Share & Pal & Tell (NYE Edition) with Katie Nolan and Michael Cruz Kayne",
-     "url": "https://pablo.show"
+     "text": "Michael Jackson, Peter Pan and the Lawsuit That Never Was (PTFO Vault)",
+     "url": "https://shows.acast.com/pablo-torre-finds-out/episodes/michael-jackson-peter-pan-and-the-lawsuit-that-never-was-ptf"
     },
     {
-     "text": "  (Thu Dec 31, 48 min)"
+     "text": "  (Fri Jan 01, 41 min)"
     }
    ]
   },
@@ -316,11 +324,34 @@
      "text": "The Zach Lowe Show: "
     },
     {
-     "text": "Emergency Pod! Anthony Davis Traded to Golden State, Draymond to the Wizards!",
-     "url": "https://pdst.fm/e/traffic.megaphone.fm/GLT9529454762.mp3"
+     "text": "New Year's Resolutions for All 30 NBA Teams",
+     "url": "https://pdst.fm/e/traffic.megaphone.fm/GLT6058683132.mp3"
     },
     {
-     "text": "  (Tue Dec 29, 40 min)"
+     "text": "  (Thu Dec 31, 98 min)"
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "parts": [
+    {
+     "text": "Members-only (Patreon / private feeds)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Chapo Trap House: "
+    },
+    {
+     "text": "1101 - Grand Island Fever (12/31/26)",
+     "url": "https://www.patreon.com/chapotraphouse/posts/1101-grand-fever-178984299"
+    },
+    {
+     "text": "  (Thu Dec 31, 103 min)"
     }
    ]
   },
@@ -332,6 +363,36 @@
    "parts": [
     {
      "text": "New newsletter posts"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Chasing Sundays: "
+    },
+    {
+     "text": "Chasing Fridays: 2027 trend forecast, xxffcyuvcui, KMRU Q&A, more",
+     "url": "https://www.elienis.com/r/af7223ec?m=fdad0dc7-4c46-4aae-b5a2-b321e4ccfdb9"
+    },
+    {
+     "text": "  (Fri Jan 01) - Chasing Sundays [ Chasing Fridays: 2027 trend forecast, xxffcyuvcui, KMRU Q&A, more [ By Eli Enis • 1 Jan 2027 View in browser [ View in browser [ A few things ..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "cc: helmet girl: "
+    },
+    {
+     "text": "Resolutions, Revisited and Renewed",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261231154531.3.dd08fbf9fb230a14%40mg-d0.substack.com%3E"
+    },
+    {
+     "text": "  (Thu Dec 31) - View this post on the web at Happy New Year’s Eve! Exactly 364 days ago, I laid out my plans for the year. Figured I’d go through them one by one and see how I ..."
     }
    ]
   },
@@ -426,51 +487,6 @@
    ]
   },
   {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Derek Thompson: "
-    },
-    {
-     "text": "Your Brain Is Hiding Something From You",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261229110224.3.07965c2089dc2b7e%40mg-d1.substack.com%3E"
-    },
-    {
-     "text": "  (Tue Dec 29) - View this post on the web at Hello, and thank you for reading! If you’ve been waiting to subscribe to this Substack, or if you’re looking to buy a gift for a fr..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Chasing Sundays: "
-    },
-    {
-     "text": "Carissa's Wierd on extreme sadness, antagonistic early days, first album in 25\r\n years, more",
-     "url": "https://www.elienis.com/r/37b54cf4?m=fdad0dc7-4c46-4aae-b5a2-b321e4ccfdb9"
-    },
-    {
-     "text": "  (Tue Dec 29) - Chasing Sundays [ Carissa's Wierd on extreme sadness, antagonistic early days, first album in 25 years, more [ By Eli Enis • 29 Dec 2026 View in browser [ View ..."
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Zach Lowe: "
-    },
-    {
-     "text": "What Is and Isn’t Different About These Celtics",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261228145140.3.a3d2faa46ca9f664%40mg-d1.substack.com%3E"
-    },
-    {
-     "text": "  (Mon Dec 28) - View this post on the web at It is a tribute to the consistent competitiveness of the Boston Celtics that a ho-hum streak of six losses in seven November games ..."
-    }
-   ]
-  },
-  {
    "type": "divider"
   },
   {
@@ -554,8 +570,32 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Opinion | I Spent a Year Talking to Anthropic Employees. Here’s What They Believe.",
-     "url": "https://www.nytimes.com/2026/11/18/opinion/anthropic-ai-openai.html?unlocked_article_code=1.RVE.AUKz.AkiqfoAGG5ph&smid=url-share"
+     "text": "How to Survive the Death of the Internet",
+     "url": "https://www.youtube.com/live/B-ul3b0lz-o"
+    },
+    {
+     "text": "  (youtube.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "The University as Giant App | Los Angeles Review of Books",
+     "url": "https://lareviewofbooks.org/article/rule-world-education-power-stanford-tech-theo-baker/?fbclid=IwY2xjawSmwJ9leHRuA2FlbQIxMQBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEednxIvaw0ikdys7g5Y4G0VndetEJvcraYiO-rrrBFsXtj12-rwrpoBh1H3M0_aem_eF_gMo1oJLrEQM7cfBz38Q"
+    },
+    {
+     "text": "  (lareviewofbooks.org)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Opinion | Editorial Observer; ‘The Shame’ That Lincoln Steffens Found Has Not Left Our Country (Published 2004)",
+     "url": "https://www.nytimes.com/2004/04/11/opinion/editorial-observer-shame-that-lincoln-steffens-found-has-not-left-our-country.html"
     },
     {
      "text": "  (nytimes.com)"
@@ -568,30 +608,6 @@
     {
      "text": "Client Challenge",
      "url": "https://www.jstor.org/stable/10.5406/amerlitereal.48.3.0251"
-    },
-    {
-     "text": "  (jstor.org)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Why Cookbooks Are the Next Frontier for Narrative Writing",
-     "url": "https://www.culturedmag.com/article/2026/03/25/food-writing-cookbooks-recipes-ella-quittner/"
-    },
-    {
-     "text": "  (culturedmag.com)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Client Challenge",
-     "url": "https://www.jstor.org/stable/2930378"
     },
     {
      "text": "  (jstor.org)"
@@ -623,13 +639,13 @@
   },
   {
    "type": "image",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/D%C3%B6ner_kebab_slicing.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/%D0%96%D0%B8%D0%B6%D0%B8%D0%B3-%D0%B3%D0%B0%D0%BB%D0%BD%D0%B0%D1%88_%28%D1%84%D0%B0%D0%B9%D0%BB_1%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Doner kebab"
+     "text": "Zhizhig-galnash"
     }
    ]
   },
@@ -637,7 +653,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Doner kebab or döner kebab is a Turkish dish made of meat cooked on a vertical rotisserie. Seasoned meat stacked in the shape of an inverted cone is turned slowly on the rotisserie, next to a vertical cooking element. The operator uses a knife to slice thin shavings from the outer layer of the meat as it cooks. The vertical rotisserie was invented in the 19th-century Ottoman Empire, and dishes such as the Arab shawarma, Greek gyros, Greek-Canadian donair, and Mexican al pastor are derived from the rotisserie technique of this dish."
+     "text": "Zhizhig-galnash (Chechen: Жижиг-Галнаш) is a traditional Chechen dish consisting of boiled meat and dumplings, which are cooked in the flavorful broth made from beef, chicken or lamb."
     }
    ]
   },
@@ -645,7 +661,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "https://en.wikipedia.org/wiki/Doner_kebab  (Wikipedia, CC BY-SA)"
+     "text": "https://en.wikipedia.org/wiki/Zhizhig-galnash  (Wikipedia, CC BY-SA)"
     }
    ]
   }
