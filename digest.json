@@ -1,11 +1,11 @@
 {
- "generated": "2027-01-01T06:52:34-05:00",
+ "generated": "2027-01-02T05:51:36-05:00",
  "blocks": [
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Daily digest for Friday, January 01, 2027"
+     "text": "Daily digest for Saturday, January 02, 2027"
     }
    ]
   },
@@ -43,7 +43,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Now: 29F (feels 19F), Clear"
+     "text": "Now: 35F (feels 26F), Overcast"
     }
    ]
   },
@@ -51,7 +51,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Today: Light drizzle, high 40F / low 29F, 5% chance of precipitation, wind up to 12 mph"
+     "text": "Today: Overcast, high 37F / low 29F, 2% chance of precipitation, wind up to 12 mph"
     }
    ]
   },
@@ -70,7 +70,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "[NBA] Brooklyn Nets 129 @ Sacramento Kings 105  (Final)"
+     "text": "[NHL] Philadelphia Flyers 2 @ San Jose Sharks 1  (Final)"
     }
    ]
   },
@@ -79,14 +79,6 @@
    "parts": [
     {
      "text": "Coming up"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "[NHL] Philadelphia Flyers at San Jose Sharks  - Fri Jan 01, 04:00 PM"
     }
    ]
   },
@@ -167,6 +159,14 @@
    "parts": [
     {
      "text": "[NHL] Washington Capitals at San Jose Sharks  - Fri Jan 08, 10:00 PM"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "[NHL] New York Rangers at San Jose Sharks  - Sat Jan 09, 10:00 PM"
     }
    ]
   },
@@ -252,7 +252,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1932: The United States Post Office Department issues a set of 12 stamps commemorating the 200th anniversary of George Washington's birth."
+     "text": "1900: Chicago Canal opens."
     }
    ]
   },
@@ -260,7 +260,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1959: Cuban Revolution: Fulgencio Batista, dictator of Cuba, is overthrown by Fidel Castro's forces."
+     "text": "1921: World premiere of the science fiction play R.U.R. by the Czech writer Karel Čapek in a theater in Hradec Králové."
     }
    ]
   },
@@ -268,7 +268,7 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "1998: Argentinian physicist Juan Maldacena publishes a landmark paper initiating the study of AdS/CFT correspondence, which links string theory and quantum gravity."
+     "text": "1978: On the orders of the President of Pakistan, Muhammad Zia-ul-Haq, paramilitary forces opened fire on peaceful protesting workers in Multan, Pakistan; it is known as 1978 massacre at Multan Colony Textile Mills."
     }
    ]
   },
@@ -363,6 +363,51 @@
    "parts": [
     {
      "text": "New newsletter posts"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Chris Arnade Walks the World: "
+    },
+    {
+     "text": "The man who walked around Japan -- and then from China to Vietnam",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20270101231221.3.60d31d2b00949bd6%40mg2.substack.com%3E"
+    },
+    {
+     "text": "  (Fri Jan 01) - View this post on the web at I met Peter Orosz [ ] when I was in Sapporo [ ] and he reached out to say he was living there after walking around Japan for severa..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Ettingermentum from Ettingermentum Newsletter: "
+    },
+    {
+     "text": "The Official 2026 Biggest Political Losers List",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20270101174955.3.f1fe36281b3770b8%40mg2.substack.com%3E"
+    },
+    {
+     "text": "  (Fri Jan 01) - View this post on the web at In the decade between 2016 and 2026, the average American politician was coddled like no other kind of person has ever been coddled..."
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Esther Rosenfield from Rodent Reflections: "
+    },
+    {
+     "text": "The Very Best Films of 2026",
+     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20270101150109.3.ff90c8811b3fc3f7%40mg2.substack.com%3E"
+    },
+    {
+     "text": "  (Fri Jan 01) - View this post on the web at Happy holidays! As you read this, a new year is upon us. The calendar has turned from 6 to 7; for the first time in human history, ..."
     }
    ]
   },
@@ -472,21 +517,6 @@
    ]
   },
   {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Discordia Review: "
-    },
-    {
-     "text": "Our favourite small press releases of 2026",
-     "url": "https://mail.google.com/mail/?authuser=mikehalversonnewsletters%40gmail.com#search/rfc822msgid%3A%3C20261229122232.3.79f49314d2cd3f68%40mg-d0.substack.com%3E"
-    },
-    {
-     "text": "  (Tue Dec 29) - View this post on the web at What Discordia presently “is” can mostly be attributed to a vision I had after huffing 2C-B out of a nasal spray canister at a DIY ..."
-    }
-   ]
-  },
-  {
    "type": "divider"
   },
   {
@@ -517,8 +547,8 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Imperial Consciousness in Vladimir Sorokin's Writing",
-     "url": "https://www.jstor.org/stable/43737543"
+     "text": "Vladimir Sorokin's Discourses: A Companion",
+     "url": "https://www.jstor.org/stable/j.ctv1zjg8sv"
     }
    ]
   },
@@ -526,7 +556,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "jstor.org - China plays a crucial role in the contemporary fiction of Vladimir Sorokin. Sorokin's fascination with the country parallels a heightened geo-political."
+     "text": "jstor.org - After his five-year long immersion in the Ice Trilogy, between 2000 and 2005, Vladimir Sorokin suddenly changed the main thematic vector of his fictional plots."
     }
    ]
   },
@@ -570,11 +600,11 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "How to Survive the Death of the Internet",
-     "url": "https://www.youtube.com/live/B-ul3b0lz-o"
+     "text": "Marías: A Heart So White | The Modern Novel",
+     "url": "https://www.themodernnovel.org/europe/w-europe/spain/marias/corazon/"
     },
     {
-     "text": "  (youtube.com)"
+     "text": "  (themodernnovel.org)"
     }
    ]
   },
@@ -582,11 +612,23 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "The University as Giant App | Los Angeles Review of Books",
-     "url": "https://lareviewofbooks.org/article/rule-world-education-power-stanford-tech-theo-baker/?fbclid=IwY2xjawSmwJ9leHRuA2FlbQIxMQBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEednxIvaw0ikdys7g5Y4G0VndetEJvcraYiO-rrrBFsXtj12-rwrpoBh1H3M0_aem_eF_gMo1oJLrEQM7cfBz38Q"
+     "text": "Just a moment...",
+     "url": "https://utppublishing.com/doi/10.3138/9781487523718.006"
     },
     {
-     "text": "  (lareviewofbooks.org)"
+     "text": "  (utppublishing.com)"
+    }
+   ]
+  },
+  {
+   "type": "bullet",
+   "parts": [
+    {
+     "text": "Just a moment...",
+     "url": "https://www.researchgate.net/publication/356569424_'Good_food'_in_an_Instagram_age_Rethinking_hierarchies_of_culture_criticism_and_taste"
+    },
+    {
+     "text": "  (researchgate.net)"
     }
    ]
   },
@@ -606,23 +648,11 @@
    "type": "bullet",
    "parts": [
     {
-     "text": "Client Challenge",
-     "url": "https://www.jstor.org/stable/10.5406/amerlitereal.48.3.0251"
+     "text": "How to Survive the Death of the Internet",
+     "url": "https://www.youtube.com/live/B-ul3b0lz-o"
     },
     {
-     "text": "  (jstor.org)"
-    }
-   ]
-  },
-  {
-   "type": "bullet",
-   "parts": [
-    {
-     "text": "Why does everything feel so joyless? Welcome to the age of decadence without pleasure | Michèle Mendelssohn and Charlie Tyson",
-     "url": "https://www.theguardian.com/us-news/ng-interactive/2026/jul/26/age-of-decadence-pleasure-ai?fbclid=IwY2xjawTTTiRleHRuA2FlbQIxMQBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEeNZJ1-ExeKyH9MsWplKb7d43z-b7_8r3oVVpxE4OcJQVl9_S5hvsqcoYJAs8_aem_NQXrKnUrnIqv0Qq9jvLQUQ"
-    },
-    {
-     "text": "  (theguardian.com)"
+     "text": "  (youtube.com)"
     }
    ]
   },
@@ -639,13 +669,13 @@
   },
   {
    "type": "image",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/%D0%96%D0%B8%D0%B6%D0%B8%D0%B3-%D0%B3%D0%B0%D0%BB%D0%BD%D0%B0%D1%88_%28%D1%84%D0%B0%D0%B9%D0%BB_1%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Kroppkaka.jpg/960px-Kroppkaka.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "type": "paragraph",
    "parts": [
     {
-     "text": "Zhizhig-galnash"
+     "text": "Kroppkaka"
     }
    ]
   },
@@ -653,7 +683,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "Zhizhig-galnash (Chechen: Жижиг-Галнаш) is a traditional Chechen dish consisting of boiled meat and dumplings, which are cooked in the flavorful broth made from beef, chicken or lamb."
+     "text": "Kroppkaka (plural \"kroppkakor\") is a traditional Swedish boiled potato dumpling, most commonly filled with onions and meat. Potatoes, wheat flour, onion, salt and minced meat/pork are common ingredients in kroppkaka. They are very similar to the Norwegian raspeball, Lithuanian cepelinai and German klöße. And quite similar to the Swedish palt and Polish Pyzy."
     }
    ]
   },
@@ -661,7 +691,7 @@
    "type": "paragraph",
    "parts": [
     {
-     "text": "https://en.wikipedia.org/wiki/Zhizhig-galnash  (Wikipedia, CC BY-SA)"
+     "text": "https://en.wikipedia.org/wiki/Kroppkaka  (Wikipedia, CC BY-SA)"
     }
    ]
   }
